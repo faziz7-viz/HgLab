@@ -101,7 +101,8 @@ function checkPresentation(show:BriefPresentation|BriefManifest['presentation'],
  for(const c of show.citations){
   if('canonical_url' in c)safeUrl(c.canonical_url);const ref=show.references.find(r=>r.number===c.reference_number),claim=p.original_claim_revisions.find(x=>x.claim_id===c.claim_id);
   if(!p.original_citation_ids.includes(c.id)||!selected.has(c.claim_id)||!claim||claim.revision!==c.claim_revision||!ref||!ref.citation_ids.includes(c.id)||['document_id','version_id','metadata_revision_id',...('title' in c?['title','doi','canonical_url','coverage']:[])].some(k=>(ref as any)[k]!== (c as any)[k])||c.source_end<=c.source_start||Array.from(c.quote).length!==c.source_end-c.source_start)fail();
-  if(status!=='draft'&&(c.identity_check!=='passed'||c.location_check!=='passed'||c.numeric_check==='failed'||c.support_check!=='supported'||ref.coverage==='identifier_only'||!c.quote.includes(body.claims.find(x=>x.claim_id===c.claim_id)!.text)))fail();
+  const generated=c.checker_version==='m08-v5'&&p.configuration.evidence_checker_version==='m08-v5';
+  if(status!=='draft'&&(!['m08-v4','m08-v5'].includes(c.checker_version)||c.checker_version!==p.configuration.evidence_checker_version||c.identity_check!=='passed'||c.location_check!=='passed'||c.numeric_check==='failed'||c.support_check!=='supported'||ref.coverage==='identifier_only'||!generated&&!c.quote.includes(body.claims.find(x=>x.claim_id===c.claim_id)!.text)))fail();
  }
  if(status!=='draft'&&body.claims.some(c=>!show.citations.some(x=>x.claim_id===c.claim_id)))fail();
  distinct(show.count_summaries.map(s=>s.id));distinct(show.count_summaries.map(s=>s.unit));

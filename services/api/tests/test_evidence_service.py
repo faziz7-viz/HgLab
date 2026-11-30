@@ -72,11 +72,11 @@ def test_valid_evidence_requires_independent_support_check(evidence, context, hy
     evidence.process(result['id'],'Illustrative context')
     result=evidence.get(result['id'])
     assert result['status']=='completed' and result['answer_status']=='supported'
-    assert len(result['limitations'])==20 and 'All claims require exact wording' in result['limitations'][-1]
+    assert len(result['limitations'])==20 and 'Generated answers must be supported' in result['limitations'][-1]
     assert any('omitted' in warning.lower() for warning in result['warnings'])
     assert result['claims'][0]['verification_status']=='supported'
     assert result['citations'][0]['support_check']=='supported'
-    assert result['citations'][0]['checker_version']=='m08-v4'
+    assert result['citations'][0]['checker_version']=='m08-v5'
     assert evidence.generator.calls==['extract','draft','support']
     from psycopg.types.json import Jsonb
     result['citations'][0]['quote'] = 'fabricated quote'

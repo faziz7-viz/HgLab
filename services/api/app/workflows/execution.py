@@ -210,10 +210,22 @@ class ExecutionService(ReviewService):
 
     def validate_pins(self, run):
         """Recheck immutable configuration, original registry and current source scope."""
+        self._validate_pins(run)
+
+    def validate_read_pins(self, run):
+        """Read completed artifacts against their saved profile, never execute it."""
+        self._validate_pins(run, saved_profile=run.get('status') in {'completed','degraded','insufficient'})
+
+    def _validate_pins(self, run, *, saved_profile=False):
         if run.get('metadata_stale_at'):
             raise ReviewError('SNAPSHOT_REVOKED')
-        profile = PROFILES.get(run['input'].get('profile_id'))
-        if profile is None or run['profile'] != profile or digest(profile) != run['configuration_hash']:
+        active = PROFILES.get(run['input'].get('profile_id'))
+        profile = run.get('profile') if saved_profile else active
+        if (active is None or not isinstance(profile,dict)
+                or (not saved_profile and run['profile'] != active)
+                or digest(profile) != run['configuration_hash']
+                or profile.get('id') != run['input'].get('profile_id')
+                or profile.get('include_open_targets') is not run['input'].get('include_open_targets')):
             raise ReviewError('CONFIGURATION_MISMATCH')
         try:
             value = run['input']

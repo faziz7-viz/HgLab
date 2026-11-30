@@ -15,6 +15,7 @@ from app.retrieval.service import now
 
 from app.evidence.pipeline import extract_records_diagnostic
 from app.evidence.proposals import Extraction, Draft, Support
+from app.evidence.policy import GENERATED_NOTICE
 from app.retrieval.service import digest
 from .service import ReviewError
 
@@ -232,7 +233,7 @@ class EvidenceStages:
             result['conflicts'].append({'claim_ids':[index_ids[i] for i in conflict['claim_indexes']],'summary':conflict['summary']})
         if proposal['errors']: result['warnings'].append('Some proposed claims were rejected.')
         if any(outcome['code']!='accepted' for outcome in extraction['outcomes']): result['warnings'].append('Some proposed evidence was rejected.')
-        result['limitations'].append('Machine support checks are not expert review. All claims require exact wording in every cited quotation; quantitative claims also require a safe source.')
+        result['limitations'].append(GENERATED_NOTICE)
         supported=sum(claim['verification_status']=='supported' for claim in claims)
         answer='supported' if claims and supported==len(claims) and not result['unanswered_questions'] and not result['conflicts'] else 'partial' if supported else 'insufficient'
         status='insufficient' if not supported else 'degraded' if operational_degraded or overlap['status'] in {'stale','unavailable','truncated'} else 'completed'
@@ -294,7 +295,7 @@ class EvidenceStages:
         registry,document_ids=self._publication_sources(lease,mappings)
         result=deepcopy(draft)
         result['warnings'].append('No usable evidence was extracted from the selected context.')
-        result['limitations'].append('Machine support checks are not expert review. All claims require exact wording in every cited quotation; quantitative claims also require a safe source.')
+        result['limitations'].append(GENERATED_NOTICE)
         result.update(status='completed',answer_status='insufficient',finished_at=now())
         lease.guard();lease.assert_ownership()
         with lease.connection.transaction():

@@ -30,7 +30,7 @@ These workers can process other queued work in the configured workspace. Keep th
 
 ## Search all parsed sources
 
-Question defaults to **All parsed sources**. It lists each eligible current parsed version and explains excluded records. Click **Prepare all parsed sources** if the complete Library has not been indexed, then wait for **Ready across all … parsed sources**. Enter the question and click **Run evidence review**. The snapshot-only and review workers above must be running for new preparation and reviews.
+Question defaults to **All parsed sources**. It lists each eligible current parsed version and explains excluded records. Click **Prepare all parsed sources** if the complete Library has not been indexed, then wait for **Ready across all … parsed sources**. Enter the question and click **Find an answer**. The snapshot-only and review workers above must be running for new preparation and reviews.
 
 The app rechecks the Library before submitting a review or diagnostic passage search. Changes to versions, metadata or the parsed-source set require a new complete snapshot. Failed reads block the action; the app does not silently select a smaller set. Limits are 20 documents, 5,000 chunks and 500,000 prepared input tokens. Larger collections require an explicitly chosen custom scope. This is a point-in-time check; sources parsed after admission belong to a later review.
 

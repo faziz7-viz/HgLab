@@ -4,7 +4,7 @@ A Week 2 RAG project for asking questions across a saved library of research pap
 
 A chat has limited room for source material. This app prepares each paper version once, saves its searchable passages, and finds relevant passages for each new question. RAG means **Retrieval-Augmented Generation**: retrieve useful source text, then use that text to prepare an answer. Citations and visible gaps help the researcher check the result; RAG does not guarantee an error-free or complete answer.
 
-**Current demo status — November 30:** Library, Question, Evidence and Brief were inspected in Safari at desktop and 390 × 844 phone widths. The Question source-panel layout and a saved-answer loading issue were fixed. All 372 web tests, TypeScript checks and the production build pass. The saved two-paper example opens with a partial answer and inspectable citations. [Latest verification and limits](docs/progress.md#november-30--four-page-layout-and-saved-answer-checks).
+**Current demo status — November 30:** New reviews generate complete explanation sentences with numbered citations. A real question across the two prepared papers produced three supported paraphrases and one unresolved point; its citations come from one paper. All 381 web tests, TypeScript checks and the production build pass. The four-page desktop/phone layout review and source-panel fixes remain recorded. [Latest generated-answer verification and limits](docs/progress.md#november-30--generated-explanations-with-exact-citations) · [Earlier four-page visual checks](docs/progress.md#november-30--four-page-layout-and-saved-answer-checks).
 
 This is a local learning prototype. Fresh-import end-to-end acceptance remains blocked at EuropePMC acquisition, and independent scientific validation remains pending. Publishing this source repository does not change those limits or deploy a hosted app. Earlier M16 verification recorded 2,250 passing backend tests and a successful clean installation; see [verification and remaining gates](docs/m16-verification.json), [setup](docs/m16-setup.md) and [the local app](http://127.0.0.1:3000/library).
 
@@ -12,7 +12,7 @@ This is a local learning prototype. Fresh-import end-to-end acceptance remains b
 
 1. **Library:** add a permitted paper and inspect its saved text, rights and coverage.
 2. **Question:** keep **All parsed sources** selected to search the eligible saved library, enter a question, then choose **Find an answer**. A saved snapshot and Open Targets context are optional.
-3. **Evidence:** inspect claims and their exact citations, missing evidence and count limits.
+3. **Evidence:** read the generated answer, open a numbered citation to inspect the exact supporting text, and review gaps separately. Detailed checks are under **Evidence details**.
 4. **Brief:** create a brief from the saved review, check its claims and export the eligible revision with its source references.
 
 [Local setup](docs/m16-setup.md) · [Operations and source removal](docs/operations.md) · [Four-minute demo](docs/m16-demo.md) · [Human-review worksheet](docs/m16-human-review.md). The milestone sections below preserve earlier demonstrations; saved IDs require the original local workspace.
@@ -93,7 +93,7 @@ Expand **Separate illustrative scenarios** and prepare a fixed scenario to compa
 
 Open [the verified source draft](http://127.0.0.1:3000/evidence?draft=f54ae132-7365-4978-97ff-e2b4414dbf45), then choose **Inspect exact citation** to see the highlighted original paragraph and pinned source metadata. [The unanswerable example](http://127.0.0.1:3000/evidence?draft=67bec017-3cec-4ba3-a38c-5e3ce99f2f01) visibly abstains. These links use the existing local database.
 
-From Question, prepare an evidence context and choose **Create source-grounded draft**. Supported claims currently use exact wording from every cited excerpt, plus independent model and deterministic checks. Paraphrases, missing scope and unsupported identities remain unresolved. Machine support is not expert review. Export was added in the M12 Brief workflow above. [Verification and retained failures](docs/m08-verification.json).
+From Question, prepare an evidence context and choose **Create source-grounded draft**. The historical M08 examples required exact wording from every cited excerpt, plus independent model and deterministic checks. New answers use the November 30 `m08-v5` policy: complete plain-language sentences may faithfully paraphrase qualitative findings when every cited passage supports them. Exact source quotations remain inspectable; number, entity, scope and count safeguards still apply. Quantitative statements retain conservative exact-wording requirements. Saved `m08-v4` answers keep their original wording and policy; ask the question again for a new explanation. Machine support is not expert review. Export was added in the M12 Brief workflow above. [Historical verification and retained failures](docs/m08-verification.json) · [Generated-answer design](docs/superpowers/specs/2026-11-30-generated-answers-design.md).
 
 ## M07: inspect the selected context
 

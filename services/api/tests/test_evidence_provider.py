@@ -54,14 +54,14 @@ def test_draft_and_repair_prohibit_study_identity_and_scope_conflicts():
     from app.evidence.provider import INSTRUCTIONS
     for stage in ('draft','repair'):
         instruction=INSTRUCTIONS[stage].lower()
-        assert all(term in instruction for term in ('study identity','cohort','analysis','selected passage','same phenotype','endpoint','comparison'))
+        assert all(term in instruction for term in ('study identity','cohort','analysis','same phenotype','endpoint','comparison'))
 
 
-def test_draft_and_repair_require_verbatim_cited_wording_without_question_entities():
+def test_draft_and_repair_require_complete_plain_language_answer_without_invented_entities():
     from app.evidence.provider import INSTRUCTIONS
     for stage in ('draft','repair'):
         instruction=INSTRUCTIONS[stage].lower()
-        assert all(term in instruction for term in ('verbatim','exact evidence quotation','question entities'))
+        assert all(term in instruction for term in ('plain language','complete, self-contained','coherent answer','paraphrase','each cited exact evidence quotation','question entities','exact self-contained sentence','uncertainty','causation'))
 
 
 def test_checker_prompt_describes_selected_context_and_uncertainty():
@@ -69,3 +69,11 @@ def test_checker_prompt_describes_selected_context_and_uncertainty():
     for stage in ('support','recheck'):
         prompt=INSTRUCTIONS[stage].lower()
         assert all(word in prompt for word in ('source_excerpt','selected mapping','canonically checked','negation','not the full publication','unknown'))
+
+
+def test_extraction_selects_complete_relevant_findings_and_preserves_reference_markers():
+    from app.evidence.provider import INSTRUCTIONS
+    prompt=INSTRUCTIONS['extract'].lower()
+    assert all(term in prompt for term in ('answer the question','complete','character-for-character',
+        'inline reference markers','[2, 3]','spacing','punctuation','claim_text to the entire exact quote',
+        'isolated names','patient counts','correct field'))

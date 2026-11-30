@@ -22,6 +22,7 @@ from urllib3.util.retry import Retry
 
 from .graph import ALL_STAGES, stages_for
 from .views import ERRORS, TERMINAL
+from app.evidence.verifier import LEGACY_CHECKER_VERSION, SUPPORTED_CHECKER_VERSIONS
 
 IDS=set('run_id workspace_id corpus_snapshot_id evidence_registry_snapshot_id search_id context_id draft_id assessment_id'.split())
 HASHES={'configuration_hash','query_hash','filter_hash'}
@@ -37,7 +38,7 @@ ENUMS={'milestone':{'M11','M15'},'profile_id':{'papers-m11-v1','papers-opentarge
        'answer_status':{'pending','supported','partial','insufficient'},'cost_status':{'partial','unknown'},
        'graph_status':{'pending','ready','stale','unavailable','truncated','not_assessed'},
        'model':{'gpt-5.4-mini-2026-03-17','text-embedding-3-small','bge-reranker-v2-m3'},
-       'checker_version':{'m08-v4'}}
+       'checker_version':SUPPORTED_CHECKER_VERSIONS}
 SAFE=IDS|HASHES|COUNTS.keys()|BOOLS|COSTS|ENUMS.keys()|{'candidate_ids','candidate_ranks','evidence_ids'}
 OPERATIONS={'embedding':('retrieve_dense',1),'dense_query':('retrieve_dense',1),'rerank':('rerank',1),
             'extract':('extract_evidence',1),'draft':('draft_answer',1),'support':('verify_citations',1),
@@ -208,7 +209,9 @@ def project_data(view,row,attempts,stages,calls,*,workspace_id):
             meta['claim_count']=len(payload['claims'])
             if name in ('verify_citations','recheck'):
                 meta['supported_claims']=sum(c['verification_status']=='supported' for c in payload['claims'])
-                meta['checker_version']='m08-v4'
+                version=row.get('profile',{}).get('evidence',{}).get('checker_version',LEGACY_CHECKER_VERSION)
+                if any(c.get('checker_version')!=version for c in payload.get('citations',[])):raise ValueError('Trace checker version mismatch')
+                meta['checker_version']=version
         if name=='check_overlap' and 'status' in payload:
             meta.update(graph_status=payload['status'],graph_queries=len(payload['results']),registry_revision=view['registry_revision'])
         child=_uuid(uuid5(UUID(root),f'{name}:{revision}'));by_stage[name]=child

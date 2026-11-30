@@ -43,4 +43,4 @@ def test_conflict_indexes_are_bounded_before_result_is_mutated():
 def test_configuration_pins_checker_version():
     from app.evidence.service import CONFIG
     from app.evidence.verifier import CHECKER_VERSION
-    assert CHECKER_VERSION=='m08-v4' and CONFIG['checker_version']==CHECKER_VERSION
+    assert CHECKER_VERSION=='m08-v5' and CONFIG['checker_version']==CHECKER_VERSION

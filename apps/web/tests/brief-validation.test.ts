@@ -47,6 +47,18 @@ test('saved brief presentation retains confirmed variant and study type filters'
  brief.presentation.filters.study_types=['hidden\u200b'];
  assert.throws(()=>m.validateBrief(brief));
 });
+test('verified briefs retain semantically checked answer wording while legacy, mismatched and unknown policies reject paraphrases',()=>{
+ const brief=fresh().verified.brief,wording='The paper describes an illustrative finding.';
+ brief.content.claims[0].text=wording;brief.available_claims[0].text=wording;
+ brief.provenance.configuration.evidence_checker_version='m08-v5';
+ brief.presentation.citations[0].checker_version='m08-v5';
+ assert.doesNotThrow(()=>m.validateBrief(brief));
+ for(const [configured,cited] of [['m08-v4','m08-v4'],['m08-v4','m08-v5'],['m08-v5','m08-v4'],['m08-v99','m08-v99']]){
+  const changed=structuredClone(brief);changed.provenance.configuration.evidence_checker_version=configured;changed.presentation.citations[0].checker_version=cited;assert.throws(()=>m.validateBrief(changed));
+ }
+ const unsupported=structuredClone(brief);unsupported.presentation.citations[0].support_check='unknown';assert.throws(()=>m.validateBrief(unsupported));
+ const unknownExact=fresh().verified.brief;unknownExact.provenance.configuration.evidence_checker_version='m08-v99';unknownExact.presentation.citations[0].checker_version='m08-v99';assert.throws(()=>m.validateBrief(unknownExact));
+});
 test('claim selection cannot detach verification, references, counts or revision history from its saved basis',()=>{
  const mutate=[
   (b:any)=>{b.verification.revision_id=b.id;},(b:any)=>{b.verification.content_hash='f'.repeat(64);},

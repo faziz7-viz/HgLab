@@ -47,6 +47,24 @@ def test_extracted_claim_text_must_be_present_in_exact_source_quote():
     assert extract_records([item],[mapping])[1]==1
 
 
+def test_question_relevant_quote_keeps_inline_references_in_canonical_source():
+    from app.evidence.pipeline import extract_records_diagnostic
+    chunk,span=str(uuid4()),str(uuid4())
+    text='The PNPLA3 variant was associated with liver fat [2, 3].'
+    mapping={'chunk_id':chunk,'source_span_id':span,'chunk_text':text,'span_text':text,
+        'chunk_start':0,'chunk_end':len(text),'source_start':0,'source_end':len(text),
+        'coverage':'full_text','quantitative_extraction_eligible':True}
+    item={'claim_text':text,'chunk_id':chunk,'source_span_id':span,'source_start':None,
+        'source_end':None,'quote':text,'gene_variant':'PNPLA3','phenotype':'liver fat',
+        'population':None,'measures':[],'limitations':[]}
+    records,outcomes=extract_records_diagnostic([item],[mapping])
+    assert outcomes==[{'index':0,'code':'accepted'}]
+    assert records[0]['quote']==text and records[0]['source_end']==len(text)
+    shortened=text.replace(' [2, 3]','')
+    records,outcomes=extract_records_diagnostic([{**item,'claim_text':shortened,'quote':shortened}],[mapping])
+    assert records==[] and outcomes==[{'index':0,'code':'locator_invalid'}]
+
+
 def test_measure_cannot_use_prefix_of_source_number():
     chunk,span=str(uuid4()),str(uuid4()); text='Risk was 0.75 in adults.'
     mapping={'chunk_id':chunk,'source_span_id':span,'chunk_text':text,'span_text':text,'chunk_start':0,'chunk_end':len(text),'source_start':0,'source_end':len(text),'coverage':'abstract_only','quantitative_extraction_eligible':True}

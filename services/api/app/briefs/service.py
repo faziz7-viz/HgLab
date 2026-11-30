@@ -15,7 +15,8 @@ from app.retrieval.service import digest
 from app.workflows.service import ReviewError
 from . import contracts as C
 from .store import BriefStore
-from .render import TITLES,FIXED_NOTICE,POLICY_NOTICE,unverified_context,context_paragraphs,artifact
+from .render import TITLES,POLICY_NOTICE,unverified_context,context_paragraphs,artifact
+from app.evidence.policy import policy_notice
 
 
 class BriefError(Exception):
@@ -139,6 +140,8 @@ class BriefService:
                 if current['status']!='insufficient':raise BriefError('RUN_UNAVAILABLE')
                 overlap={'coverage':'not_assessable','status':'not_assessed','results':[],'warnings':[]}
             config=current['profile'];econfig=config['evidence']
+            if draft and (draft['configuration_hash']!=digest(econfig) or any(cite['checker_version']!=econfig['checker_version'] for cite in draft['citations'])):
+                raise BriefError('INTEGRITY_FAILED')
             chunk_configs=sorted({item['chunk']['config_hash'] for item in items})
             # _resolved may exclude all chunks; retain full corpus config identities.
             chunk_sets=[identity(member['chunk_set_id']) for member in parent['frozen']['members']]
@@ -302,7 +305,7 @@ class BriefService:
                 if cite['id'] in claim['citation_ids']:supporting.append('['+str(cite['reference_number'])+'] Exact cited passage: '+cite['quote'])
         if not concise:concise=['No supported answer is selected. Evidence is insufficient for a verified brief.']
         context_notes=unverified_context(draft)
-        limiting=[FIXED_NOTICE,'Original source statements are not separately classified. Functional evidence is unassessed; therapeutic interpretation is not established.']
+        limiting=[policy_notice(provenance['configuration']['evidence_checker_version']),'Original source statements are not separately classified. Functional evidence is unassessed; therapeutic interpretation is not established.']
         try:limiting.extend(context_paragraphs(context_notes))
         except ValueError:raise BriefError('BRIEF_LIMIT_REACHED') from None
         unresolved.extend(x['code']+((' · claim '+x['claim_id']) if x['claim_id'] else '') for x in issues)

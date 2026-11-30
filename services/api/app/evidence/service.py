@@ -13,9 +13,10 @@ from .pipeline import extract_records_diagnostic
 from .provider import Generator, MODEL, INSTRUCTIONS
 from .proposals import Extraction, Draft, Support
 from .store import EvidenceStore
-from .verifier import CHECKER_VERSION
+from .verifier import CHECKER_VERSION, LEGACY_CHECKER_VERSION, SUPPORTED_CHECKER_VERSIONS
+from .policy import GENERATED_NOTICE
 
-CONFIG = {'model':MODEL,'version':'m08-evidence-v1','max_output_tokens':2000,'max_calls':5,'input_per_million':0.75,'output_per_million':4.5, 'price_checked_at':'2026-11-01', 'checker_version':CHECKER_VERSION, 'prompt_hash':digest(INSTRUCTIONS), 'schema_hash':digest({'extract':Extraction.model_json_schema(),'draft':Draft.model_json_schema(),'support':Support.model_json_schema()})}
+CONFIG = {'model':MODEL,'version':'m08-evidence-v2','max_output_tokens':2000,'max_calls':5,'input_per_million':0.75,'output_per_million':4.5, 'price_checked_at':'2026-11-01', 'checker_version':CHECKER_VERSION, 'prompt_hash':digest(INSTRUCTIONS), 'schema_hash':digest({'extract':Extraction.model_json_schema(),'draft':Draft.model_json_schema(),'support':Support.model_json_schema()})}
 CONFIG_HASH = digest(CONFIG)
 # Five calls, each bounded to 40k input bytes and 2k output tokens.
 RESERVE = .195
@@ -65,15 +66,19 @@ class EvidenceService:
         if not revision or revision['payload']!={k:result[k] for k in ('claims','citations','evidence')}: raise ValueError('revision mismatch')
         evidence={e['id']:e for e in result['evidence']}; cites={c['id']:c for c in result['citations']}
         if len(evidence)!=len(result['evidence']) or len(cites)!=len(result['citations']): raise ValueError('duplicate identity')
+        if len({c['checker_version'] for c in result['citations']})>1: raise ValueError('checker version mismatch')
         used=set()
         for claim in result['claims']:
             if len(claim['evidence_ids'])!=len(claim['citation_ids']) or not claim['citation_ids']: raise ValueError('missing citation')
+            versions={cites[i]['checker_version'] for i in claim['citation_ids'] if i in cites}
+            if len(versions)!=1: raise ValueError('checker version mismatch')
+            checker_version=next(iter(versions))
+            if checker_version not in SUPPORTED_CHECKER_VERSIONS: raise ValueError('checker version mismatch')
             checked=[]
             for evidence_id,cite_id in zip(claim['evidence_ids'],claim['citation_ids']):
                 if evidence_id not in evidence or cite_id not in cites or cite_id in used: raise ValueError('foreign identity')
                 used.add(cite_id);cite=cites[cite_id]
                 if cite['claim_id']!=claim['id'] or cite['claim_revision']!=claim['revision']: raise ValueError('claim mismatch')
-                if claim['verification_status']=='supported' and cite['checker_version']!=CHECKER_VERSION: raise ValueError('checker version mismatch')
                 matches=[m for m in mappings if locate(m,cite['chunk_id'],cite['source_span_id'],cite['source_start'],cite['source_end'],cite['quote'])]
                 if len(matches)!=1: raise ValueError('invalid locator')
                 m=matches[0]
@@ -81,10 +86,14 @@ class EvidenceService:
                 if cite['chunk_id'] not in evidence[evidence_id]['chunk_ids'] or cite['source_span_id'] not in evidence[evidence_id]['source_span_ids']: raise ValueError('invalid evidence')
                 checked.append(({'quote':cite['quote'],'quantitative_extraction_eligible':m['quantitative_extraction_eligible']},cite['support_check']))
             overall='supported' if all(v=='supported' for _,v in checked) else 'unsupported' if any(v=='unsupported' for _,v in checked) else 'unknown'
-            verification=verify_claim(claim['claim_text'],[x for x,_ in checked],overall)
-            if any(verify_claim(claim['claim_text'],[x],v)['status']!='supported' for x,v in checked): verification['status']='unresolved'
+            verification=verify_claim(claim['claim_text'],[x for x,_ in checked],overall,checker_version=checker_version)
+            if any(verify_claim(claim['claim_text'],[x],v,checker_version=checker_version)['status']!='supported' for x,v in checked): verification['status']='unresolved'
             if verification['status']!=claim['verification_status']: raise ValueError('verification mismatch')
-            if claim['verification_status']=='supported' and ('source_wording_passed' not in claim['checks'] or 'source_wording_failed' in claim['checks']): raise ValueError('missing wording verification')
+            if claim['verification_status']=='supported':
+                if checker_version==LEGACY_CHECKER_VERSION:
+                    if 'source_wording_passed' not in claim['checks'] or 'source_wording_failed' in claim['checks']: raise ValueError('missing wording verification')
+                elif not set(['identity_passed','location_passed']+verification['checks']) <= set(claim['checks']) or any(code.endswith('_failed') or code in ('count_basis_missing','support_unknown','support_unsupported','source_wording_passed') for code in claim['checks']):
+                    raise ValueError('missing generated support verification')
         if used!=set(cites): raise ValueError('unbound citation')
         supported=sum(claim['verification_status']=='supported' for claim in result['claims'])
         expected='supported' if result['claims'] and supported==len(result['claims']) and not result['unanswered_questions'] and not result['conflicts'] else 'partial' if supported else 'insufficient'
@@ -307,11 +316,11 @@ class EvidenceService:
                 verdict=verdicts.get((claim['id'],citation_id),{'support':'unknown','rationale':'No support verdict was returned.'})
                 cite['support_check']=verdict['support'];cite['rationale']=verdict['rationale'];cite['checked_at']=now()
                 item={'quote':cite['quote'],'quantitative_extraction_eligible':record['mapping']['quantitative_extraction_eligible']}
-                check=verify_claim(claim['claim_text'],[item],verdict['support'])
+                check=verify_claim(claim['claim_text'],[item],verdict['support'],checker_version=CHECKER_VERSION)
                 cite['numeric_check']='failed' if 'numeric_failed' in check['checks'] else 'passed' if 'numeric_passed' in check['checks'] else 'not_applicable'
                 checked.append((item,verdict['support']))
             overall='supported' if checked and all(v=='supported' for _,v in checked) else 'unsupported' if any(v=='unsupported' for _,v in checked) else 'unknown'
-            check=verify_claim(claim['claim_text'],[x for x,_ in checked],overall)
+            check=verify_claim(claim['claim_text'],[x for x,_ in checked],overall,checker_version=CHECKER_VERSION)
             # Each citation must pass independently, including its own numeric relationship.
             if any(by_id[i]['numeric_check']=='failed' for i in claim['citation_ids']): check['status']='unresolved';check['checks'].append('numeric_failed')
             claim['verification_status']=check['status'];claim['checks']=['identity_passed','location_passed']+list(dict.fromkeys(check['checks']))
@@ -389,7 +398,7 @@ class EvidenceService:
             else:
                 final_answer_status='insufficient'
                 result['warnings'].append('No usable evidence was extracted from the selected context.')
-            result['limitations'].append('Machine support checks are not expert review. All claims require exact wording in every cited quotation; quantitative claims also require a safe source.')
+            result['limitations'].append(GENERATED_NOTICE)
             final_started=now()
             result['stages'].append({'stage':'finalize','started_at':final_started,'ended_at':None,'status':'running'})
             self._save(result)

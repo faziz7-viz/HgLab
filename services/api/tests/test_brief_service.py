@@ -26,7 +26,8 @@ def paper(evidence,context,hybrid,request):
     scenario=getattr(request,'param',None)
     m15_origin=scenario=='m15_origin'
     if m15_origin:scenario='origin_corpus'
-    primary_document,saved,_,snapshot=prepared(hybrid,**({'metadata_changes':{'pmid':'17'}} if m15_origin else {}),**({'text':'Illustrative context primary source. '+ ' '.join('primaryword'+chr(97+i) for i in range(20))} if scenario in ('extra_corpus','outside_registry','origin_corpus') else {}))
+    source_options = {'text':'Illustrative context. PNPLA3 variants were associated with increased hepatic fat accumulation in adults.'} if scenario == 'generated_answer' else {}
+    primary_document,saved,_,snapshot=prepared(hybrid,**({'metadata_changes':{'pmid':'17'}} if m15_origin else {}),**({'text':'Illustrative context primary source. '+ ' '.join('primaryword'+chr(97+i) for i in range(20))} if scenario in ('extra_corpus','outside_registry','origin_corpus') else source_options))
     outside_document=None;aux_snapshot=None
     if scenario in ('extra_corpus','outside_registry','origin_corpus'):
         from test_retrieval_service import selected
@@ -51,6 +52,7 @@ def paper(evidence,context,hybrid,request):
                 if scenario=='evidence_limit_unselected':result['items'].append({**result['items'][0],'limitations':['UNCHECKED_MODEL_CONTEXT: three independent studies.']})
             elif stage in ('draft','repair'):
                 item=data['evidence'][0];result={'claims':[{'claim_text':item['claim_text'],'evidence_ids':[item['id']],'limitations':[]}],'limitations':[],'unanswered_questions':[],'conflicts':[]}
+                if scenario=='generated_answer':result['claims'][0]['claim_text']='PNPLA3 variants were linked to more fat in the liver in adults.'
                 if scenario=='claim_limit_unselected':result['claims'].append({**result['claims'][0],'limitations':['UNCHECKED_MODEL_CONTEXT: three independent studies.']})
                 if scenario=='many_context':
                     result['limitations']=['Original limit '+str(i) for i in range(19)]
@@ -94,6 +96,20 @@ def create(paper):return paper['service'].create(paper['body'],uuid4())['brief']
 def verify(paper,brief):return paper['service'].verify(brief['id'],{'expected_revision_id':brief['revision_id']},uuid4())['brief']
 def export(paper,brief,format='markdown',mode='verified'):
     return paper['service'].export(brief['id'],{'expected_revision_id':brief['revision_id'],'format':format,'mode':mode},uuid4())['export']
+
+
+@pytest.mark.parametrize('paper',['generated_answer'],indirect=True)
+def test_generated_answer_survives_saved_readback_brief_verification_and_export(paper):
+    answer='PNPLA3 variants were linked to more fat in the liver in adults.'
+    draft=paper['evidence'].get(paper['draft']['id'])
+    assert draft['answer_status']=='supported' and draft['claims'][0]['claim_text']==answer
+    assert answer not in draft['citations'][0]['quote']
+    brief=verify(paper,create(paper))
+    assert brief['status']=='verified'
+    manifest=json.loads(export(paper,brief,'json')['content'])
+    assert any(answer in p for section in manifest['presentation']['sections'] if section['id']=='concise_answer' for p in section['paragraphs'])
+    assert manifest['presentation']['citations'][0]['quote']==draft['citations'][0]['quote']
+    assert manifest['provenance']['configuration']['evidence_checker_version']=='m08-v5'
 
 
 def test_new_brief_is_draft_then_exact_verified_export_preserves_sources_and_hashes(paper):

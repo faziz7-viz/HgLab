@@ -4,10 +4,11 @@ import html
 import json
 import re
 from .contracts import Manifest, ManifestCitation
+from app.evidence.policy import LEGACY_NOTICE, FIXED_NOTICES
 
 TITLES=('Question and scope','Concise answer','Supporting evidence','Conflicting and limiting evidence',
         'Cohort overlap and counting limitations','Unresolved questions','References','Method and provenance')
-FIXED_NOTICE='Machine support checks are not expert review. All claims require exact wording in every cited quotation; quantitative claims also require a safe source.'
+FIXED_NOTICE=LEGACY_NOTICE
 POLICY_NOTICE='Verification reuses semantic support only for exact original claim wording and reruns deterministic source and count checks. New scientific wording requires a new source review.'
 
 
@@ -15,7 +16,7 @@ def unverified_context(draft):
     if not draft:return []
     values=[]
     for key in ('limitations','unanswered_questions'):
-        values.extend(x for x in draft[key] if x and x!=FIXED_NOTICE)
+        values.extend(x for x in draft[key] if x and x not in FIXED_NOTICES)
     for conflict in draft['conflicts']:
         # Preserve structured conflict proposals as explicitly unverified data.
         values.append(json.dumps(conflict,sort_keys=True,ensure_ascii=False,separators=(',',':')))

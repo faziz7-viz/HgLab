@@ -806,3 +806,19 @@ footer { font-size:12px; border-top:1px solid var(--line); padding-top:20px; col
 .research-shell .removal-confirmation::backdrop { background:#24231f66; }
 .research-shell .removal-confirmation .hybrid-actions { flex-wrap:wrap; }
 .research-shell .draft-claim>.claim-checks { grid-area:checks; margin-block:8px; }
+
+/* Read the answer first; exact source checks remain available on demand. */
+.answer-prose { max-width:80ch; min-width:0; padding-block:8px 16px; overflow-wrap:anywhere; }
+.answer-paragraph { color:var(--ink); font-size:17px; line-height:1.8; margin:0 0 18px; }
+.research-shell .answer-citation { display:inline; margin-inline:3px; padding:2px 4px; border:0; border-radius:3px; background:transparent; color:var(--ink); font:inherit; font-size:.85em; font-weight:700; line-height:inherit; vertical-align:baseline; white-space:nowrap; text-decoration:underline; text-underline-offset:3px; cursor:pointer; }
+.research-shell .answer-citation:hover:not(:disabled) { background:#eeeae0; }
+.research-shell .answer-citation:focus-visible { outline:3px solid var(--focus); outline-offset:2px; }
+.answer-legacy { margin-top:18px; }
+.answer-unresolved { margin-block:16px; padding:16px; overflow-wrap:anywhere; }
+.answer-evidence-details { min-width:0; margin-block:20px; padding:16px; }
+.answer-evidence-details>summary { cursor:pointer; font-weight:600; }
+.answer-evidence-details .draft-claims { margin-bottom:0; }
+@media (max-width:520px) {
+  .answer-paragraph { font-size:16px; }
+  .answer-evidence-details { padding:12px; }
+}

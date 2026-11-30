@@ -2,7 +2,7 @@
 
 ## Product requirements and incremental build guide
 
-**Version:** 1.3
+**Version:** 1.4
 
 **Date:** October 30, 2026; implementation reconciliation November 22, 2026; problem statement and saved-paper experience refined November 30, 2026
 
@@ -167,6 +167,8 @@ Before running, expose unresolved entity matches, empty selected corpus, incompa
 **Purpose:** Let the researcher assess evidence before it becomes a brief.
 
 Lead with the answer, its supported and uncertain points, and an action to open the cited text. Keep **“Ask another question”** available so the researcher can return to the saved Library scope. If retrieved passages do not support a complete answer, show a partial answer or insufficient-evidence outcome without treating missing retrieval results as proof that no relevant finding exists in the literature. Human scientific review and all existing release gates remain required.
+
+**Generated-answer refinement, November 30:** Answer the question with complete, connected sentences in plain language. Supported explanations may faithfully paraphrase the selected evidence; exact quotations belong in the citation drawer. Show small citation controls beside answer points, collapse detailed checking records, and place unsupported points and unanswered questions separately. This changes the generation and verification policy for new runs; saved historical runs keep their original policy and wording. A citation by itself is not evidence that a generated statement is supported.
 
 Use a question-and-scope header, an evidence table or card list, and a source drawer. Evidence rows show a concise finding, source link, gene/variant, phenotype, population, study design, reported effect and uncertainty where present, source coverage, and verification state. Secondary tabs within this screen may show “Evidence”, “Cohorts and overlap”, and “Run details”.
 

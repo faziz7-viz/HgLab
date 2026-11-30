@@ -45,6 +45,17 @@ def test_pure_trace_has_actual_parallel_times_and_nested_embedding_without_text(
     assert all(node['inputs']==node['outputs']=={} for node in tree)
 
 
+@pytest.mark.parametrize('version',['m08-v4','m08-v5'])
+def test_trace_uses_saved_verification_policy(version):
+    parts=pure_trace_fixture()
+    parts[1]['profile']={'evidence':{'checker_version':version}}
+    parts[3].append({'stage':'verify_citations','revision':1,'payload':{
+        'claims':[{'verification_status':'supported'}],
+        'citations':[{'checker_version':version}]}})
+    node=next(n for n in pure_projection(parts) if n['name']=='verify_citations')
+    assert node['extra']['metadata']['checker_version']==version
+
+
 @pytest.mark.parametrize('field,value', [('execution_ms','PRIVATE_TRACE_SENTINEL'),('registry_revision',True),
     ('answer_status','PRIVATE_TRACE_SENTINEL'),('profile_id','PRIVATE_TRACE_SENTINEL')])
 def test_pure_trace_rejects_untyped_root_values(field,value):

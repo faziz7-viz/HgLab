@@ -98,7 +98,7 @@ def read_context(c, run, service):
     except ReviewError:
         return None
     try:
-        service.validate_pins(run)
+        service.validate_read_pins(run)
         if any(publication['study_ids'] for rec in data['payload']['records'] for publication in rec['publications']):
             from app.registry.service import RegistryService
             RegistryService(service.settings)._snapshot_detail(c,run['registry_snapshot_id'])

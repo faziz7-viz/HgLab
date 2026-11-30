@@ -15,10 +15,12 @@ export function runStorage():RunStorage {try{if(typeof window!=='undefined')retu
 const canonical=(v:unknown):string=>Array.isArray(v)?`[${v.map(canonical).join(',')}]`:v&&typeof v==='object'?`{${Object.entries(v).sort(([a],[b])=>a.localeCompare(b)).map(([k,x])=>`${JSON.stringify(k)}:${canonical(x)}`).join(',')}}`:JSON.stringify(v);
 async function digest(v:string){const bytes=await crypto.subtle.digest('SHA-256',new TextEncoder().encode(v));return Array.from(new Uint8Array(bytes),b=>b.toString(16).padStart(2,'0')).join('');}
 const CREATE_INDEX='m11:create:index';
-type SavedCreation={hash:string;key:string;id?:string;rejected?:boolean};
+// Include extraction changes without changing the citation verification policy.
+const GENERATION_POLICY='m08-v5-exact-extraction';
+type SavedCreation={hash:string;key:string;id?:string;rejected?:boolean;generationPolicy?:string};
 export type AdmissionState={busy:boolean;ambiguous:boolean;hasUnconfirmed:boolean;runId:string|null;error:string};
 export const emptyAdmission=():AdmissionState=>({busy:false,ambiguous:false,hasUnconfirmed:false,runId:null,error:''});
-/** Only hashes, opaque keys and accepted IDs persist; question/source text stays in memory. */
+/** Only request identities, policy and admission status persist; question/source text stays in memory. */
 export function createRunAdmission({request,onChange,storage=runStorage()}:{request:RequestJson;onChange:(state:AdmissionState)=>void;storage?:RunStorage}){
  let active=true,state=emptyAdmission(),frozen:RunRequest|null=null,ctrl:AbortController|null=null,scopeRevision=0;
  const publish=(patch:Partial<AdmissionState>)=>{if(active){state={...state,...patch};onChange(state);}};
@@ -31,12 +33,13 @@ export function createRunAdmission({request,onChange,storage=runStorage()}:{requ
    const payload=structuredClone(validateRunRequest(input));
    const hash=await digest(canonical(payload));if(!active)return;
    all=entries();saved=all.findLast(v=>v.hash===hash);
-   if(saved?.id&&!forceNew){if(revision===scopeRevision)publish({runId:saved.id,ambiguous:false});return;}
+   if(saved?.id&&!forceNew&&saved.generationPolicy===GENERATION_POLICY){if(revision===scopeRevision)publish({runId:saved.id,ambiguous:false});return;}
    // Every egress path must recover the same unresolved identity; rejected entries are not an exception.
    if(all.some(v=>v!==saved&&!v.id&&!v.rejected))throw Error('An unconfirmed review request exists. Re-enter its original question, snapshot, filters and external scope before starting another review.');
    if(revision!==scopeRevision)return;
    frozen=payload;
-   if(!saved||saved.id){saved={hash,key:crypto.randomUUID()};all.push(saved);}
+   // Older uncertain requests must recover their original key and policy before a later explicit upgrade.
+   if(!saved||saved.id){saved={hash,key:crypto.randomUUID(),generationPolicy:GENERATION_POLICY};all.push(saved);}
    // Every attempt must be durably unconfirmed before egress, including retries of rejected admissions.
    saved.rejected=false;
    // Admission cannot be sent without a durable key. A quota failure leaves no ambiguous POST.

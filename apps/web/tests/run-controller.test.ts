@@ -124,6 +124,45 @@ test('an explicit new review uses a fresh key after acceptance while ordinary re
  const saved=storage(),keys:string[]=[];const c=m.createRunAdmission({storage:saved,onChange:()=>{},request:async(_path:string,init:RequestInit)=>{keys.push(new Headers(init.headers).get('Idempotency-Key')!);return envelope;}});await c.submit(input);await c.submit(input);assert.equal(keys.length,1);await c.newReview(input);assert.equal(keys.length,2);assert.notEqual(keys[0],keys[1]);c.dispose();
 });
 
+test('legacy accepted requests receive one fresh generated-answer review while preserving saved history',async()=>{
+ for(const generationPolicy of ['m08-v5',undefined,'m08-v4']){
+  const saved=storage(),states:any[]=[],sent:{key:string;body:unknown}[]=[];
+  const request=async(_path:string,init:RequestInit)=>{sent.push({key:new Headers(init.headers).get('Idempotency-Key')!,body:JSON.parse(init.body as string)});return envelope;};
+  const old=m.createRunAdmission({storage:saved,onChange:()=>{},request});await old.submit(input);old.dispose();
+  const history=JSON.parse(saved.getItem('m11:create:index')!);delete history[0].generationPolicy;if(generationPolicy)history[0].generationPolicy=generationPolicy;saved.setItem('m11:create:index',JSON.stringify(history));
+  const current=m.createRunAdmission({storage:saved,onChange:(s:any)=>states.push(s),request});await current.submit(input);
+  assert.equal(sent.length,2);assert.notEqual(sent[0].key,sent[1].key);assert.deepEqual(sent[1].body,input);assert.equal(states.at(-1).runId,id);
+  const updated=JSON.parse(saved.getItem('m11:create:index')!);assert.equal(updated.length,2);assert.deepEqual(updated[0],history[0]);assert.equal(updated[1].hash,history[0].hash);assert.equal(updated[1].generationPolicy,'m08-v5-exact-extraction');
+  await current.submit(input);assert.equal(sent.length,2);current.dispose();
+  const reload=m.createRunAdmission({storage:saved,onChange:()=>{},request});await reload.submit(input);assert.equal(sent.length,2);reload.dispose();
+ }
+});
+
+test('legacy unknown admissions recover the original key before a later explicit policy upgrade',async()=>{
+ for(const generationPolicy of [undefined,'m08-v5']){
+ const saved=storage(),states:any[]=[],keys:string[]=[];let confirm=false;
+ const request=async(_path:string,init:RequestInit)=>{keys.push(new Headers(init.headers).get('Idempotency-Key')!);if(!confirm)throw Error('Accepted response lost');return envelope;};
+ const old=m.createRunAdmission({storage:saved,onChange:()=>{},request});await old.submit(input);old.dispose();
+ const history=JSON.parse(saved.getItem('m11:create:index')!);delete history[0].generationPolicy;if(generationPolicy)history[0].generationPolicy=generationPolicy;saved.setItem('m11:create:index',JSON.stringify(history));
+ const current=m.createRunAdmission({storage:saved,onChange:(s:any)=>states.push(s),request});assert.equal(states.at(-1).hasUnconfirmed,true);
+ await current.submit({...input,question:'Another scope'});assert.equal(keys.length,1);assert.deepEqual(JSON.parse(saved.getItem('m11:create:index')!),history);
+ await current.newReview(input);assert.equal(keys.length,2);assert.equal(keys[0],keys[1]);assert.equal(states.at(-1).ambiguous,true);
+ confirm=true;await current.retry();assert.equal(keys.length,3);assert.equal(keys[0],keys[2]);assert.equal(states.at(-1).runId,id);
+ const recovered=JSON.parse(saved.getItem('m11:create:index')!);assert.equal(recovered.length,1);assert.equal(recovered[0].generationPolicy,generationPolicy);
+ await current.submit(input);assert.equal(keys.length,4);assert.notEqual(keys[0],keys[3]);assert.equal(JSON.parse(saved.getItem('m11:create:index')!)[1].generationPolicy,'m08-v5-exact-extraction');
+ await current.submit(input);assert.equal(keys.length,4);current.dispose();
+ }
+});
+
+test('upgrading a legacy accepted request cannot bypass an unresolved request for another scope',async()=>{
+ const saved=storage(),states:any[]=[];let calls=0;
+ const request=async(_path:string,init:RequestInit)=>{calls++;if(JSON.parse(init.body as string).question!==input.question)throw Error('Response lost');return envelope;};
+ const old=m.createRunAdmission({storage:saved,onChange:()=>{},request});await old.submit(input);await old.submit({...input,question:'Unconfirmed scope'});old.dispose();
+ const history=JSON.parse(saved.getItem('m11:create:index')!);for(const entry of history)delete entry.generationPolicy;saved.setItem('m11:create:index',JSON.stringify(history));
+ const current=m.createRunAdmission({storage:saved,onChange:(s:any)=>states.push(s),request});await current.submit(input);
+ assert.equal(calls,2);assert.equal(states.at(-1).runId,null);assert.match(states.at(-1).error,/unconfirmed|original/i);assert.deepEqual(JSON.parse(saved.getItem('m11:create:index')!),history);current.dispose();
+});
+
 test('W1 rejected admission retry is durably unconfirmed before egress across reload',async()=>{
  for(const rejection of [{status:429,code:'RUN_CONCURRENCY_LIMIT'},{status:422,code:'SNAPSHOT_NOT_READY'}]){
   const saved=storage(),states:any[]=[],keys:string[]=[];let attempt=0;

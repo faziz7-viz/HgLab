@@ -30,7 +30,7 @@ def test_checker_receives_selected_mapping_context_and_rejects_omitted_negation(
     service._invoke=invoke
     service._verify({}, {}, [mapping], [claim], [citation], [record], 'support', 1000)
     assert seen and claim['verification_status']=='unresolved'
-    assert 'source_wording_passed' in claim['checks'] and 'support_unsupported' in claim['checks']
+    assert 'source_grounding_passed' in claim['checks'] and 'support_unsupported' in claim['checks']
 
 
 def test_checker_deduplicates_selected_mapping_across_claims():

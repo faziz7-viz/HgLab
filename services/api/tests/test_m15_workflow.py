@@ -84,6 +84,48 @@ def test_enriched_worker_freezes_export_and_withdraws_derived_content(paper,monk
         assert conn.execute('SELECT count(*) AS n FROM external_contexts WHERE run_id=%s',(rid,)).fetchone()['n']==0
         assert conn.execute('SELECT count(*) AS n FROM external_attempt_events WHERE run_id=%s',(rid,)).fetchone()['n']==0
 
+
+def test_historical_enriched_brief_uses_saved_profile_without_permitting_execution(paper,monkeypatch):
+    from copy import deepcopy
+    from app.retrieval.service import digest
+    from app.workflows.service import PROFILES, ReviewError
+    offline_child(monkeypatch)
+    reviews=paper['reviews'];rid=make_run(paper)
+    assert worker(paper).run_once(rid)
+    wire=reviews.evidence_view(rid,paper['evidence'],paper['registry'])
+    context_before=wire['external_context']
+    assert context_before and context_before['status']=='complete'
+    claims=[{'claim_id':claim['id'],'text':claim['claim_text']} for claim in wire['draft']['claims']]
+    brief=paper['service'].create(dict(run_id=rid,claims=claims,acknowledge_partial=False,notes=''),uuid4())['brief']
+    brief=verify(paper,brief)
+    saved=export(paper,brief,format='json')
+
+    newer=deepcopy(PROFILES[PROFILE]);newer['evidence']['prompt_hash']='a'*64
+    monkeypatch.setitem(PROFILES,PROFILE,newer)
+    assert reviews.view(rid)['external_context']==context_before
+    current=paper['service'].get(brief['id'])
+    assert current['availability']=='available' and current['status']=='verified'
+    assert paper['service'].get_export(saved['id'])['content']==saved['content']
+    run=reviews.get(rid)
+    with pytest.raises(ReviewError,match='CONFIGURATION_MISMATCH'):
+        reviews.validate_pins(run)
+    reviews.validate_read_pins(run)
+    for status in ('queued','running','failed','cancelled'):
+        with pytest.raises(ReviewError,match='CONFIGURATION_MISMATCH'):
+            reviews.validate_read_pins({**run,'status':status})
+    for fault in ('profile_hash','profile_id','external_flag'):
+        altered=deepcopy(run)
+        if fault=='profile_hash':altered['profile']['evidence']['prompt_hash']='b'*64
+        elif fault=='profile_id':altered['profile']['id']='papers-m11-v1'
+        else:altered['profile']['include_open_targets']=False
+        if fault!='profile_hash':altered['configuration_hash']=digest(altered['profile'])
+        with pytest.raises(ReviewError,match='CONFIGURATION_MISMATCH'):
+            reviews.validate_read_pins(altered)
+    with reviews.store.connect() as c:
+        c.execute("UPDATE documents SET state='removed' WHERE workspace_id=%s AND id=%s",(reviews.settings.workspace_id,wire['draft']['citations'][0]['document_id']))
+    assert reviews.view(rid)['external_context'] is None
+    assert paper['service'].get_export(saved['id'])['content'] is None
+
 def test_admitted_uncertain_attempt_is_not_reissued(paper,monkeypatch):
     from app.external_context.store import admit_attempt
     from app.external_context.runner import query

@@ -71,6 +71,18 @@ def service_fixture():
     return json.loads(Path(__file__).with_name('fixtures').joinpath('m12-service-output.json').read_text())
 
 
+def test_saved_legacy_brief_export_remains_byte_identical():
+    from app.briefs.render import artifact
+    fixture=service_fixture()
+    view=contracts().BriefView.model_validate(fixture['verified']['brief']).model_dump(mode='json')
+    assert view['provenance']['configuration']['evidence_checker_version']=='m08-v4'
+    for kind in ('json','markdown'):
+        saved=fixture['verified_'+kind]['export']
+        content,markdown_hash,manifest_hash=artifact(view,saved['id'],saved['created_at'],kind,'verified')
+        assert content==saved['content']
+        assert markdown_hash==saved['markdown_sha256'] and manifest_hash==saved['manifest_sha256']
+
+
 @pytest.mark.parametrize('fault',['verification_revision','verification_content','verification_basis','review_verification','history_gap','history_id','current_head','history_parent'])
 def test_green_brief_projection_cannot_bind_foreign_check_or_history(fault):
     value=service_fixture()['verified']['brief']

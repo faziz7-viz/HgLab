@@ -1,0 +1,134 @@
+{
+  "milestone": "M11",
+  "status": "agent-verified",
+  "human_approved": false,
+  "authorization": "Autonomous sequential work through M14; no deployment/publication or M15.",
+  "base_commit": "3660b10",
+  "backend": {
+    "full_passed": 1313,
+    "warnings": 13,
+    "seconds": 219.66,
+    "log": ".local/m11-backend-final2.log",
+    "additional_actual_postgres_saver_projection_passed": 1,
+    "saver_log": ".local/m11-saver-harness-green.log",
+    "note": "Full product suite plus subsequent affected helper/checker tests; counts are not additive unique-test totals.",
+    "affected_helper_checker": {
+      "passed": 417,
+      "log": ".local/m11-owned-readback-depth-final.log",
+      "note": "223 harness +194 independent checker; pure, not live evidence."
+    },
+    "trace_pure": {
+      "passed": 34,
+      "deselected": 1,
+      "log": ".local/m11-trace-pure-depth-final.log"
+    },
+    "supplemental_mixed_run": {
+      "passed": 452,
+      "note": "A mistaken test selection also included one isolated random-workspace PostgreSQL/client-double test. Cleanup passed; no paid/cloud call. Correct pure selections rerun separately."
+    }
+  },
+  "web": {
+    "passed": 256,
+    "typecheck": "passed",
+    "production_build": "passed",
+    "log_prefix": ".local/m11-web-whole-review-final-"
+  },
+  "live": {
+    "status": "passed",
+    "source_run_id": "d7a442ab-8b64-4b91-ba93-fa5df6f4636f",
+    "draft_id": "8c7bec9e-00c4-46f5-bffc-4234b93dcd51",
+    "trace_id": "ab4de7fd-bfe5-47bf-a22a-3913b37f8000",
+    "actual_worker_kill_recovery_resume": true,
+    "source_status": "completed",
+    "supported_claims": 1,
+    "events_verified": 34,
+    "generation_calls": 3,
+    "repair_calls": 0,
+    "new_estimated_usd": 0.006105,
+    "reused_estimated_usd": 0.00200046,
+    "reserved_usd": 0,
+    "uncertain_usd": 0,
+    "cost_status": "partial",
+    "source_reexecution": false,
+    "private_report": ".local/m11-continuation-20261104.json",
+    "original_failed_report_preserved_sha256": "213eefd1b7898b91332212a42faf0cf32cb1049a3efc5a35af37e4a04e7c3b46",
+    "trace": {
+      "scope": "private_trace_readback",
+      "trace_id": "ab4de7fd-bfe5-47bf-a22a-3913b37f8000",
+      "children": 20,
+      "empty_payloads": true,
+      "sentinels_absent": true,
+      "parallel_branch_timing": true,
+      "expected_nodes_verified": 21
+    },
+    "source": {
+      "scope": "source_bindings",
+      "availability": "available",
+      "supported_claims": 1
+    },
+    "stage_history": {
+      "scope": "terminal_stage_replay",
+      "run_id": "d7a442ab-8b64-4b91-ba93-fa5df6f4636f",
+      "events": 34,
+      "terminal_status": "completed"
+    },
+    "queued_cancel": {
+      "run_id": "a7a4179a-1ddd-4161-98eb-85bfce468adb",
+      "status": "cancelled",
+      "calls": 0,
+      "reserved_usd": 0.0
+    },
+    "empty_scope": {
+      "run_id": "54468392-ef8c-4c5a-aeec-7db6e305fabf",
+      "status": "insufficient",
+      "calls": 0,
+      "usage": {
+        "generation_calls": 0,
+        "repair_count": 0,
+        "embedding_calls": 0,
+        "rerank_calls": 0,
+        "graph_queries": 0,
+        "new_estimated_usd": 0,
+        "reused_estimated_usd": 0,
+        "reserved_usd": 0,
+        "uncertain_usd": 0,
+        "cost_status": "partial",
+        "uncertain": false
+      }
+    }
+  },
+  "retained_failed_evidence": [
+    ".local/m11-live-20261104.json",
+    ".local/m11-readback-schema-check.json",
+    ".local/m11-source-readonly-diagnostic.json",
+    ".local/m11-source-trace-diagnostic.json"
+  ],
+  "source_readonly_diagnostic": ".local/m11-source-readonly-diagnostic-v2.json",
+  "review": {
+    "status": "closed-no-outstanding-material-findings",
+    "report": ".superpowers/sdd/2026-11-03-m11/whole-m11-review.md",
+    "fixed": [
+      "Provider journal replay and uncertain cost holds",
+      "Canonical stage pins, owner fencing, source withdrawal and atomic final publication",
+      "SSE terminal/rotation interleavings and local-stage deadlines",
+      "Ambiguous admission persistence, including post-commit5xx",
+      "First queued cancellation202 acknowledgement proxy contract",
+      "Conservative graph coverage and source-unavailable publication",
+      "Bounded sanitized trace delivery and private readback transport",
+      "Actual saver bookkeeping, UTC ownership timestamp, frozen metadata pin reader and service readback schema parity"
+    ],
+    "native_ui": "unavailable: browser inventory empty and native Chrome cgWindowNotFound; no visual/keyboard/narrow-screen/hydration pass"
+  },
+  "limitations": [
+    "Source support is one exact quotation, not a comprehensive expert answer or human scientific review.",
+    "Actual source context/retrieval reuse is separately attributed; no new embedding/rerank call was claimed.",
+    "Graph usage counts saved results, not attempted graph queries.",
+    "Cancellation cannot undo already submitted provider calls; a rare terminal/cancel acknowledgement race may require authoritative reload.",
+    "True simultaneous source-withdrawal/publication race was not executed; deterministic revocation/late-write/rollback tests and transaction-lock review passed.",
+    "Stage deadlines are cooperative application bounds; local memory/disk caps are not hard total quotas.",
+    "Costs are partial estimates, not billing reconciliation.",
+    "Thirteen existing upstream LangSmith deprecation warnings remain."
+  ],
+  "app_url": "http://127.0.0.1:3000",
+  "opening_instructions": "README.md; docs/m11-walkthrough.md"
+}

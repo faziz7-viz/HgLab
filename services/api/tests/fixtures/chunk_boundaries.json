@@ -1,0 +1,462 @@
+{
+  "label": "Illustrative — not research evidence.",
+  "semantic_boundary": {
+    "markers": [
+      "ILLUSTRATIVE_CLAIM",
+      "ILLUSTRATIVE_QUALIFICATION"
+    ],
+    "description": "The illustrative claim and its limiting qualification are separated by more than 800 tokens in one section. No tested configuration includes both in a single chunk. This is a boundary limitation for future retrieval evaluation, not a measured retrieval failure."
+  },
+  "spans": [
+    {
+      "section_path": [
+        "Long section"
+      ],
+      "kind": "paragraph",
+      "paragraph_id": "long-1",
+      "raw_text": "ILLUSTRATIVE_CLAIM: This made-up example reports an apparent association. Intermediate method notes describe the illustrative sample, assay, handling, and unrelated processing details. Intermediate method notes describe the illustrative sample, assay, handling, and unrelated processing details. Intermediate method notes describe the illustrative sample, assay, handling, and unrelated processing details. Intermediate method notes describe the illustrative sample, assay, handling, and unrelated processing details. Intermediate method notes describe the illustrative sample, assay, handling, and unrelated processing details. Intermediate method notes describe the illustrative sample, assay, handling, and unrelated processing details. Intermediate method notes describe the illustrative sample, assay, handling, and unrelated processing details. Intermediate method notes describe the illustrative sample, assay, handling, and unrelated processing details. Intermediate method notes describe the illustrative sample, assay, handling, and unrelated processing details. Intermediate method notes describe the illustrative sample, assay, handling, and unrelated processing details. Intermediate method notes describe the illustrative sample, assay, handling, and unrelated processing details. Intermediate method notes describe the illustrative sample, assay, handling, and unrelated processing details. Intermediate method notes describe the illustrative sample, assay, handling, and unrelated processing details. Intermediate method notes describe the illustrative sample, assay, handling, and unrelated processing details. Intermediate method notes describe the illustrative sample, assay, handling, and unrelated processing details. Intermediate method notes describe the illustrative sample, assay, handling, and unrelated processing details. Intermediate method notes describe the illustrative sample, assay, handling, and unrelated processing details. Intermediate method notes describe the illustrative sample, assay, handling, and unrelated processing details. Intermediate method notes describe the illustrative sample, assay, handling, and unrelated processing details. Intermediate method notes describe the illustrative sample, assay, handling, and unrelated processing details. Intermediate method notes describe the illustrative sample, assay, handling, and unrelated processing details. Intermediate method notes describe the illustrative sample, assay, handling, and unrelated processing details. Intermediate method notes describe the illustrative sample, assay, handling, and unrelated processing details. Intermediate method notes describe the illustrative sample, assay, handling, and unrelated processing details. Intermediate method notes describe the illustrative sample, assay, handling, and unrelated processing details. Intermediate method notes describe the illustrative sample, assay, handling, and unrelated processing details. Intermediate method notes describe the illustrative sample, assay, handling, and unrelated processing details. Intermediate method notes describe the illustrative sample, assay, handling, and unrelated processing details. Intermediate method notes describe the illustrative sample, assay, handling, and unrelated processing details. Intermediate method notes describe the illustrative sample, assay, handling, and unrelated processing details. Intermediate method notes describe the illustrative sample, assay, handling, and unrelated processing details. Intermediate method notes describe the illustrative sample, assay, handling, and unrelated processing details. Intermediate method notes describe the illustrative sample, assay, handling, and unrelated processing details. Intermediate method notes describe the illustrative sample, assay, handling, and unrelated processing details. Intermediate method notes describe the illustrative sample, assay, handling, and unrelated processing details. Intermediate method notes describe the illustrative sample, assay, handling, and unrelated processing details. Intermediate method notes describe the illustrative sample, assay, handling, and unrelated processing details. Intermediate method notes describe the illustrative sample, assay, handling, and unrelated processing details. Intermediate method notes describe the illustrative sample, assay, handling, and unrelated processing details. Intermediate method notes describe the illustrative sample, assay, handling, and unrelated processing details. Intermediate method notes describe the illustrative sample, assay, handling, and unrelated processing details. Intermediate method notes describe the illustrative sample, assay, handling, and unrelated processing details. Intermediate method notes describe the illustrative sample, assay, handling, and unrelated processing details. Intermediate method notes describe the illustrative sample, assay, handling, and unrelated processing details. Intermediate method notes describe the illustrative sample, assay, handling, and unrelated processing details. Intermediate method notes describe the illustrative sample, assay, handling, and unrelated processing details. Intermediate method notes describe the illustrative sample, assay, handling, and unrelated processing details. Intermediate method notes describe the illustrative sample, assay, handling, and unrelated processing details. Intermediate method notes describe the illustrative sample, assay, handling, and unrelated processing details. Intermediate method notes describe the illustrative sample, assay, handling, and unrelated processing details. Intermediate method notes describe the illustrative sample, assay, handling, and unrelated processing details. Intermediate method notes describe the illustrative sample, assay, handling, and unrelated processing details. Intermediate method notes describe the illustrative sample, assay, handling, and unrelated processing details. Intermediate method notes describe the illustrative sample, assay, handling, and unrelated processing details. Intermediate method notes describe the illustrative sample, assay, handling, and unrelated processing details. Intermediate method notes describe the illustrative sample, assay, handling, and unrelated processing details. Intermediate method notes describe the illustrative sample, assay, handling, and unrelated processing details. Intermediate method notes describe the illustrative sample, assay, handling, and unrelated processing details. Intermediate method notes describe the illustrative sample, assay, handling, and unrelated processing details. Intermediate method notes describe the illustrative sample, assay, handling, and unrelated processing details. Intermediate method notes describe the illustrative sample, assay, handling, and unrelated processing details. Intermediate method notes describe the illustrative sample, assay, handling, and unrelated processing details. Intermediate method notes describe the illustrative sample, assay, handling, and unrelated processing details. Intermediate method notes describe the illustrative sample, assay, handling, and unrelated processing details. Intermediate method notes describe the illustrative sample, assay, handling, and unrelated processing details. Intermediate method notes describe the illustrative sample, assay, handling, and unrelated processing details. Intermediate method notes describe the illustrative sample, assay, handling, and unrelated processing details. Intermediate method notes describe the illustrative sample, assay, handling, and unrelated processing details. Intermediate method notes describe the illustrative sample, assay, handling, and unrelated processing details. Intermediate method notes describe the illustrative sample, assay, handling, and unrelated processing details. Intermediate method notes describe the illustrative sample, assay, handling, and unrelated processing details. Intermediate method notes describe the illustrative sample, assay, handling, and unrelated processing details. Intermediate method notes describe the illustrative sample, assay, handling, and unrelated processing details. Intermediate method notes describe the illustrative sample, assay, handling, and unrelated processing details. Intermediate method notes describe the illustrative sample, assay, handling, and unrelated processing details. Intermediate method notes describe the illustrative sample, assay, handling, and unrelated processing details. Intermediate method notes describe the illustrative sample, assay, handling, and unrelated processing details. Intermediate method notes describe the illustrative sample, assay, handling, and unrelated processing details. Intermediate method notes describe the illustrative sample, assay, handling, and unrelated processing details. Intermediate method notes describe the illustrative sample, assay, handling, and unrelated processing details. Intermediate method notes describe the illustrative sample, assay, handling, and unrelated processing details. Intermediate method notes describe the illustrative sample, assay, handling, and unrelated processing details. Intermediate method notes describe the illustrative sample, assay, handling, and unrelated processing details. Intermediate method notes describe the illustrative sample, assay, handling, and unrelated processing details. Intermediate method notes describe the illustrative sample, assay, handling, and unrelated processing details. Intermediate method notes describe the illustrative sample, assay, handling, and unrelated processing details. Intermediate method notes describe the illustrative sample, assay, handling, and unrelated processing details. Intermediate method notes describe the illustrative sample, assay, handling, and unrelated processing details. Intermediate method notes describe the illustrative sample, assay, handling, and unrelated processing details. Intermediate method notes describe the illustrative sample, assay, handling, and unrelated processing details. Intermediate method notes describe the illustrative sample, assay, handling, and unrelated processing details. Intermediate method notes describe the illustrative sample, assay, handling, and unrelated processing details. Intermediate method notes describe the illustrative sample, assay, handling, and unrelated processing details. Intermediate method notes describe the illustrative sample, assay, handling, and unrelated processing details. Intermediate method notes describe the illustrative sample, assay, handling, and unrelated processing details. Intermediate method notes describe the illustrative sample, assay, handling, and unrelated processing details. Intermediate method notes describe the illustrative sample, assay, handling, and unrelated processing details. Intermediate method notes describe the illustrative sample, assay, handling, and unrelated processing details. Intermediate method notes describe the illustrative sample, assay, handling, and unrelated processing details. Intermediate method notes describe the illustrative sample, assay, handling, and unrelated processing details. Intermediate method notes describe the illustrative sample, assay, handling, and unrelated processing details. Intermediate method notes describe the illustrative sample, assay, handling, and unrelated processing details. Intermediate method notes describe the illustrative sample, assay, handling, and unrelated processing details. Intermediate method notes describe the illustrative sample, assay, handling, and unrelated processing details. Intermediate method notes describe the illustrative sample, assay, handling, and unrelated processing details. Intermediate method notes describe the illustrative sample, assay, handling, and unrelated processing details. Intermediate method notes describe the illustrative sample, assay, handling, and unrelated processing details. Intermediate method notes describe the illustrative sample, assay, handling, and unrelated processing details. Intermediate method notes describe the illustrative sample, assay, handling, and unrelated processing details. Intermediate method notes describe the illustrative sample, assay, handling, and unrelated processing details.  ILLUSTRATIVE_QUALIFICATION: The apparent association applies only to the toy subgroup and does not establish a general effect.\n\n"
+    },
+    {
+      "section_path": [
+        "Short section"
+      ],
+      "kind": "paragraph",
+      "paragraph_id": "short-1",
+      "raw_text": "Illustrative — not research evidence. This short section stays small."
+    },
+    {
+      "section_path": [
+        "Safe table"
+      ],
+      "kind": "caption",
+      "table_id": "illustrative-safe",
+      "raw_text": "Illustrative — not research evidence. Simple table with explicit column headers."
+    },
+    {
+      "section_path": [
+        "Safe table"
+      ],
+      "kind": "table",
+      "table_id": "illustrative-safe",
+      "table_rows": [
+        [
+          "Illustrative group",
+          "Value (mmol/L)"
+        ],
+        [
+          "Example row 001",
+          "1"
+        ],
+        [
+          "Example row 002",
+          "2"
+        ],
+        [
+          "Example row 003",
+          "3"
+        ],
+        [
+          "Example row 004",
+          "4"
+        ],
+        [
+          "Example row 005",
+          "5"
+        ],
+        [
+          "Example row 006",
+          "6"
+        ],
+        [
+          "Example row 007",
+          "7"
+        ],
+        [
+          "Example row 008",
+          "8"
+        ],
+        [
+          "Example row 009",
+          "9"
+        ],
+        [
+          "Example row 010",
+          "10"
+        ],
+        [
+          "Example row 011",
+          "11"
+        ],
+        [
+          "Example row 012",
+          "12"
+        ],
+        [
+          "Example row 013",
+          "13"
+        ],
+        [
+          "Example row 014",
+          "14"
+        ],
+        [
+          "Example row 015",
+          "15"
+        ],
+        [
+          "Example row 016",
+          "16"
+        ],
+        [
+          "Example row 017",
+          "17"
+        ],
+        [
+          "Example row 018",
+          "18"
+        ],
+        [
+          "Example row 019",
+          "19"
+        ],
+        [
+          "Example row 020",
+          "20"
+        ],
+        [
+          "Example row 021",
+          "21"
+        ],
+        [
+          "Example row 022",
+          "22"
+        ],
+        [
+          "Example row 023",
+          "23"
+        ],
+        [
+          "Example row 024",
+          "24"
+        ],
+        [
+          "Example row 025",
+          "25"
+        ],
+        [
+          "Example row 026",
+          "26"
+        ],
+        [
+          "Example row 027",
+          "27"
+        ],
+        [
+          "Example row 028",
+          "28"
+        ],
+        [
+          "Example row 029",
+          "29"
+        ],
+        [
+          "Example row 030",
+          "30"
+        ],
+        [
+          "Example row 031",
+          "31"
+        ],
+        [
+          "Example row 032",
+          "32"
+        ],
+        [
+          "Example row 033",
+          "33"
+        ],
+        [
+          "Example row 034",
+          "34"
+        ],
+        [
+          "Example row 035",
+          "35"
+        ],
+        [
+          "Example row 036",
+          "36"
+        ],
+        [
+          "Example row 037",
+          "37"
+        ],
+        [
+          "Example row 038",
+          "38"
+        ],
+        [
+          "Example row 039",
+          "39"
+        ],
+        [
+          "Example row 040",
+          "40"
+        ],
+        [
+          "Example row 041",
+          "41"
+        ],
+        [
+          "Example row 042",
+          "42"
+        ],
+        [
+          "Example row 043",
+          "43"
+        ],
+        [
+          "Example row 044",
+          "44"
+        ],
+        [
+          "Example row 045",
+          "45"
+        ],
+        [
+          "Example row 046",
+          "46"
+        ],
+        [
+          "Example row 047",
+          "47"
+        ],
+        [
+          "Example row 048",
+          "48"
+        ],
+        [
+          "Example row 049",
+          "49"
+        ],
+        [
+          "Example row 050",
+          "50"
+        ],
+        [
+          "Example row 051",
+          "51"
+        ],
+        [
+          "Example row 052",
+          "52"
+        ],
+        [
+          "Example row 053",
+          "53"
+        ],
+        [
+          "Example row 054",
+          "54"
+        ],
+        [
+          "Example row 055",
+          "55"
+        ],
+        [
+          "Example row 056",
+          "56"
+        ],
+        [
+          "Example row 057",
+          "57"
+        ],
+        [
+          "Example row 058",
+          "58"
+        ],
+        [
+          "Example row 059",
+          "59"
+        ],
+        [
+          "Example row 060",
+          "60"
+        ],
+        [
+          "Example row 061",
+          "61"
+        ],
+        [
+          "Example row 062",
+          "62"
+        ],
+        [
+          "Example row 063",
+          "63"
+        ],
+        [
+          "Example row 064",
+          "64"
+        ],
+        [
+          "Example row 065",
+          "65"
+        ],
+        [
+          "Example row 066",
+          "66"
+        ],
+        [
+          "Example row 067",
+          "67"
+        ],
+        [
+          "Example row 068",
+          "68"
+        ],
+        [
+          "Example row 069",
+          "69"
+        ],
+        [
+          "Example row 070",
+          "70"
+        ],
+        [
+          "Example row 071",
+          "71"
+        ],
+        [
+          "Example row 072",
+          "72"
+        ],
+        [
+          "Example row 073",
+          "73"
+        ],
+        [
+          "Example row 074",
+          "74"
+        ],
+        [
+          "Example row 075",
+          "75"
+        ],
+        [
+          "Example row 076",
+          "76"
+        ],
+        [
+          "Example row 077",
+          "77"
+        ],
+        [
+          "Example row 078",
+          "78"
+        ],
+        [
+          "Example row 079",
+          "79"
+        ],
+        [
+          "Example row 080",
+          "80"
+        ],
+        [
+          "Example row 081",
+          "81"
+        ],
+        [
+          "Example row 082",
+          "82"
+        ],
+        [
+          "Example row 083",
+          "83"
+        ],
+        [
+          "Example row 084",
+          "84"
+        ],
+        [
+          "Example row 085",
+          "85"
+        ],
+        [
+          "Example row 086",
+          "86"
+        ],
+        [
+          "Example row 087",
+          "87"
+        ],
+        [
+          "Example row 088",
+          "88"
+        ],
+        [
+          "Example row 089",
+          "89"
+        ],
+        [
+          "Example row 090",
+          "90"
+        ]
+      ],
+      "table_header_rows": 1,
+      "raw_text": "Illustrative group\tValue (mmol/L)\nExample row 001\t1\nExample row 002\t2\nExample row 003\t3\nExample row 004\t4\nExample row 005\t5\nExample row 006\t6\nExample row 007\t7\nExample row 008\t8\nExample row 009\t9\nExample row 010\t10\nExample row 011\t11\nExample row 012\t12\nExample row 013\t13\nExample row 014\t14\nExample row 015\t15\nExample row 016\t16\nExample row 017\t17\nExample row 018\t18\nExample row 019\t19\nExample row 020\t20\nExample row 021\t21\nExample row 022\t22\nExample row 023\t23\nExample row 024\t24\nExample row 025\t25\nExample row 026\t26\nExample row 027\t27\nExample row 028\t28\nExample row 029\t29\nExample row 030\t30\nExample row 031\t31\nExample row 032\t32\nExample row 033\t33\nExample row 034\t34\nExample row 035\t35\nExample row 036\t36\nExample row 037\t37\nExample row 038\t38\nExample row 039\t39\nExample row 040\t40\nExample row 041\t41\nExample row 042\t42\nExample row 043\t43\nExample row 044\t44\nExample row 045\t45\nExample row 046\t46\nExample row 047\t47\nExample row 048\t48\nExample row 049\t49\nExample row 050\t50\nExample row 051\t51\nExample row 052\t52\nExample row 053\t53\nExample row 054\t54\nExample row 055\t55\nExample row 056\t56\nExample row 057\t57\nExample row 058\t58\nExample row 059\t59\nExample row 060\t60\nExample row 061\t61\nExample row 062\t62\nExample row 063\t63\nExample row 064\t64\nExample row 065\t65\nExample row 066\t66\nExample row 067\t67\nExample row 068\t68\nExample row 069\t69\nExample row 070\t70\nExample row 071\t71\nExample row 072\t72\nExample row 073\t73\nExample row 074\t74\nExample row 075\t75\nExample row 076\t76\nExample row 077\t77\nExample row 078\t78\nExample row 079\t79\nExample row 080\t80\nExample row 081\t81\nExample row 082\t82\nExample row 083\t83\nExample row 084\t84\nExample row 085\t85\nExample row 086\t86\nExample row 087\t87\nExample row 088\t88\nExample row 089\t89\nExample row 090\t90"
+    },
+    {
+      "section_path": [
+        "Safe table"
+      ],
+      "kind": "paragraph",
+      "table_id": "illustrative-safe",
+      "raw_text": "Illustrative footnote: values use mmol/L. Consult the linked caption and footnote before interpreting numbers."
+    },
+    {
+      "section_path": [
+        "Unsafe table"
+      ],
+      "kind": "caption",
+      "table_id": "illustrative-unsafe",
+      "raw_text": "Illustrative — not research evidence. Legacy table with uncertain header structure."
+    },
+    {
+      "section_path": [
+        "Unsafe table"
+      ],
+      "kind": "table",
+      "table_id": "illustrative-unsafe",
+      "table_rows": [
+        [
+          "Group",
+          "Value"
+        ],
+        [
+          "Example only",
+          "30"
+        ]
+      ],
+      "raw_text": "Group\tValue\nExample only\t30"
+    },
+    {
+      "section_path": [
+        "Unsafe table"
+      ],
+      "kind": "paragraph",
+      "table_id": "illustrative-unsafe",
+      "raw_text": "Illustrative footnote: this legacy value must not support numeric extraction."
+    },
+    {
+      "section_path": [
+        "Unicode and repeats"
+      ],
+      "kind": "paragraph",
+      "paragraph_id": "unicode-1",
+      "raw_text": "  🧬 é 漢字 <|endoftext|> repeated exact phrase.\n\n  🧬 é 漢字 <|endoftext|> repeated exact phrase.\n\n  🧬 é 漢字 <|endoftext|> repeated exact phrase.\n\n  🧬 é 漢字 <|endoftext|> repeated exact phrase.\n\n  🧬 é 漢字 <|endoftext|> repeated exact phrase.\n\n  🧬 é 漢字 <|endoftext|> repeated exact phrase.\n\n  🧬 é 漢字 <|endoftext|> repeated exact phrase.\n\n  🧬 é 漢字 <|endoftext|> repeated exact phrase.\n\n  🧬 é 漢字 <|endoftext|> repeated exact phrase.\n\n  🧬 é 漢字 <|endoftext|> repeated exact phrase.\n\n  🧬 é 漢字 <|endoftext|> repeated exact phrase.\n\n  🧬 é 漢字 <|endoftext|> repeated exact phrase.\n\n  🧬 é 漢字 <|endoftext|> repeated exact phrase.\n\n  🧬 é 漢字 <|endoftext|> repeated exact phrase.\n\n  🧬 é 漢字 <|endoftext|> repeated exact phrase.\n\n  🧬 é 漢字 <|endoftext|> repeated exact phrase.\n\n  🧬 é 漢字 <|endoftext|> repeated exact phrase.\n\n  🧬 é 漢字 <|endoftext|> repeated exact phrase.\n\n  🧬 é 漢字 <|endoftext|> repeated exact phrase.\n\n  🧬 é 漢字 <|endoftext|> repeated exact phrase.\n\n"
+    }
+  ],
+  "warnings": []
+}

@@ -1,0 +1,542 @@
+{
+  "milestone": "M06",
+  "status": "awaiting_learner_review",
+  "checked_date": "2026-11-01",
+  "timezone": "America/New_York",
+  "authorization": {
+    "message": "works- move to next milestone",
+    "scope": "M06 only",
+    "M07_authorized": false,
+    "learner_M06_understanding_confirmed": false
+  },
+  "first_case": {
+    "gene": "HSD17B13",
+    "disease": "metabolic liver disease",
+    "configurable": true
+  },
+  "baseline": {
+    "backend_tests": 388,
+    "web_tests": 91,
+    "commit": "1a406b2"
+  },
+  "local_checks": {
+    "backend_final_full_suite": {
+      "passed": 555,
+      "failed": 0,
+      "seconds": 50.45,
+      "warnings": "13 existing LangSmith deprecation warnings"
+    },
+    "subsequent_trace_helper_focused_tests": {
+      "passed": 2,
+      "failed": 0,
+      "scope": "batch read-back and rate-limit no-retry; only smoke helper changed after full suite"
+    },
+    "web_tests": 120,
+    "typecheck": "passed",
+    "production_build": "passed",
+    "offline_smoke": {
+      "hand_computed_rrf": "passed",
+      "stable_tie_and_dedup": "passed",
+      "missing_branch_zero": "passed",
+      "unknown_filter_rules": "passed",
+      "network_calls": 0
+    },
+    "independent_review": "component reviews, one integrated broad review, scoped fix reviews and narrow trace-helper review clean",
+    "resolved_findings": [
+      "exact rational RRF tie order",
+      "full-text response boundary",
+      "late parent-status response invalidation",
+      "adjacent HGVS/variant punctuation",
+      "shared M05/M06 uncertain embedding guard",
+      "OpenAPI FilterSpec reference",
+      "content-free local audit projection"
+    ],
+    "trace_check_failure_and_resolution": "Initial live attempt hit LangSmith HTTP 429; helper changed from repeated root/child lookups to one batch, with no immediate retry. Final complete live check passed.",
+    "final_offline_rerun": "passed; the latest .local/m06-smoke.json now records this offline run, while this tracked file retains the earlier completed live evidence"
+  },
+  "live_check": {
+    "status": "passed",
+    "report_checked_at_utc": "2026-11-01T03:59:47.887225+00:00",
+    "dense_snapshot_id": "75d37704-3ea5-5cb2-a054-18408c21abc1",
+    "hybrid_snapshot_id": "7672a950-1098-56b0-99e7-0e959b838510",
+    "ready_attempt": 1,
+    "chunk_count": 46,
+    "members": [
+      {
+        "document_id": "2c6dc7b6-6730-45f1-aa73-c37d6bb931b3",
+        "version_id": "261b64b3-cf6d-4cac-bf0f-bb8ab717bf4b",
+        "metadata_revision_id": "19fbc50c-dea5-45a5-b27a-efe2420c7bd9",
+        "chunk_set_id": "93adb8bc-5309-5853-9aed-9cd1b48d4aa3",
+        "title": "Combined effects of PNPLA3, TM6SF2 and HSD17B13 variants on severity of biopsy-proven non-alcoholic fatty liver disease",
+        "coverage": "full_text",
+        "chunk_count": 46
+      }
+    ],
+    "searches": {
+      "exact_topic": {
+        "search_id": "167baac7-af95-45cf-884d-9e3235f51f3d",
+        "cached": true,
+        "scope_counts": {
+          "total_documents": 1,
+          "total_chunks": 46,
+          "eligible_documents": 1,
+          "eligible_chunks": 46,
+          "excluded_unknown_documents": 0,
+          "excluded_unknown_chunks": 0
+        },
+        "filters": {
+          "year_min": null,
+          "year_max": null,
+          "source_types": [],
+          "full_text_only": false,
+          "human_status": null,
+          "target_ids": [],
+          "phenotype_ids": [],
+          "ancestries": [],
+          "include_unknown": false
+        },
+        "candidate_count": 45,
+        "result_count": 45,
+        "branch_counts": {
+          "dense": 40,
+          "lexical": 40
+        },
+        "usage": {
+          "input_tokens": 0,
+          "embedding_calls": 0,
+          "cache_hits": 1,
+          "estimated_embedding_usd": 0,
+          "reserved_embedding_usd": 0,
+          "cost_status": "partial",
+          "uncertain": false,
+          "read_units": 1,
+          "write_units": 0
+        },
+        "canonical_text_scope_and_rrf_verified": true,
+        "trace_id": "a6858199-3509-4cde-9ea6-2d54d05fbef4",
+        "top_candidates": [
+          {
+            "chunk_id": "229cc5be-0a4a-5f3c-9187-851e0ebf68c3",
+            "rank": 1,
+            "dense_rank": 1,
+            "lexical_rank": 2,
+            "score": 0.03252247488101533,
+            "section_path": [
+              "Discussion"
+            ]
+          },
+          {
+            "chunk_id": "f87fa9b7-0f9a-56c0-970d-ccb79cf1c0f9",
+            "rank": 2,
+            "dense_rank": 4,
+            "lexical_rank": 1,
+            "score": 0.03201844262295082,
+            "section_path": [
+              "Abstract",
+              "Design"
+            ]
+          },
+          {
+            "chunk_id": "19f5948a-172c-55dc-a892-515fea50e0d6",
+            "rank": 3,
+            "dense_rank": 12,
+            "lexical_rank": 4,
+            "score": 0.029513888888888888,
+            "section_path": [
+              "Abstract",
+              "kwd-group1"
+            ]
+          },
+          {
+            "chunk_id": "2375f520-5274-584d-aa5b-d6af7d1bc36b",
+            "rank": 4,
+            "dense_rank": 14,
+            "lexical_rank": 7,
+            "score": 0.02843888664784187,
+            "section_path": [
+              "Results",
+              "Combination effects of PNPLA3, TM6SF2 and HSD17B13 on disease severity"
+            ]
+          },
+          {
+            "chunk_id": "3c354bc4-1519-5926-acfb-f9f6fb2c5aec",
+            "rank": 5,
+            "dense_rank": 8,
+            "lexical_rank": 14,
+            "score": 0.02821939586645469,
+            "section_path": [
+              "Associated Data"
+            ]
+          }
+        ]
+      },
+      "paraphrase": {
+        "search_id": "9054a1fa-958d-43ae-bf2c-630c11f65f02",
+        "cached": true,
+        "scope_counts": {
+          "total_documents": 1,
+          "total_chunks": 46,
+          "eligible_documents": 1,
+          "eligible_chunks": 46,
+          "excluded_unknown_documents": 0,
+          "excluded_unknown_chunks": 0
+        },
+        "filters": {
+          "year_min": null,
+          "year_max": null,
+          "source_types": [],
+          "full_text_only": false,
+          "human_status": null,
+          "target_ids": [],
+          "phenotype_ids": [],
+          "ancestries": [],
+          "include_unknown": false
+        },
+        "candidate_count": 44,
+        "result_count": 44,
+        "branch_counts": {
+          "dense": 40,
+          "lexical": 40
+        },
+        "usage": {
+          "input_tokens": 0,
+          "embedding_calls": 0,
+          "cache_hits": 1,
+          "estimated_embedding_usd": 0,
+          "reserved_embedding_usd": 0,
+          "cost_status": "partial",
+          "uncertain": false,
+          "read_units": 1,
+          "write_units": 0
+        },
+        "canonical_text_scope_and_rrf_verified": true,
+        "trace_id": "934a51dd-5202-488b-a04c-6aebf9b27c13",
+        "top_candidates": [
+          {
+            "chunk_id": "229cc5be-0a4a-5f3c-9187-851e0ebf68c3",
+            "rank": 1,
+            "dense_rank": 1,
+            "lexical_rank": 4,
+            "score": 0.03201844262295082,
+            "section_path": [
+              "Discussion"
+            ]
+          },
+          {
+            "chunk_id": "388d931b-2f14-5131-acab-b66edad87ead",
+            "rank": 2,
+            "dense_rank": 5,
+            "lexical_rank": 12,
+            "score": 0.029273504273504274,
+            "section_path": [
+              "Results",
+              "Combination effects of PNPLA3, TM6SF2 and HSD17B13 on disease severity"
+            ]
+          },
+          {
+            "chunk_id": "231a4670-8fe0-5189-b577-a5d611200647",
+            "rank": 3,
+            "dense_rank": 13,
+            "lexical_rank": 5,
+            "score": 0.029083245521601686,
+            "section_path": [
+              "Results",
+              "TM6SF2 and severity of non-alcoholic fatty liver disease"
+            ]
+          },
+          {
+            "chunk_id": "333aeee7-fdb3-5d29-802f-3da10c47cb0a",
+            "rank": 4,
+            "dense_rank": 9,
+            "lexical_rank": 11,
+            "score": 0.028577260665441927,
+            "section_path": [
+              "Results",
+              "PNPLA3 and severity of non-alcoholic fatty liver disease"
+            ]
+          },
+          {
+            "chunk_id": "19f5948a-172c-55dc-a892-515fea50e0d6",
+            "rank": 5,
+            "dense_rank": 21,
+            "lexical_rank": 2,
+            "score": 0.028474711270410194,
+            "section_path": [
+              "Abstract",
+              "kwd-group1"
+            ]
+          }
+        ]
+      },
+      "year_full_text": {
+        "search_id": "972a115d-fe1b-41fd-a362-c0b6d0924d5a",
+        "cached": true,
+        "scope_counts": {
+          "total_documents": 1,
+          "total_chunks": 46,
+          "eligible_documents": 1,
+          "eligible_chunks": 46,
+          "excluded_unknown_documents": 0,
+          "excluded_unknown_chunks": 0
+        },
+        "filters": {
+          "year_min": 2021,
+          "year_max": 2021,
+          "source_types": [],
+          "full_text_only": true,
+          "human_status": null,
+          "target_ids": [],
+          "phenotype_ids": [],
+          "ancestries": [],
+          "include_unknown": false
+        },
+        "candidate_count": 45,
+        "result_count": 45,
+        "branch_counts": {
+          "dense": 40,
+          "lexical": 40
+        },
+        "usage": {
+          "input_tokens": 0,
+          "embedding_calls": 0,
+          "cache_hits": 1,
+          "estimated_embedding_usd": 0,
+          "reserved_embedding_usd": 0,
+          "cost_status": "partial",
+          "uncertain": false,
+          "read_units": 1,
+          "write_units": 0
+        },
+        "canonical_text_scope_and_rrf_verified": true,
+        "trace_id": "b9239613-79db-4852-8ffb-8ad577fc3d06",
+        "top_candidates": [
+          {
+            "chunk_id": "229cc5be-0a4a-5f3c-9187-851e0ebf68c3",
+            "rank": 1,
+            "dense_rank": 1,
+            "lexical_rank": 2,
+            "score": 0.03252247488101533,
+            "section_path": [
+              "Discussion"
+            ]
+          },
+          {
+            "chunk_id": "f87fa9b7-0f9a-56c0-970d-ccb79cf1c0f9",
+            "rank": 2,
+            "dense_rank": 4,
+            "lexical_rank": 1,
+            "score": 0.03201844262295082,
+            "section_path": [
+              "Abstract",
+              "Design"
+            ]
+          },
+          {
+            "chunk_id": "19f5948a-172c-55dc-a892-515fea50e0d6",
+            "rank": 3,
+            "dense_rank": 12,
+            "lexical_rank": 4,
+            "score": 0.029513888888888888,
+            "section_path": [
+              "Abstract",
+              "kwd-group1"
+            ]
+          },
+          {
+            "chunk_id": "2375f520-5274-584d-aa5b-d6af7d1bc36b",
+            "rank": 4,
+            "dense_rank": 14,
+            "lexical_rank": 7,
+            "score": 0.02843888664784187,
+            "section_path": [
+              "Results",
+              "Combination effects of PNPLA3, TM6SF2 and HSD17B13 on disease severity"
+            ]
+          },
+          {
+            "chunk_id": "3c354bc4-1519-5926-acfb-f9f6fb2c5aec",
+            "rank": 5,
+            "dense_rank": 8,
+            "lexical_rank": 14,
+            "score": 0.02821939586645469,
+            "section_path": [
+              "Associated Data"
+            ]
+          }
+        ]
+      },
+      "zero_scope": {
+        "search_id": "acb41e6d-f073-459f-b1be-b973d5318caf",
+        "cached": true,
+        "scope_counts": {
+          "total_documents": 1,
+          "total_chunks": 46,
+          "eligible_documents": 0,
+          "eligible_chunks": 0,
+          "excluded_unknown_documents": 0,
+          "excluded_unknown_chunks": 0
+        },
+        "filters": {
+          "year_min": 2022,
+          "year_max": null,
+          "source_types": [],
+          "full_text_only": true,
+          "human_status": null,
+          "target_ids": [],
+          "phenotype_ids": [],
+          "ancestries": [],
+          "include_unknown": false
+        },
+        "candidate_count": 0,
+        "result_count": 0,
+        "branch_counts": {
+          "dense": 0,
+          "lexical": 0
+        },
+        "usage": {
+          "input_tokens": 0,
+          "embedding_calls": 0,
+          "cache_hits": 0,
+          "estimated_embedding_usd": 0,
+          "reserved_embedding_usd": 0,
+          "cost_status": "partial",
+          "uncertain": false,
+          "read_units": 0,
+          "write_units": 0
+        },
+        "canonical_text_scope_and_rrf_verified": true,
+        "trace_id": "07eade87-dc25-460b-b5cb-628e5dc2417c",
+        "top_candidates": []
+      }
+    },
+    "repeat_snapshot_reused": true,
+    "repeat_query_cached": true,
+    "embedding_ledger_before": {
+      "calls": 6,
+      "tokens": 17797,
+      "estimated_embedding_usd": 0.00035593999999999996,
+      "uncertain": 0
+    },
+    "embedding_ledger_after": {
+      "calls": 6,
+      "tokens": 17797,
+      "estimated_embedding_usd": 0.00035593999999999996,
+      "uncertain": 0
+    },
+    "new_embedding_calls_during_bounded_check": 0,
+    "accounting_note": "Preflight ledger totals are not the historical M05 exercise totals or a total-M06 attribution. Cached result usage belongs to original searches; each of the three original nonempty searches reported one read unit. Reconciliation/storage costs are not a complete dollar total.",
+    "trace_readback": {
+      "status": "passed",
+      "query_batches": 1,
+      "records_checked": 35,
+      "traces": [
+        {
+          "trace_id": "b9ed0506-8cbf-4f44-bc0d-94d24d7741c1",
+          "child_count": 5,
+          "empty_inputs_outputs": true,
+          "safe_metadata_checked": true
+        },
+        {
+          "trace_id": "a6858199-3509-4cde-9ea6-2d54d05fbef4",
+          "child_count": 7,
+          "empty_inputs_outputs": true,
+          "safe_metadata_checked": true
+        },
+        {
+          "trace_id": "934a51dd-5202-488b-a04c-6aebf9b27c13",
+          "child_count": 7,
+          "empty_inputs_outputs": true,
+          "safe_metadata_checked": true
+        },
+        {
+          "trace_id": "b9239613-79db-4852-8ffb-8ad577fc3d06",
+          "child_count": 7,
+          "empty_inputs_outputs": true,
+          "safe_metadata_checked": true
+        },
+        {
+          "trace_id": "07eade87-dc25-460b-b5cb-628e5dc2417c",
+          "child_count": 4,
+          "empty_inputs_outputs": true,
+          "safe_metadata_checked": true
+        }
+      ]
+    }
+  },
+  "manual_relevance": {
+    "status": "completed",
+    "method": "Read canonical leading passages and compare dense, lexical and fused ranks for the exact-ID question and paraphrase.",
+    "direct_result_chunk_id": "b1391c7d-b1ec-57d8-91a3-f20c2b9ae96b",
+    "exact_topic_ranks": {
+      "dense": 3,
+      "lexical": 32,
+      "fused": 11
+    },
+    "paraphrase_ranks": {
+      "dense": 3,
+      "lexical": 31,
+      "fused": 10
+    },
+    "observation": "More distinct candidates, but direct HSD17B13 Results moved lower. Keyword/administrative and other-gene passages ranked high. No improvement, benchmark or scientific-support claim.",
+    "comparison_document": "m06-walkthrough.md"
+  },
+  "browser": {
+    "status": "passed",
+    "surface": "native Chrome",
+    "desktop": [
+      "saved ready selection",
+      "exact question via Tab/Space",
+      "canonical source inspection with highlighted excerpts",
+      "year/full-text and zero-scope checks"
+    ],
+    "narrow": {
+      "width_css_px": 390,
+      "height_css_px": 844,
+      "method": "script-free iframe preview, not physical device",
+      "checks": [
+        "paraphrase search",
+        "wrapped long passage and source controls",
+        "branch comparison table",
+        "editable gene hint",
+        "result invalidation on setting edit"
+      ]
+    },
+    "limitation": "No manual valid nondefault RRF-k execution claimed; numeric entry automation was unreliable. Automated contract/service tests cover valid nondefault settings and bounds.",
+    "restored": "direct Question page, default hints, ready hybrid selected; temporary preview server stopped"
+  },
+  "rulings": [
+    {
+      "decision": "Dedicated local milestone branch in existing checkout",
+      "basis": "Preserve learner artifacts and private local configuration",
+      "cost_if_wrong": "local rework"
+    },
+    {
+      "decision": "Approved PRD plus explicit M06 progression supplies design authorization",
+      "basis": "Routine choices preserve the contract",
+      "cost_if_wrong": "local rework"
+    },
+    {
+      "decision": "Parallel disjoint implementation, serialized database tests",
+      "basis": "Independent modules with explicit contracts",
+      "cost_if_wrong": "integration rework; findings corrected and reviewed"
+    },
+    {
+      "decision": "Bounded necessary reads use the already approved paid project",
+      "basis": "M06 progression authorizes existing-service testing; original restriction prohibits paid setup",
+      "cost_if_wrong": "bounded existing-plan read charges; no new resource or subscription"
+    }
+  ],
+  "scope_limits": {
+    "new_index": false,
+    "new_service": false,
+    "new_subscription": false,
+    "reranking": false,
+    "generation": false,
+    "M00_generation_model_smoke": "not_run"
+  },
+  "remaining": [
+    "Learner walkthrough and questions",
+    "M06 understanding confirmation and explicit M07 approval"
+  ],
+  "prd_sha256": "38c39b524201720e7fedfc2286589fad6789f02e015d6d04acefacb802a51b10"
+}

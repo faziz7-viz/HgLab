@@ -1,0 +1,643 @@
+{
+  "milestone": "M05",
+  "checked_at": "2026-11-01T03:22:45.197494+00:00",
+  "dimension_mismatch": {
+    "dimensions_submitted": 1535,
+    "required_dimensions": 1536,
+    "rejected": true,
+    "transport_calls": 0,
+    "provider_calls": 0
+  },
+  "live_status": "passed",
+  "generation_calls": 0,
+  "live": {
+    "snapshot": {
+      "id": "75d37704-3ea5-5cb2-a054-18408c21abc1",
+      "status": "dense_ready",
+      "created_at": "2026-11-01T03:20:32.475723Z",
+      "config": {
+        "model": "text-embedding-3-small",
+        "dimensions": 1536,
+        "metric": "cosine",
+        "normalization_version": "m05-input-v1",
+        "config_hash": "d3503bd6ceccfa1136b53b1e5b08174be59f8aea45edaa1c6666d13c096f0cdc"
+      },
+      "configuration_hash": "fa1957b3c098ba9461b8ce1e5e1d80b1397d099fa61d7dbf7d613759f876b1e2",
+      "members": [
+        {
+          "document_id": "2c6dc7b6-6730-45f1-aa73-c37d6bb931b3",
+          "version_id": "261b64b3-cf6d-4cac-bf0f-bb8ab717bf4b",
+          "metadata_revision_id": "19fbc50c-dea5-45a5-b27a-efe2420c7bd9",
+          "chunk_set_id": "93adb8bc-5309-5853-9aed-9cd1b48d4aa3",
+          "title": "Combined effects of PNPLA3, TM6SF2 and HSD17B13 variants on severity of biopsy-proven non-alcoholic fatty liver disease",
+          "coverage": "full_text",
+          "chunk_count": 46
+        }
+      ],
+      "chunk_count": 46,
+      "attempt": 1,
+      "max_attempts": 3,
+      "retryable": false,
+      "error_code": null,
+      "usage": {
+        "input_tokens": 10049,
+        "embedding_calls": 2,
+        "cache_hits": 0,
+        "estimated_embedding_usd": 0.00020098000000000002,
+        "reserved_embedding_usd": 0.00020098000000000002,
+        "cost_status": "partial",
+        "uncertain": false,
+        "read_units": 0,
+        "write_units": 0
+      },
+      "events": [
+        {
+          "id": "87b63afd-c187-4a3f-8471-ba9b85f2360a",
+          "stage": "validate_scope",
+          "status": "succeeded",
+          "started_at": "2026-11-01T03:20:33.291147Z",
+          "ended_at": "2026-11-01T03:20:33.361162Z",
+          "elapsed_ms": 63.41,
+          "counts": {
+            "chunks": 46
+          }
+        },
+        {
+          "id": "327d53be-87ba-47de-9960-375844174417",
+          "stage": "embed",
+          "status": "succeeded",
+          "started_at": "2026-11-01T03:20:33.364410Z",
+          "ended_at": "2026-11-01T03:20:36.237316Z",
+          "elapsed_ms": 2869.72,
+          "counts": {
+            "inputs": 46
+          }
+        },
+        {
+          "id": "a819ff34-0198-4d87-b1d7-8aedde0c677b",
+          "stage": "upsert",
+          "status": "succeeded",
+          "started_at": "2026-11-01T03:20:36.263390Z",
+          "ended_at": "2026-11-01T03:20:37.375409Z",
+          "elapsed_ms": 1106.985,
+          "counts": {
+            "chunks": 46
+          }
+        },
+        {
+          "id": "880ec622-5c77-47b0-9c2d-dba20bc722d2",
+          "stage": "reconcile",
+          "status": "succeeded",
+          "started_at": "2026-11-01T03:20:37.386648Z",
+          "ended_at": "2026-11-01T03:20:37.888324Z",
+          "elapsed_ms": 493.135,
+          "counts": {
+            "expected": 46
+          }
+        },
+        {
+          "id": "e6835cb2-4cb5-4281-9b5b-a2ecd7a8654d",
+          "stage": "finalize",
+          "status": "succeeded",
+          "started_at": "2026-11-01T03:20:37.895510Z",
+          "ended_at": "2026-11-01T03:20:37.928232Z",
+          "elapsed_ms": 26.025,
+          "counts": {
+            "chunks": 46
+          }
+        }
+      ],
+      "trace_id": "19c97ee3-d135-4ddc-b8c2-0fb0d6ad619c",
+      "trace_delivery_status": "submitted"
+    },
+    "source_option": {
+      "document_id": "2c6dc7b6-6730-45f1-aa73-c37d6bb931b3",
+      "version_id": "261b64b3-cf6d-4cac-bf0f-bb8ab717bf4b",
+      "metadata_revision_id": "19fbc50c-dea5-45a5-b27a-efe2420c7bd9",
+      "chunk_set_id": "93adb8bc-5309-5853-9aed-9cd1b48d4aa3",
+      "title": "Combined effects of PNPLA3, TM6SF2 and HSD17B13 variants on severity of biopsy-proven non-alcoholic fatty liver disease",
+      "coverage": "full_text",
+      "chunk_count": 46,
+      "embedding_input_tokens": 10049,
+      "max_tokens": 500,
+      "overlap_tokens": 75,
+      "created_at": "2026-10-31T16:17:33.620316Z"
+    },
+    "initial_snapshot_reused": true,
+    "repeat_snapshot_reused": true,
+    "repeat_snapshot_usage_unchanged": true,
+    "exact_topic": {
+      "search_id": "40c161d6-a66b-41a6-904c-674665aa910d",
+      "result_count": 40,
+      "canonical_text_and_scope_verified": true,
+      "cached": true,
+      "rejected_count": 0,
+      "warnings": [],
+      "usage": {
+        "input_tokens": 22,
+        "embedding_calls": 1,
+        "cache_hits": 0,
+        "estimated_embedding_usd": 4.4e-07,
+        "reserved_embedding_usd": 4.4e-07,
+        "cost_status": "partial",
+        "uncertain": false,
+        "read_units": 1,
+        "write_units": 0
+      },
+      "trace_id": "4cce6b42-d576-4c7d-b87a-dba4405309ca",
+      "trace_delivery_status": "submitted",
+      "stages": [
+        {
+          "id": "fbd6e74b-3ffb-41d6-8c27-2f250c75080a",
+          "stage": "validate_scope",
+          "status": "succeeded",
+          "started_at": "2026-11-01T03:20:39.137654Z",
+          "ended_at": "2026-11-01T03:20:39.159169Z",
+          "elapsed_ms": 17.946,
+          "counts": {
+            "chunks": 46
+          }
+        },
+        {
+          "id": "0ed1703d-b0aa-4c2a-8487-7d058086a589",
+          "stage": "normalize_query",
+          "status": "succeeded",
+          "started_at": "2026-11-01T03:20:39.163404Z",
+          "ended_at": "2026-11-01T03:20:39.167802Z",
+          "elapsed_ms": 0.009,
+          "counts": {
+            "inputs": 1
+          }
+        },
+        {
+          "id": "79bad9b6-41c6-4cc9-bb40-c29d9d1d084f",
+          "stage": "embed",
+          "status": "succeeded",
+          "started_at": "2026-11-01T03:20:39.171215Z",
+          "ended_at": "2026-11-01T03:20:39.865961Z",
+          "elapsed_ms": 691.583,
+          "counts": {
+            "inputs": 1
+          }
+        },
+        {
+          "id": "16ccb4a1-678a-4581-9035-035500471c35",
+          "stage": "retrieve_dense",
+          "status": "succeeded",
+          "started_at": "2026-11-01T03:20:39.872752Z",
+          "ended_at": "2026-11-01T03:20:40.111269Z",
+          "elapsed_ms": 232.851,
+          "counts": {}
+        },
+        {
+          "id": "4bca9088-2402-48d4-9bdc-3986e2aade58",
+          "stage": "finalize",
+          "status": "succeeded",
+          "started_at": "2026-11-01T03:20:40.118433Z",
+          "ended_at": "2026-11-01T03:20:40.145954Z",
+          "elapsed_ms": 20.51,
+          "counts": {
+            "rejected": 0,
+            "candidates": 40
+          }
+        }
+      ],
+      "top_candidates": [
+        {
+          "chunk_id": "229cc5be-0a4a-5f3c-9187-851e0ebf68c3",
+          "rank": 1,
+          "score": 0.715956509,
+          "section_path": [
+            "Discussion"
+          ],
+          "text_hash": "6437964516fc51fad5791571f6713d03260b98d87befd54fb9a546763187f0d3"
+        },
+        {
+          "chunk_id": "c1daa150-cd17-55ff-bfe2-a1c78d4e5ab2",
+          "rank": 2,
+          "score": 0.706229508,
+          "section_path": [
+            "Methods",
+            "Genotyping"
+          ],
+          "text_hash": "096cf5207e4868d5c95253c7ee443f925bde15b84ae5d4ea458bbd5ecc4496af"
+        },
+        {
+          "chunk_id": "b1391c7d-b1ec-57d8-91a3-f20c2b9ae96b",
+          "rank": 3,
+          "score": 0.696805477,
+          "section_path": [
+            "Results",
+            "HSD17B13 and severity of non-alcoholic fatty liver disease"
+          ],
+          "text_hash": "606dd2835dfa461adb47aa63add98589ab94a5e33d80a99224939476ae88d56a"
+        },
+        {
+          "chunk_id": "f87fa9b7-0f9a-56c0-970d-ccb79cf1c0f9",
+          "rank": 4,
+          "score": 0.690498173,
+          "section_path": [
+            "Abstract",
+            "Design"
+          ],
+          "text_hash": "0031f36590a72489840ff3619a2de8c0a2f4b2ae838c496a7a348de6923e67a4"
+        },
+        {
+          "chunk_id": "ea4364e2-2ad8-5207-aa2d-16984206766e",
+          "rank": 5,
+          "score": 0.686074078,
+          "section_path": [
+            "Results",
+            "Combination effects of PNPLA3, TM6SF2 and HSD17B13 on disease severity"
+          ],
+          "text_hash": "fd0105ab26b0376abbb9377d89afb024b533ebcb232af1a86449efefb6b6463c"
+        }
+      ]
+    },
+    "paraphrase": {
+      "search_id": "f44548ea-ae8f-44e1-b945-4cca275d2528",
+      "result_count": 40,
+      "canonical_text_and_scope_verified": true,
+      "cached": true,
+      "rejected_count": 0,
+      "warnings": [],
+      "usage": {
+        "input_tokens": 22,
+        "embedding_calls": 1,
+        "cache_hits": 0,
+        "estimated_embedding_usd": 4.4e-07,
+        "reserved_embedding_usd": 4.4e-07,
+        "cost_status": "partial",
+        "uncertain": false,
+        "read_units": 1,
+        "write_units": 0
+      },
+      "trace_id": "b1975312-0d2a-4198-9304-21da7c88bbaf",
+      "trace_delivery_status": "submitted",
+      "stages": [
+        {
+          "id": "0523daa8-d72f-4f0a-8501-95cda0ba3970",
+          "stage": "validate_scope",
+          "status": "succeeded",
+          "started_at": "2026-11-01T03:20:41.703917Z",
+          "ended_at": "2026-11-01T03:20:41.722566Z",
+          "elapsed_ms": 15.498,
+          "counts": {
+            "chunks": 46
+          }
+        },
+        {
+          "id": "9e0dedaa-0abe-4041-8921-31143e8366d7",
+          "stage": "normalize_query",
+          "status": "succeeded",
+          "started_at": "2026-11-01T03:20:41.725818Z",
+          "ended_at": "2026-11-01T03:20:41.729114Z",
+          "elapsed_ms": 0.008,
+          "counts": {
+            "inputs": 1
+          }
+        },
+        {
+          "id": "2a6a02fa-41d9-4d54-9ff1-dee288e70a0d",
+          "stage": "embed",
+          "status": "succeeded",
+          "started_at": "2026-11-01T03:20:41.732911Z",
+          "ended_at": "2026-11-01T03:20:42.155210Z",
+          "elapsed_ms": 419.057,
+          "counts": {
+            "inputs": 1
+          }
+        },
+        {
+          "id": "eaf824e0-26ad-4746-9de9-718870017649",
+          "stage": "retrieve_dense",
+          "status": "succeeded",
+          "started_at": "2026-11-01T03:20:42.160833Z",
+          "ended_at": "2026-11-01T03:20:42.411124Z",
+          "elapsed_ms": 244.021,
+          "counts": {}
+        },
+        {
+          "id": "c1e7c539-0562-45c7-aa66-30d886ffa43f",
+          "stage": "finalize",
+          "status": "succeeded",
+          "started_at": "2026-11-01T03:20:42.417179Z",
+          "ended_at": "2026-11-01T03:20:42.442295Z",
+          "elapsed_ms": 19.087,
+          "counts": {
+            "rejected": 0,
+            "candidates": 40
+          }
+        }
+      ],
+      "top_candidates": [
+        {
+          "chunk_id": "229cc5be-0a4a-5f3c-9187-851e0ebf68c3",
+          "rank": 1,
+          "score": 0.703647912,
+          "section_path": [
+            "Discussion"
+          ],
+          "text_hash": "6437964516fc51fad5791571f6713d03260b98d87befd54fb9a546763187f0d3"
+        },
+        {
+          "chunk_id": "e142a01d-aeec-51b7-9a00-7f3a48a99649",
+          "rank": 2,
+          "score": 0.646647811,
+          "section_path": [
+            "Discussion"
+          ],
+          "text_hash": "3662d7872dc4504f638ba68fe3440220780759ea053512b90741568d425957f1"
+        },
+        {
+          "chunk_id": "b1391c7d-b1ec-57d8-91a3-f20c2b9ae96b",
+          "rank": 3,
+          "score": 0.628680348,
+          "section_path": [
+            "Results",
+            "HSD17B13 and severity of non-alcoholic fatty liver disease"
+          ],
+          "text_hash": "606dd2835dfa461adb47aa63add98589ab94a5e33d80a99224939476ae88d56a"
+        },
+        {
+          "chunk_id": "743dc087-55a0-583e-a607-581a15e6f1ad",
+          "rank": 4,
+          "score": 0.616291463,
+          "section_path": [
+            "Methods",
+            "Liver biopsy"
+          ],
+          "text_hash": "30c3b6687eed9a2cf523ab44db9b4e154a65fdc9f558345421aea33fb7de7a80"
+        },
+        {
+          "chunk_id": "388d931b-2f14-5131-acab-b66edad87ead",
+          "rank": 5,
+          "score": 0.60907197,
+          "section_path": [
+            "Results",
+            "Combination effects of PNPLA3, TM6SF2 and HSD17B13 on disease severity"
+          ],
+          "text_hash": "8a3b5156c8d5ddb3f31333616de038efd66be2ea845fe1813ed6afe6bb952dd9"
+        }
+      ]
+    },
+    "repeat_query": {
+      "search_id": "40c161d6-a66b-41a6-904c-674665aa910d",
+      "result_count": 40,
+      "canonical_text_and_scope_verified": true,
+      "cached": true,
+      "rejected_count": 0,
+      "warnings": [],
+      "usage": {
+        "input_tokens": 22,
+        "embedding_calls": 1,
+        "cache_hits": 0,
+        "estimated_embedding_usd": 4.4e-07,
+        "reserved_embedding_usd": 4.4e-07,
+        "cost_status": "partial",
+        "uncertain": false,
+        "read_units": 1,
+        "write_units": 0
+      },
+      "trace_id": "4cce6b42-d576-4c7d-b87a-dba4405309ca",
+      "trace_delivery_status": "submitted",
+      "stages": [
+        {
+          "id": "fbd6e74b-3ffb-41d6-8c27-2f250c75080a",
+          "stage": "validate_scope",
+          "status": "succeeded",
+          "started_at": "2026-11-01T03:20:39.137654Z",
+          "ended_at": "2026-11-01T03:20:39.159169Z",
+          "elapsed_ms": 17.946,
+          "counts": {
+            "chunks": 46
+          }
+        },
+        {
+          "id": "0ed1703d-b0aa-4c2a-8487-7d058086a589",
+          "stage": "normalize_query",
+          "status": "succeeded",
+          "started_at": "2026-11-01T03:20:39.163404Z",
+          "ended_at": "2026-11-01T03:20:39.167802Z",
+          "elapsed_ms": 0.009,
+          "counts": {
+            "inputs": 1
+          }
+        },
+        {
+          "id": "79bad9b6-41c6-4cc9-bb40-c29d9d1d084f",
+          "stage": "embed",
+          "status": "succeeded",
+          "started_at": "2026-11-01T03:20:39.171215Z",
+          "ended_at": "2026-11-01T03:20:39.865961Z",
+          "elapsed_ms": 691.583,
+          "counts": {
+            "inputs": 1
+          }
+        },
+        {
+          "id": "16ccb4a1-678a-4581-9035-035500471c35",
+          "stage": "retrieve_dense",
+          "status": "succeeded",
+          "started_at": "2026-11-01T03:20:39.872752Z",
+          "ended_at": "2026-11-01T03:20:40.111269Z",
+          "elapsed_ms": 232.851,
+          "counts": {}
+        },
+        {
+          "id": "4bca9088-2402-48d4-9bdc-3986e2aade58",
+          "stage": "finalize",
+          "status": "succeeded",
+          "started_at": "2026-11-01T03:20:40.118433Z",
+          "ended_at": "2026-11-01T03:20:40.145954Z",
+          "elapsed_ms": 20.51,
+          "counts": {
+            "rejected": 0,
+            "candidates": 40
+          }
+        }
+      ],
+      "top_candidates": [
+        {
+          "chunk_id": "229cc5be-0a4a-5f3c-9187-851e0ebf68c3",
+          "rank": 1,
+          "score": 0.715956509,
+          "section_path": [
+            "Discussion"
+          ],
+          "text_hash": "6437964516fc51fad5791571f6713d03260b98d87befd54fb9a546763187f0d3"
+        },
+        {
+          "chunk_id": "c1daa150-cd17-55ff-bfe2-a1c78d4e5ab2",
+          "rank": 2,
+          "score": 0.706229508,
+          "section_path": [
+            "Methods",
+            "Genotyping"
+          ],
+          "text_hash": "096cf5207e4868d5c95253c7ee443f925bde15b84ae5d4ea458bbd5ecc4496af"
+        },
+        {
+          "chunk_id": "b1391c7d-b1ec-57d8-91a3-f20c2b9ae96b",
+          "rank": 3,
+          "score": 0.696805477,
+          "section_path": [
+            "Results",
+            "HSD17B13 and severity of non-alcoholic fatty liver disease"
+          ],
+          "text_hash": "606dd2835dfa461adb47aa63add98589ab94a5e33d80a99224939476ae88d56a"
+        },
+        {
+          "chunk_id": "f87fa9b7-0f9a-56c0-970d-ccb79cf1c0f9",
+          "rank": 4,
+          "score": 0.690498173,
+          "section_path": [
+            "Abstract",
+            "Design"
+          ],
+          "text_hash": "0031f36590a72489840ff3619a2de8c0a2f4b2ae838c496a7a348de6923e67a4"
+        },
+        {
+          "chunk_id": "ea4364e2-2ad8-5207-aa2d-16984206766e",
+          "rank": 5,
+          "score": 0.686074078,
+          "section_path": [
+            "Results",
+            "Combination effects of PNPLA3, TM6SF2 and HSD17B13 on disease severity"
+          ],
+          "text_hash": "fd0105ab26b0376abbb9377d89afb024b533ebcb232af1a86449efefb6b6463c"
+        }
+      ]
+    },
+    "live_trace_readback": {
+      "status": "passed",
+      "traces": [
+        {
+          "trace_id": "19c97ee3-d135-4ddc-b8c2-0fb0d6ad619c",
+          "child_count": 5,
+          "url": "https://smith.langchain.com/o/3a4247b8-7e6c-440f-9c4e-bea5f7565023/projects/p/7ef4b929-c449-405a-9664-63c490e4ee36/r/19c97ee3-d135-4ddc-b8c2-0fb0d6ad619c?poll=true",
+          "empty_inputs_outputs": true,
+          "safe_metadata_checked": true
+        },
+        {
+          "trace_id": "4cce6b42-d576-4c7d-b87a-dba4405309ca",
+          "child_count": 5,
+          "url": "https://smith.langchain.com/o/3a4247b8-7e6c-440f-9c4e-bea5f7565023/projects/p/7ef4b929-c449-405a-9664-63c490e4ee36/r/4cce6b42-d576-4c7d-b87a-dba4405309ca?poll=true",
+          "empty_inputs_outputs": true,
+          "safe_metadata_checked": true
+        },
+        {
+          "trace_id": "b1975312-0d2a-4198-9304-21da7c88bbaf",
+          "child_count": 5,
+          "url": "https://smith.langchain.com/o/3a4247b8-7e6c-440f-9c4e-bea5f7565023/projects/p/7ef4b929-c449-405a-9664-63c490e4ee36/r/b1975312-0d2a-4198-9304-21da7c88bbaf?poll=true",
+          "empty_inputs_outputs": true,
+          "safe_metadata_checked": true
+        }
+      ]
+    },
+    "human_relevance_assessment": {
+      "status": "completed_separately_by_builder",
+      "reviewed_ranks": [
+        1,
+        2,
+        3
+      ],
+      "both_direct_results_rank": 3,
+      "direct_results_chunk_id": "b1391c7d-b1ec-57d8-91a3-f20c2b9ae96b",
+      "exact_topic": "Mixed HSD17B13/PNPLA3 Discussion, then Genotyping, then direct HSD17B13 Results.",
+      "paraphrase": "Same mixed Discussion, then PNPLA3-heavy Discussion, then same HSD17B13 Results.",
+      "limitations": "Small one-paper exercise. Background, heading-only and other-gene passages also rank. Similarity is neither scientific support nor benchmark quality."
+    }
+  },
+  "final_checked_at": "2026-11-01T03:30:26.285902+00:00",
+  "status": "awaiting_learner_review",
+  "backend_tests": {
+    "passed": 388,
+    "failed": 0,
+    "warnings": 13,
+    "warning_source": "Existing LangSmith Python deprecation",
+    "command": "uv run --frozen pytest -q",
+    "duration_seconds": 22.07
+  },
+  "web_tests": {
+    "passed": 91,
+    "failed": 0,
+    "command": "npm run test:web"
+  },
+  "typecheck": {
+    "passed": true,
+    "command": "npm run typecheck"
+  },
+  "production_build": {
+    "passed": true,
+    "command": "npm run build"
+  },
+  "actual_ledger_totals": {
+    "embedding_calls": 4,
+    "input_tokens": 10093,
+    "estimated_embedding_usd": 0.00020186,
+    "uncertain_reservations": 0,
+    "cost_status": "partial",
+    "excludes": [
+      "Pinecone usage",
+      "Pinecone storage",
+      "other services"
+    ]
+  },
+  "browser": {
+    "status": "passed",
+    "browser": "Native Safari",
+    "desktop": "Direct local Question page",
+    "narrow_css_pixels": [
+      390,
+      844
+    ],
+    "narrow_method": "Script-free local iframe preview; visual and native keyboard checks, not physical device or programmatic overflow measurement",
+    "checks": [
+      "snapshot selection and existing-snapshot reuse",
+      "exact question via keyboard and cached results",
+      "paraphrase via keyboard at narrow width and cached results",
+      "exact chunk and source excerpt inspection",
+      "snapshot IDs and configuration wrap",
+      "original saved-search accounting distinguished from current cache reuse",
+      "question edit clears results and inspection",
+      "source selection edit clears readiness and disables search"
+    ],
+    "screenshots": "Inspected during session; not committed",
+    "chrome": "No final M05 pass claimed; earlier connection stale"
+  },
+  "independent_review": {
+    "status": "approved_after_fixes",
+    "final_finding": "Ready status/list refresh now revalidates local eligibility and returns persisted revocation. Frozen membership and active indexing state preserved.",
+    "focused_tests_passed": 44
+  },
+  "approval": {
+    "paid_project_exception": "Approve this existing-plan setup and test",
+    "created_index": "human-genetics-m05-dense",
+    "existing_index_preserved": "human-genetics-m05",
+    "plan_changed": false,
+    "bounded_scope": {
+      "chunks": 46,
+      "unique_questions": 2
+    },
+    "m06_approved": false,
+    "m05_understanding_confirmed": false
+  },
+  "verification_history": [
+    "Initial live verification stopped during trace verification after indexing and searching succeeded; exact initial failure cause unproven. Later complete run read back all three roots and five children each.",
+    "A concurrent backend test invocation caused a DDL setup deadlock during intermediate work. Serialized full regression passed; final 388-test run had worker stopped."
+  ],
+  "known_limits": [
+    "M00 generation-model smoke remains unrun. Embedding access does not validate that model.",
+    "Dense retrieval only. No hybrid retrieval, answer generation or M06 implementation.",
+    "Provider operations use bounded requests and elapsed deadlines; one blocking I/O may overrun an elapsed guard by its timeout. Trace delivery occurs after retrieval.",
+    "Read/write units omitted by a provider are not proof of zero Pinecone charges.",
+    "Corpus currently one real paper, with preserved M04 table exclusions and chunk-boundary limitations."
+  ],
+  "prd_sha256": "38c39b524201720e7fedfc2286589fad6789f02e015d6d04acefacb802a51b10",
+  "post_restart_checks": {
+    "health": "200 ok",
+    "ready": "200 ready",
+    "snapshot": "200 dense_ready"
+  }
+}

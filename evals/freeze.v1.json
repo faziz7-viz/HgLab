@@ -1,0 +1,20 @@
+{
+  "benchmark_id": "hgel-p06-provisional-m13-v1",
+  "created_at": "2026-11-04T17:03:17.441161+00:00",
+  "files": {
+    "benchmark.v1.json": "6f028ac3d95483b4ec11adaeca84fdcdb83b5907c31cf97be55d809d7fae524b",
+    "configs/alternative.v1.json": "8ab83ebbffa11dae0b0b1cd01a462ae895a4065f70bbfb6d157252b76f61f165",
+    "configs/baseline.v1.json": "462e5bc8e845315b43e813cfc6023b638d7c50ad6b2fc4eee926a341c21da073",
+    "configs/sources.v1.json": "88e48aedd1aaa33396c0443a5e2852c9160f42a4efb979abc3815bd7e2f183ba",
+    "judgments.jsonl": "0e4675ecbb604c55b71b9b31ef279a635a4a42c98c2f5db5ab1f2a5d1570f9a6",
+    "questions.dev.jsonl": "2736111733e9e2cd0d76e58dfbf17d0c9e388886a53b16c6ed5d2bd58d00bea8",
+    "questions.heldout.jsonl": "752b082091190bc95fa357475b394528f34235cef5c4e130a5eb98b6af8d61b7"
+  },
+  "human_review_status": "pending",
+  "independent_review": {
+    "evidence_sha256": "0197b30795191e3e6a8656a49d67b43f6d4a79151fc27f2644608b152793a6bf",
+    "reviewer": "/root/m13_core_review independent core and dataset review",
+    "status": "agent_reviewed"
+  },
+  "schema_version": "m13-freeze-v1"
+}

@@ -1,0 +1,533 @@
+{
+  "checked_at": "2026-10-31T16:20:18.785911+00:00",
+  "status": "passed",
+  "model_or_embedding_calls": 0,
+  "mode": "live_and_fixtures",
+  "duplicate_token_ratio_definition": "Sum of measured narrative overlap and repeated-header token counts divided by total chunk text tokens; not an additive unique-token calculation.",
+  "coverage_definition": "Unicode source-span code points, excluding explicitly excluded spans and parser separators outside spans.",
+  "p06": {
+    "chunk_set_id": "93adb8bc-5309-5853-9aed-9cd1b48d4aa3",
+    "config": {
+      "max_tokens": 500,
+      "overlap_tokens": 75,
+      "tokenizer": "cl100k_base",
+      "tokenizer_version": "0.14.0",
+      "splitter_version": "m04-recursive-v1",
+      "boundary_policy": "paragraph-sentence-word-character-v1",
+      "context_policy": "title-section-v1",
+      "table_policy": "header-row-groups-v1"
+    },
+    "chunk_count": 46,
+    "parsed_artifact_hash": "edab8703962b0f286f1e4340e3040c9bf5f8fe12dac154d46a775362690df519",
+    "source_span_count": 85,
+    "excluded_span_count": 3,
+    "exclusions": [
+      {
+        "source_span_id": "32b7071a-31fb-438a-9c0d-a54f7a147522",
+        "section_path": [
+          "Results",
+          "PNPLA3 and severity of non-alcoholic fatty liver disease"
+        ],
+        "table_id": "Tab1",
+        "reason": "complex_table_requires_review"
+      },
+      {
+        "source_span_id": "bcb2a653-b3af-4948-89b1-d475164392ec",
+        "section_path": [
+          "Results",
+          "PNPLA3 and severity of non-alcoholic fatty liver disease"
+        ],
+        "table_id": "Tab2",
+        "reason": "complex_table_requires_review"
+      },
+      {
+        "source_span_id": "b4372e39-26fa-4c86-9adf-5e5a681ea75d",
+        "section_path": [
+          "Results",
+          "Combination effects of PNPLA3, TM6SF2 and HSD17B13 on disease severity"
+        ],
+        "table_id": "Tab3",
+        "reason": "complex_table_requires_review"
+      }
+    ],
+    "unique_source_characters": 27783,
+    "included_source_character_coverage": 1.0,
+    "excluded_source_characters": 4388,
+    "mapped_source_characters": 29774,
+    "repeated_source_characters": 1991,
+    "text_tokens": 8005,
+    "embedding_input_tokens": 10049,
+    "overlap_tokens": 450,
+    "repeated_header_tokens": 0,
+    "duplicate_token_ratio": 0.056215,
+    "maximum_actual_chunk_tokens": 499,
+    "exact_reconstruction_hashes_and_counts": "passed",
+    "bounded_source_context": "passed",
+    "document_id": "2c6dc7b6-6730-45f1-aa73-c37d6bb931b3",
+    "document_version_id": "261b64b3-cf6d-4cac-bf0f-bb8ab717bf4b",
+    "reused_same_snapshot": true,
+    "source_document_unchanged": true,
+    "inspection_samples": {
+      "long_first": {
+        "chunk_id": "67b8fb03-de31-5a95-823f-c58b55112b4b",
+        "ordinal": 28,
+        "section_path": [
+          "Discussion"
+        ],
+        "token_count": 403,
+        "overlap_token_count": 0,
+        "repeated_header_token_count": 0
+      },
+      "long_middle": {
+        "chunk_id": "a947032d-1336-5957-967d-39d151f968f9",
+        "ordinal": 31,
+        "section_path": [
+          "Discussion"
+        ],
+        "token_count": 337,
+        "overlap_token_count": 75,
+        "repeated_header_token_count": 0
+      },
+      "long_final": {
+        "chunk_id": "8f0a7faa-2a65-5ee8-86b9-69a4b279d80f",
+        "ordinal": 34,
+        "section_path": [
+          "Discussion"
+        ],
+        "token_count": 499,
+        "overlap_token_count": 75,
+        "repeated_header_token_count": 0
+      },
+      "short_section": {
+        "chunk_id": "bede99f6-0a81-50a0-a922-e1f00e05ad97",
+        "ordinal": 0,
+        "section_path": [
+          "Abstract"
+        ],
+        "token_count": 1,
+        "overlap_token_count": 0,
+        "repeated_header_token_count": 0
+      }
+    },
+    "method": "HTTP through local Next.js proxy on port 3000"
+  },
+  "fixtures": {
+    "label": "Illustrative — not research evidence.",
+    "workspace_id": "c8f54d8b-bf35-4781-87af-71e51bf10e44",
+    "method": "Production ingestion publication and chunk service; isolated PostgreSQL workspace and temporary artifacts",
+    "configurations": [
+      {
+        "chunk_set_id": "9ff0e702-c176-5fd5-8eee-b95572f884a6",
+        "config": {
+          "max_tokens": 500,
+          "overlap_tokens": 75,
+          "tokenizer": "cl100k_base",
+          "tokenizer_version": "0.14.0",
+          "splitter_version": "m04-recursive-v1",
+          "boundary_policy": "paragraph-sentence-word-character-v1",
+          "context_policy": "title-section-v1",
+          "table_policy": "header-row-groups-v1"
+        },
+        "chunk_count": 13,
+        "parsed_artifact_hash": "bb0e6603b0725250be88a8cb9ab6fe5dad8c9279a9cde5ad9ebc83e5726b3daa",
+        "source_span_count": 9,
+        "excluded_span_count": 1,
+        "exclusions": [
+          {
+            "source_span_id": "4df95cf8-2dbf-46a9-aa3f-d2ebffb3f12f",
+            "section_path": [
+              "Unsafe table"
+            ],
+            "table_id": "illustrative-unsafe",
+            "reason": "explicit_leading_table_headers_required"
+          }
+        ],
+        "unique_source_characters": 15526,
+        "included_source_character_coverage": 1.0,
+        "excluded_source_characters": 27,
+        "mapped_source_characters": 17376,
+        "repeated_source_characters": 1850,
+        "text_tokens": 3442,
+        "embedding_input_tokens": 3625,
+        "overlap_tokens": 300,
+        "repeated_header_tokens": 9,
+        "duplicate_token_ratio": 0.089773,
+        "maximum_actual_chunk_tokens": 499,
+        "exact_reconstruction_hashes_and_counts": "passed",
+        "bounded_source_context": "passed",
+        "semantic_markers_share_chunk": false,
+        "semantic_marker_chunks": {
+          "ILLUSTRATIVE_CLAIM": [
+            "26e490ba-2076-5baf-a10c-e83110f0dfcd"
+          ],
+          "ILLUSTRATIVE_QUALIFICATION": [
+            "2bea57e3-4869-5ff2-a6ee-227708d2a1a5"
+          ]
+        },
+        "inspection_samples": {
+          "long_first": {
+            "chunk_id": "26e490ba-2076-5baf-a10c-e83110f0dfcd",
+            "ordinal": 0,
+            "section_path": [
+              "Long section"
+            ],
+            "token_count": 485,
+            "overlap_token_count": 0,
+            "repeated_header_token_count": 0
+          },
+          "long_middle": {
+            "chunk_id": "08212f2d-be1f-5b42-8a1f-714dce10c9ae",
+            "ordinal": 2,
+            "section_path": [
+              "Long section"
+            ],
+            "token_count": 489,
+            "overlap_token_count": 75,
+            "repeated_header_token_count": 0
+          },
+          "long_final": {
+            "chunk_id": "2bea57e3-4869-5ff2-a6ee-227708d2a1a5",
+            "ordinal": 4,
+            "section_path": [
+              "Long section"
+            ],
+            "token_count": 369,
+            "overlap_token_count": 75,
+            "repeated_header_token_count": 0
+          },
+          "short_section": {
+            "chunk_id": "25895da1-d279-5b48-979a-03dee7ff29ba",
+            "ordinal": 5,
+            "section_path": [
+              "Short section"
+            ],
+            "token_count": 13,
+            "overlap_token_count": 0,
+            "repeated_header_token_count": 0
+          },
+          "safe_table_first": {
+            "chunk_id": "355bdade-65df-5404-8a7d-eb6345db7a61",
+            "ordinal": 7,
+            "section_path": [
+              "Safe table"
+            ],
+            "token_count": 499,
+            "overlap_token_count": 0,
+            "repeated_header_token_count": 0
+          },
+          "safe_table_final": {
+            "chunk_id": "f43cbd43-193a-5d35-8b8c-59fae10ab832",
+            "ordinal": 8,
+            "section_path": [
+              "Safe table"
+            ],
+            "token_count": 148,
+            "overlap_token_count": 0,
+            "repeated_header_token_count": 9
+          }
+        }
+      },
+      {
+        "chunk_set_id": "b00fff7e-d7ed-5ed8-a95f-62ce4028d84c",
+        "config": {
+          "max_tokens": 300,
+          "overlap_tokens": 50,
+          "tokenizer": "cl100k_base",
+          "tokenizer_version": "0.14.0",
+          "splitter_version": "m04-recursive-v1",
+          "boundary_policy": "paragraph-sentence-word-character-v1",
+          "context_policy": "title-section-v1",
+          "table_policy": "header-row-groups-v1"
+        },
+        "chunk_count": 19,
+        "parsed_artifact_hash": "bb0e6603b0725250be88a8cb9ab6fe5dad8c9279a9cde5ad9ebc83e5726b3daa",
+        "source_span_count": 9,
+        "excluded_span_count": 1,
+        "exclusions": [
+          {
+            "source_span_id": "4df95cf8-2dbf-46a9-aa3f-d2ebffb3f12f",
+            "section_path": [
+              "Unsafe table"
+            ],
+            "table_id": "illustrative-unsafe",
+            "reason": "explicit_leading_table_headers_required"
+          }
+        ],
+        "unique_source_characters": 15526,
+        "included_source_character_coverage": 1.0,
+        "excluded_source_characters": 27,
+        "mapped_source_characters": 18089,
+        "repeated_source_characters": 2563,
+        "text_tokens": 3601,
+        "embedding_input_tokens": 3869,
+        "overlap_tokens": 450,
+        "repeated_header_tokens": 18,
+        "duplicate_token_ratio": 0.129964,
+        "maximum_actual_chunk_tokens": 300,
+        "exact_reconstruction_hashes_and_counts": "passed",
+        "bounded_source_context": "passed",
+        "semantic_markers_share_chunk": false,
+        "semantic_marker_chunks": {
+          "ILLUSTRATIVE_CLAIM": [
+            "4a2a75c0-8303-5fbf-8342-787e564148e0"
+          ],
+          "ILLUSTRATIVE_QUALIFICATION": [
+            "9560ac56-1408-531f-b2ef-934c26718229"
+          ]
+        },
+        "inspection_samples": {
+          "long_first": {
+            "chunk_id": "4a2a75c0-8303-5fbf-8342-787e564148e0",
+            "ordinal": 0,
+            "section_path": [
+              "Long section"
+            ],
+            "token_count": 287,
+            "overlap_token_count": 0,
+            "repeated_header_token_count": 0
+          },
+          "long_middle": {
+            "chunk_id": "eef6fe03-5bf1-59de-b8a3-ff800f73d713",
+            "ordinal": 4,
+            "section_path": [
+              "Long section"
+            ],
+            "token_count": 284,
+            "overlap_token_count": 50,
+            "repeated_header_token_count": 0
+          },
+          "long_final": {
+            "chunk_id": "9560ac56-1408-531f-b2ef-934c26718229",
+            "ordinal": 8,
+            "section_path": [
+              "Long section"
+            ],
+            "token_count": 146,
+            "overlap_token_count": 50,
+            "repeated_header_token_count": 0
+          },
+          "short_section": {
+            "chunk_id": "34035419-989e-505f-a2a0-ec448eb70021",
+            "ordinal": 9,
+            "section_path": [
+              "Short section"
+            ],
+            "token_count": 13,
+            "overlap_token_count": 0,
+            "repeated_header_token_count": 0
+          },
+          "safe_table_first": {
+            "chunk_id": "75850e23-8fe4-5545-a42f-c762cf03e7ad",
+            "ordinal": 11,
+            "section_path": [
+              "Safe table"
+            ],
+            "token_count": 296,
+            "overlap_token_count": 0,
+            "repeated_header_token_count": 0
+          },
+          "safe_table_final": {
+            "chunk_id": "0128ad80-1f42-5db3-9c93-bbc7a9c964ca",
+            "ordinal": 13,
+            "section_path": [
+              "Safe table"
+            ],
+            "token_count": 64,
+            "overlap_token_count": 0,
+            "repeated_header_token_count": 9
+          }
+        }
+      },
+      {
+        "chunk_set_id": "6539cc86-9e71-5c28-a6c4-7b64483e42ff",
+        "config": {
+          "max_tokens": 800,
+          "overlap_tokens": 100,
+          "tokenizer": "cl100k_base",
+          "tokenizer_version": "0.14.0",
+          "splitter_version": "m04-recursive-v1",
+          "boundary_policy": "paragraph-sentence-word-character-v1",
+          "context_policy": "title-section-v1",
+          "table_policy": "header-row-groups-v1"
+        },
+        "chunk_count": 10,
+        "parsed_artifact_hash": "bb0e6603b0725250be88a8cb9ab6fe5dad8c9279a9cde5ad9ebc83e5726b3daa",
+        "source_span_count": 9,
+        "excluded_span_count": 1,
+        "exclusions": [
+          {
+            "source_span_id": "4df95cf8-2dbf-46a9-aa3f-d2ebffb3f12f",
+            "section_path": [
+              "Unsafe table"
+            ],
+            "table_id": "illustrative-unsafe",
+            "reason": "explicit_leading_table_headers_required"
+          }
+        ],
+        "unique_source_characters": 15526,
+        "included_source_character_coverage": 1.0,
+        "excluded_source_characters": 27,
+        "mapped_source_characters": 16734,
+        "repeated_source_characters": 1208,
+        "text_tokens": 3333,
+        "embedding_input_tokens": 3474,
+        "overlap_tokens": 200,
+        "repeated_header_tokens": 0,
+        "duplicate_token_ratio": 0.060006,
+        "maximum_actual_chunk_tokens": 791,
+        "exact_reconstruction_hashes_and_counts": "passed",
+        "bounded_source_context": "passed",
+        "semantic_markers_share_chunk": false,
+        "semantic_marker_chunks": {
+          "ILLUSTRATIVE_CLAIM": [
+            "ce120325-02da-53f7-a6e4-d6f8afe72af4"
+          ],
+          "ILLUSTRATIVE_QUALIFICATION": [
+            "6e500df8-d39d-526b-a2d6-a09f298a53ab"
+          ]
+        },
+        "inspection_samples": {
+          "long_first": {
+            "chunk_id": "ce120325-02da-53f7-a6e4-d6f8afe72af4",
+            "ordinal": 0,
+            "section_path": [
+              "Long section"
+            ],
+            "token_count": 791,
+            "overlap_token_count": 0,
+            "repeated_header_token_count": 0
+          },
+          "long_middle": {
+            "chunk_id": "122a4467-6458-5734-a4e0-de5c991a5153",
+            "ordinal": 1,
+            "section_path": [
+              "Long section"
+            ],
+            "token_count": 784,
+            "overlap_token_count": 100,
+            "repeated_header_token_count": 0
+          },
+          "long_final": {
+            "chunk_id": "6e500df8-d39d-526b-a2d6-a09f298a53ab",
+            "ordinal": 2,
+            "section_path": [
+              "Long section"
+            ],
+            "token_count": 646,
+            "overlap_token_count": 100,
+            "repeated_header_token_count": 0
+          },
+          "short_section": {
+            "chunk_id": "fce8be3a-0f72-5681-b607-c440d065d437",
+            "ordinal": 3,
+            "section_path": [
+              "Short section"
+            ],
+            "token_count": 13,
+            "overlap_token_count": 0,
+            "repeated_header_token_count": 0
+          },
+          "safe_table_first": {
+            "chunk_id": "b9e2d83f-45d6-54d0-99d7-5d76ba082aa8",
+            "ordinal": 5,
+            "section_path": [
+              "Safe table"
+            ],
+            "token_count": 638,
+            "overlap_token_count": 0,
+            "repeated_header_token_count": 0
+          },
+          "safe_table_final": {
+            "chunk_id": "b9e2d83f-45d6-54d0-99d7-5d76ba082aa8",
+            "ordinal": 5,
+            "section_path": [
+              "Safe table"
+            ],
+            "token_count": 638,
+            "overlap_token_count": 0,
+            "repeated_header_token_count": 0
+          }
+        }
+      }
+    ],
+    "semantic_boundary": {
+      "description": "The illustrative claim and its limiting qualification are separated by more than 800 tokens in one section. No tested configuration includes both in a single chunk. This is a boundary limitation for future retrieval evaluation, not a measured retrieval failure.",
+      "tokens_between_markers": 1991,
+      "retrieval_quality_measured": false
+    },
+    "distinct_configurations_preserved": true,
+    "old_snapshots_unchanged": true,
+    "status": "passed",
+    "disposable_workspace_deleted": true
+  },
+  "milestone": "M04",
+  "revision": "M04-r1",
+  "delivery_status": "awaiting_review",
+  "acceptance_recorded_at": "2026-10-31T16:25:38.628843+00:00",
+  "checks": {
+    "backend": {
+      "command": "cd services/api && uv run --frozen pytest -q",
+      "passed": 209,
+      "failed": 0,
+      "duration_seconds": 12.42,
+      "warnings": 13,
+      "warning_note": "Existing LangSmith asyncio.iscoroutinefunction deprecation under Python 3.14."
+    },
+    "web": {
+      "command": "npm run test:web",
+      "passed": 70,
+      "failed": 0
+    },
+    "production_build": "passed; includes TypeScript validation",
+    "typecheck": "passed",
+    "git_diff_check": "passed",
+    "prd_sha256_unchanged": "38c39b524201720e7fedfc2286589fad6789f02e015d6d04acefacb802a51b10",
+    "independent_review": {
+      "status": "findings fixed and independently checked",
+      "resolved": [
+        "Reject nonseparator text outside saved source spans",
+        "Require complete mapped coverage of every included source span",
+        "Exclude nested tables and restrict linked captions/footnotes",
+        "Bind proxy responses to requested IDs/configuration and pagination bounds",
+        "Check excerpt section/table identity, artifact origins and bounded context"
+      ]
+    }
+  },
+  "browser": {
+    "status": "passed",
+    "browser": "Safari native accessibility controls and screenshots via cua_repl",
+    "date_local": "2026-10-31 America/New_York",
+    "surfaces": [
+      "Direct Library on port 3000",
+      "Script-free iframe preview: 1440 x 1000 CSS pixels",
+      "Script-free iframe preview: 390 x 844 CSS pixels"
+    ],
+    "checks": [
+      "Created P06 default set through the drawer; later same-settings click displayed Loaded the existing immutable set for these settings.",
+      "Discussion chunks 29/32/35 showed 403/337/499 body tokens and 0/75/75 overlap with exact original-source excerpts.",
+      "Desktop screenshot showed side-by-side exact text and highlighted source, including overlap and a retained limitations paragraph.",
+      "Genotyping chunk 12 showed 66 body tokens, 0 overlap and 107 tokens with title/section; source IDs and ranges visible.",
+      "Three complex table exclusions displayed plain review explanations. Table Tab1 caption chunk17 retained table ID and quantitative-extraction exclusion.",
+      "Switching full-text to abstract-only source version cleared the old saved set/detail and showed no saved set for that version.",
+      "At390px, settings and saved selector fit, comparison stacked vertically, source text wrapped and remained readable.",
+      "Entering99 maximum tokens disabled creation with range explanation; restoring500 re-enabled it without writing a set.",
+      "Shift+Tab from Close wrapped to Load more passages; Tab returned to Close; Escape closed drawer and focused exact source opener."
+    ],
+    "limits": [
+      "CSS-width preview in desktop Safari, not physical mobile-device testing",
+      "No DOM overflow measurement or Chrome retest claimed",
+      "Safe synthetic table/configuration persistence inspected through service output and smoke, not inserted into real Library"
+    ],
+    "handoff": "Temporary preview server stopped; direct Library left open."
+  },
+  "constraints": {
+    "authorized_milestone": "M04",
+    "next_milestone_authorized": false,
+    "understanding_confirmed": false,
+    "paid_services_created": false,
+    "new_credentials_required": false,
+    "gene_and_disease_configurable": true,
+    "embeddings_retrieval_generation_implemented": false,
+    "m00_generation_model_smoke": "still unrun; unchanged recorded gap"
+  }
+}

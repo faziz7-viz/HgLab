@@ -1,0 +1,310 @@
+{
+  "milestone": "M10",
+  "status": "agent-verified",
+  "human_approved": false,
+  "base_commit": "755046b",
+  "authorization": "Temporary autonomous sequential batch through M10. Stop before M11; no deployment or publication.",
+  "backend": {
+    "command": "uv run --project services/api pytest -q services/api/tests",
+    "full": {
+      "passed": 838,
+      "warnings": 13,
+      "seconds": 106.01
+    },
+    "focused_graph": 44,
+    "later_caps": 2,
+    "local_helper": 32,
+    "independent_acceptance_checker": 20,
+    "log": ".local/m10-backend-final.log",
+    "superseded_run": "819 passed/8 failed while helper/test files changed during collection; all eight helper failures retained in author report. Stable complete rerun passed after edits and scoped review."
+  },
+  "web": {
+    "full_passed": 210,
+    "typecheck": "passed",
+    "production_build": "passed",
+    "logs": [
+      ".local/m10-web-tests.log",
+      ".local/m10-web-typecheck.log",
+      ".local/m10-web-build.log"
+    ],
+    "note": "Final UI gate permits exhausted processing recovery probe; no new attempt. Full tests/type/build passed serially. Earlier208 logs preserved in .local/m10-web-before-recovery-*.",
+    "affected_recovery_checks": 13
+  },
+  "live_local": {
+    "status": "passed",
+    "execution_id": "26f7e50d-e155-465a-b80c-5f33d9b1ed77",
+    "scenarios": {
+      "multiple-analyses": {
+        "projection": {
+          "event_id": "c1b01d2b-6b8f-426e-9f00-a11482deb168",
+          "assessment_id": "5841bd29-b6ae-43a3-8d7c-22a547629801",
+          "snapshot": "117d3b20-c951-4a67-9342-3e1df2e77227",
+          "revision": 18
+        },
+        "verification": {
+          "status": "passed",
+          "result_id": "ae9f08ad-ebb5-4eee-aa81-fde96750a1cd",
+          "assessment_id": "5841bd29-b6ae-43a3-8d7c-22a547629801",
+          "state": "ready",
+          "nodes": 7,
+          "edges": 6,
+          "truncated": false,
+          "safe_to_sum": false
+        },
+        "keyed_history_unchanged": true,
+        "replay_passed": true
+      },
+      "documented-subset": {
+        "projection": {
+          "event_id": "089c027d-e3bc-47a9-915b-e7e8557b6848",
+          "assessment_id": "26f9d397-68fe-428f-a81c-e5e260c6d437",
+          "snapshot": "8480dba8-603c-4cf3-ac16-1ab0c21c8e54",
+          "revision": 17
+        },
+        "verification": {
+          "status": "passed",
+          "result_id": "96eba31c-20d9-4f88-8aaa-d309b3983520",
+          "assessment_id": "26f9d397-68fe-428f-a81c-e5e260c6d437",
+          "state": "ready",
+          "nodes": 2,
+          "edges": 1,
+          "truncated": false,
+          "safe_to_sum": false
+        },
+        "keyed_history_unchanged": true
+      },
+      "unknown-overlap": {
+        "projection": {
+          "event_id": "4dc5700e-2ed7-4610-92c1-78d1b8e27e5a",
+          "assessment_id": "dde8b16a-5888-4108-a0d8-0de093178d00",
+          "snapshot": "37e48654-b8d2-4838-94ca-bcd66cdb2cae",
+          "revision": 20
+        },
+        "verification": {
+          "status": "passed",
+          "result_id": "cf2f6c69-7e5d-49bc-95e8-8b36de194e77",
+          "assessment_id": "dde8b16a-5888-4108-a0d8-0de093178d00",
+          "state": "ready",
+          "nodes": 2,
+          "edges": 0,
+          "truncated": false,
+          "safe_to_sum": false
+        },
+        "keyed_history_unchanged": true
+      },
+      "meta-analysis": {
+        "projection": {
+          "event_id": "d4b2afc2-3cd9-44ed-9e74-37996408dfba",
+          "assessment_id": "0a3af82e-5e4d-47d6-b47e-6d70cfcb233c",
+          "snapshot": "8b48c9ee-0f98-4b8a-b361-9f0d5da39cd6",
+          "revision": 30
+        },
+        "verification": {
+          "status": "passed",
+          "result_id": "75b6a9f3-a4b3-4386-b262-45a508b9c07b",
+          "assessment_id": "0a3af82e-5e4d-47d6-b47e-6d70cfcb233c",
+          "state": "ready",
+          "nodes": 3,
+          "edges": 2,
+          "truncated": false,
+          "safe_to_sum": false
+        },
+        "keyed_history_unchanged": true
+      },
+      "historical-revision": {
+        "projection": {
+          "event_id": "3e797bcf-f28c-4a49-b9bc-d0e640b9233a",
+          "assessment_id": "55a53b4c-cc87-4426-acb5-aec3aaa99137",
+          "snapshot": "b503e722-ddb7-4be3-9cc1-c8b48c8775e3",
+          "revision": 22
+        }
+      }
+    },
+    "truncation": {
+      "status": "passed",
+      "result_id": "5b651c92-4ec3-40b1-ae90-3d947a2fea2a",
+      "assessment_id": "5841bd29-b6ae-43a3-8d7c-22a547629801",
+      "state": "truncated",
+      "nodes": 2,
+      "edges": 0,
+      "truncated": true,
+      "safe_to_sum": false
+    },
+    "historical": {
+      "status": "passed",
+      "result_id": "f741197f-49f5-4739-8120-23f700a12a94",
+      "assessment_id": "6d0e79fd-69ef-4dad-8614-c7689b0e74df",
+      "state": "stale",
+      "nodes": 5,
+      "edges": 4,
+      "truncated": false,
+      "safe_to_sum": false
+    },
+    "actual_outage": {
+      "status": "passed",
+      "query": {
+        "status": "passed",
+        "result_id": "35494781-1d02-4754-9b43-43faf647086b",
+        "assessment_id": "5841bd29-b6ae-43a3-8d7c-22a547629801",
+        "state": "unavailable",
+        "nodes": 0,
+        "edges": 0,
+        "truncated": false,
+        "safe_to_sum": false
+      },
+      "saved_historical_result_unchanged": true
+    },
+    "restart_reconciled": "passed",
+    "original_research_draft": "f54ae132-7365-4978-97ff-e2b4414dbf45",
+    "research_regression": "Supported claim and one canonical citation retained; M08 original count assessment stays null/legacy unassessed.",
+    "human_attestation_performed": false,
+    "model_or_cloud_provider_calls": 0,
+    "raw_local_report": ".local/m10-smoke.json",
+    "finished_at": "2026-11-01T05:43:15.939252+00:00",
+    "final_probes": {
+      "status": "passed",
+      "assessment_id": "26f9d397-68fe-428f-a81c-e5e260c6d437",
+      "snapshot_id": "8480dba8-603c-4cf3-ac16-1ab0c21c8e54",
+      "edge_id": "107f5a26-a617-5016-9f68-5af6abda12a6",
+      "checks": {
+        "baseline": {
+          "status": "passed",
+          "detail": "Exact scoped cited subset edge and projection metadata captured; web status ready."
+        },
+        "invalid_template": {
+          "status": "passed",
+          "detail": "HTTP 400; code INVALID_REQUEST; expected HTTP 400 INVALID_REQUEST."
+        },
+        "unknown_root": {
+          "status": "passed",
+          "detail": "HTTP 400; code INVALID_REQUEST; expected HTTP 400 INVALID_REQUEST."
+        },
+        "foreign_origin": {
+          "status": "passed",
+          "detail": "HTTP 403; code INVALID_ORIGIN; expected HTTP 403 INVALID_ORIGIN."
+        },
+        "oversize": {
+          "status": "passed",
+          "detail": "HTTP 413; code INVALID_REQUEST; expected HTTP 413 INVALID_REQUEST."
+        },
+        "controlled_mutation": {
+          "status": "passed",
+          "detail": "Only the cited edge relation changed; projection metadata remained identical."
+        },
+        "tampered_status": {
+          "status": "passed",
+          "detail": "HTTP 200; state unavailable; projection_revision None."
+        },
+        "tampered_fresh_query": {
+          "status": "passed",
+          "detail": "HTTP 200; state unavailable; node/edge/provenance arrays empty: True; saved result 08b4de3a-a98a-4345-a2d7-0afbbc13ea44."
+        },
+        "restored_status": {
+          "status": "passed",
+          "detail": "HTTP 200; state ready; projection_revision 17."
+        }
+      },
+      "restoration": {
+        "attempted": true,
+        "verified": true
+      },
+      "finished_at": "2026-11-01T05:43:57.212296+00:00"
+    },
+    "final_production_readback": {
+      "status": "passed",
+      "checks": {
+        "/library": "HTTP200; server HTML only, no browser hydration claim",
+        "/question": "HTTP200; server HTML only, no browser hydration claim",
+        "/evidence?draft=f54ae132-7365-4978-97ff-e2b4414dbf45": "HTTP200; server HTML only, no browser hydration claim",
+        "/brief": "HTTP200; server HTML only, no browser hydration claim",
+        "graph_after_final_web_restart": {
+          "state": "ready",
+          "same_saved_result": true,
+          "assessment_id": "26f9d397-68fe-428f-a81c-e5e260c6d437"
+        }
+      }
+    }
+  },
+  "local_runtime": {
+    "neo4j": "Community 2026.10.1",
+    "python_driver": "6.4.1",
+    "java": "Homebrew OpenJDK 21.0.13.0.3",
+    "ports": {
+      "bolt": "127.0.0.1:17687",
+      "http": "127.0.0.1:17474"
+    },
+    "storage": "Ignored private project .local/neo4j",
+    "authentication": true,
+    "system_service": false,
+    "telemetry_usage_fleet": "Disabled; final configuration has two loopback TCP listeners, no UDP. Initial diagnostic launch exposed default Fleet discovery before explicit disabling.",
+    "permissions": "0700 directories / 0600 files, child umask0077",
+    "credentials": "Private generated local Neo4j credential added to existing ignored .env without replacing other credentials; never printed or committed.",
+    "heap": "256m initial / 512m maximum",
+    "page_cache": "256m",
+    "cost": "Free local Community setup; no hosted graph service."
+  },
+  "review": {
+    "backend": "Approved after fixes; source/spec/test inspection without executing live checks.",
+    "web": "Independent initial scope approved after shared deadline fix. Whole-integration reviewer also approved final exhausted-processing recovery gate and its regressions.",
+    "runtime_helper": "Approved after exact native argv identity and ancestor symlink fixes.",
+    "whole_m10": "Independent whole-integration spec/quality review approved; no unresolved material findings. Reviewer inspected source and recorded evidence, did not rerun tests or live actions.",
+    "fixes": [
+      "Refresh registry head after graph reads; do not present stale snapshots as current.",
+      "Apply one cooperative 30-second operation budget to nested SQL, locks and graph work; separate source validation before/after.",
+      "Dispatch a bounded background worker from explicit projection POST and recover abandoned processing without a fourth attempt.",
+      "Return source-unavailable409 for a disappeared bound source.",
+      "Reconcile actual canonical graph rows, types, labels, scopes, endpoints and provenance, not metadata hash alone.",
+      "Preserve saved query idempotency, integrity, history and source withdrawal checks.",
+      "Use one35-second web deadline including request input and downstream work.",
+      "Match exact native Java entrypoint/config argv; reject .local ancestor symlinks.",
+      "Add independent node/edge-cap, out-of-scope source, race/recovery, altered graph and result-cap negatives.",
+      "Allow recovery action for processing-attempt3 while blocking exhausted terminal events; no fourth attempt or reset."
+    ],
+    "declined_to_judge_and_rulings": [
+      "Native visual/keyboard/narrow/hydration checks remain untested because tools unavailable; user tools-allow exception, no manual pass.",
+      "Synthetic relationship scenarios validate enforcement/provenance, not real human scientific approval; no agent attestation.",
+      "M11, exports, deployment/publication and deferred scope remain unauthorized and absent.",
+      "Cooperative application deadlines and heap/page-cache bounds do not imply hard preemption, total lifecycle timeout or RSS/disk quotas; limitations disclosed.",
+      "Final reviewer did not repeat official vendor lookup; root provider-check evidence and actual installed interoperability are separate evidence."
+    ]
+  },
+  "native_ui": {
+    "status": "unavailable_not_tested",
+    "final_attempt": "After M10 production restart: inventory browsers[]; cua.getApp(com.google.Chrome) returned cgWindowNotFound. Earlier Chrome/Safari and fresh browser-tab attempts also unavailable.",
+    "untested": [
+      "Visual layout",
+      "Keyboard navigation/focus",
+      "Narrow viewport",
+      "Browser hydration"
+    ],
+    "ruling": "User explicitly requests manual/UI checks where tools allow. Actual HTTP and automated component/controller checks are separate evidence, not substitutes labeled as manual passes."
+  },
+  "acceptance": {
+    "revisioned_atomic_outbox": "covered by PostgreSQL transaction/concurrency tests and actual HTTP preparation",
+    "no_duplicate_replay": "Actual Neo4j canonical node/edge/projection row sets identical before and after explicit replay",
+    "unsupported_edges": "Proposed disjoint assertion excluded from actual documented-subset projection",
+    "no_edge_unknown": "Actual unknown-overlap result has2nodes/0edges, null independence/participants and safe_to_sum:false",
+    "outdated_revision": "Old historical projection/result stays stale with original basis; never an independence verdict",
+    "bounds": "Fixed parameterized2-hop templates, hard100node/200edge ceilings tested; actual lower-limit truncation passed",
+    "saved_artifacts": "Keyed repeated query and GET return identical immutable payload; saved history readable during actual outage separately from current unavailability",
+    "source_traceability": "Pinned PostgreSQL records/assertions/reviews plus canonical M08 citation regression; fixture proof remains synthetic"
+  },
+  "limitations": [
+    "No native M09/M10 visual, keyboard, narrow or hydration verification was possible.",
+    "Positive graph scenarios are isolated synthetic datasets, not human-reviewed research evidence. Real research identity proposals remain unresolved.",
+    "Independent-study and unique-participant counts remain null; safe_to_sum always false, including ready/no-edge/disjoint paths.",
+    "Graph query cap100nodes/200edges/twohops; saved queries200 per assessment, status history20 with omission warning.",
+    "Application deadline is cooperative bounded execution, not hard real-time preemption of arbitrary runtime stalls; helper external lifecycle subprocess lacks an internal overall timeout.",
+    "Heap/page-cache caps do not cap total RSS; no disk quota; no automatic boot/login service.",
+    "Existing13 LangSmith/Python deprecation warnings.",
+    "No M11 orchestration, export, deployment or publication."
+  ],
+  "updated_at": "2026-11-01T05:46:22.649171+00:00",
+  "implementation_commit": "591e8db",
+  "repository_checks": {
+    "diff_check": "passed",
+    "staged_configured_secret_value_scan": "passed: five configured credential fields, no values printed",
+    "branch": "codex/through-m10",
+    "merge_push_deploy_publish": "none"
+  }
+}

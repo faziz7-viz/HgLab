@@ -1,0 +1,184 @@
+{
+  "schema_version": "m14-contract-v1",
+  "endpoint": "https://mcp.platform.opentargets.org/mcp",
+  "protocol": "2025-06-18",
+  "observed_date": "2026-11-04",
+  "schema_categories": [
+    "disease-associations",
+    "entity-search",
+    "platform-metadata"
+  ],
+  "graphql_schema_sha256": "373934bd5fd15ff86c2d8b2378ac882fd7cddc64269ce8efae6ea30d1e167692",
+  "tools": [
+    {
+      "name": "get_open_targets_graphql_schema",
+      "inputSchema": {
+        "properties": {
+          "categories": {
+            "description": "List of category names to filter the schema. Returns only types relevant to the specified categories.",
+            "examples": [
+              [
+                "drug-mechanisms"
+              ],
+              [
+                "target-safety",
+                "drug-safety"
+              ]
+            ],
+            "items": {
+              "type": "string"
+            },
+            "minItems": 1,
+            "type": "array"
+          }
+        },
+        "required": [
+          "categories"
+        ],
+        "type": "object"
+      },
+      "outputSchema": {
+        "properties": {
+          "result": {
+            "type": "string"
+          }
+        },
+        "required": [
+          "result"
+        ],
+        "type": "object",
+        "x-fastmcp-wrap-result": true
+      }
+    },
+    {
+      "name": "search_entities",
+      "inputSchema": {
+        "properties": {
+          "query_strings": {
+            "description": "List of search queries.",
+            "examples": [
+              [
+                "BRCA1",
+                "aspirin"
+              ]
+            ],
+            "items": {
+              "type": "string"
+            },
+            "minItems": 1,
+            "type": "array"
+          }
+        },
+        "required": [
+          "query_strings"
+        ],
+        "type": "object"
+      },
+      "outputSchema": {
+        "$defs": {
+          "SearchEntitiesFoundEntity": {
+            "properties": {
+              "id": {
+                "type": "string"
+              },
+              "type": {
+                "type": "string"
+              }
+            },
+            "required": [
+              "id",
+              "type"
+            ],
+            "type": "object"
+          }
+        },
+        "additionalProperties": {
+          "items": {
+            "$ref": "#/$defs/SearchEntitiesFoundEntity"
+          },
+          "type": "array"
+        },
+        "type": "object"
+      }
+    },
+    {
+      "name": "query_open_targets_graphql",
+      "inputSchema": {
+        "properties": {
+          "query_string": {
+            "description": "GraphQL query string starting with 'query' keyword.",
+            "type": "string"
+          },
+          "variables": {
+            "anyOf": [
+              {
+                "additionalProperties": true,
+                "type": "object"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "default": null,
+            "description": "Optional dict or JSON string with query variables."
+          }
+        },
+        "required": [
+          "query_string"
+        ],
+        "type": "object"
+      },
+      "outputSchema": {
+        "$defs": {
+          "QueryResultStatus": {
+            "enum": [
+              "success",
+              "error",
+              "warning"
+            ],
+            "type": "string"
+          }
+        },
+        "additionalProperties": true,
+        "properties": {
+          "status": {
+            "$ref": "#/$defs/QueryResultStatus",
+            "description": "The status of the query result."
+          },
+          "data": {
+            "anyOf": [
+              {},
+              {
+                "type": "null"
+              }
+            ],
+            "default": null,
+            "description": "The data returned by the query. Data could still be available even if the status is not success and it MUST be treated with caution as it may be INCOMPLETE or UNRELIABLE."
+          },
+          "message": {
+            "anyOf": [
+              {
+                "type": "string"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "default": null,
+            "description": "The message associated with the query result. This field is typically used to provide additional information about the non-successful query result, such as error details or warnings."
+          }
+        },
+        "required": [
+          "status"
+        ],
+        "type": "object"
+      }
+    }
+  ],
+  "tool_schema_hashes": {
+    "get_open_targets_graphql_schema": "1c75ad54fe048d98e6643d2cb328b860386686d5a0ddc1ffbd046073960feab7",
+    "search_entities": "71dca2e4b9f86fbb242aea2465fad51032923e434eccc7bce41f2c38473ae59c",
+    "query_open_targets_graphql": "5456a02d3c36615ffe61799d02b815334f0e8a247e232935d9c9018f6c5989ae"
+  },
+  "attribution": "Open Targets Platform MCP, experimental official service; https://platform-docs.opentargets.org/data-access/model-context-protocol; https://github.com/opentargets/platform-mcp (Apache-2.0). Server version does not establish data release."
+}

@@ -1,0 +1,21 @@
+import type {RecordType,RecordData,RegistryRecord} from "./registry-types";
+export type EditableType="study"|"document_study"|"analysis"|"cohort"|"cohort_use";
+export type FormField={key:string;label:string;required?:boolean;kind?:"text"|"textarea"|"list"|"reference"|"references"|"mapping"|"document";reference?:RecordType};
+export const TYPE_LABELS:Record<RecordType,string>={study:"Study identity",document_study:"Document–study link",analysis:"Analysis",cohort:"Cohort identity",cohort_use:"Cohort use",overlap_assertion:"Overlap assertion",meta_membership:"Meta-analysis membership"};
+export const FORM_FIELDS:Record<EditableType,FormField[]>={
+ study:[{key:"label",label:"Study label",required:true},{key:"design",label:"Reported study design"},{key:"identity_basis",label:"Identity interpretation and basis",kind:"textarea"},{key:"potential_duplicate_ids",label:"Potential duplicate study identities",kind:"references",reference:"study"}],
+ document_study:[{key:"document_id",label:"Document in this draft context",kind:"document",required:true},{key:"study_id",label:"Study identity",kind:"reference",reference:"study",required:true}],
+ analysis:[{key:"study_id",label:"Study identity",kind:"reference",reference:"study",required:true},{key:"label",label:"Analysis label",required:true},{key:"phenotype_original",label:"Phenotype as reported"},{key:"phenotype_normalized_id",label:"Normalized phenotype identifier, if reviewed"},{key:"mapping_status",label:"Phenotype mapping status",kind:"mapping"},{key:"gene_ids",label:"Gene identifiers, comma separated",kind:"list"},{key:"variant_ids",label:"Variant identifiers, comma separated",kind:"list"},{key:"method",label:"Reported method"},{key:"stage",label:"Reported stage"}],
+ cohort:[{key:"canonical_name",label:"Canonical cohort name",required:true},{key:"aliases",label:"Reported aliases, comma separated",kind:"list"},{key:"resource_identifiers",label:"Resource identifiers, comma separated",kind:"list"}],
+ cohort_use:[{key:"analysis_id",label:"Analysis",kind:"reference",reference:"analysis",required:true},{key:"cohort_id",label:"Cohort identity",kind:"reference",reference:"cohort",required:true},{key:"release",label:"Reported release"},{key:"subset_label",label:"Reported subset"},{key:"recruitment_period",label:"Reported recruitment period"},{key:"ancestry_reported",label:"Ancestry as reported"},{key:"inclusion_criteria",label:"Reported inclusion criteria",kind:"textarea"},{key:"missingness",label:"Missing information (comma separated)",kind:"list"}],
+};
+export const SAMPLE_FIELDS=["cases","controls","total","analyzed_subset","stage"] as const;
+export const EFFECT_FIELDS=["measure","value","interval_low","interval_high","interval_level","unit","effect_allele","reference_allele","p_value","model_context"] as const;
+export function buildRecordData<T extends EditableType>(type:T,values:Record<string,string>):RecordData[T]{
+ const data:Record<string,unknown>={};
+ for(const f of FORM_FIELDS[type]){const value=values[f.key]??"";data[f.key]=f.kind==="list"||f.kind==="references"?value.split(",").map(v=>v.trim()).filter(Boolean):f.required?value:f.kind==="mapping"?value||"unmapped":value||null;}
+ for(const [name,fields,prefix] of [["reported_sample",SAMPLE_FIELDS,"sample"],["effect",EFFECT_FIELDS,"effect"]] as const){if(name==="effect"?type!=="analysis":!["analysis","cohort_use"].includes(type))continue;data[name]=values[`${prefix}_enabled`]==="yes"?Object.fromEntries([...fields.map(k=>[k,values[`${prefix}_${k}`]||null]),["source_assertion_id",values[`${prefix}_source_assertion_id`]??""]]):null;}
+ return data as RecordData[T];
+}
+export function recordFormValues(record:RegistryRecord):Record<string,string>{const values:Record<string,string>={};for(const [key,value] of Object.entries(record.data)){if(key==="reported_sample"||key==="effect"){if(value&&typeof value==="object"&&!Array.isArray(value)){const prefix=key==="reported_sample"?"sample":"effect";values[`${prefix}_enabled`]="yes";for(const [k,v] of Object.entries(value))values[`${prefix}_${k}`]=typeof v==="string"?v:"";}}else values[key]=Array.isArray(value)?value.join(", "):value===null?"":String(value);}return values;}
+export function recordLabel(record:RegistryRecord):string{const d=record.data as Record<string,unknown>;return String(d.label??d.canonical_name??d.relation??TYPE_LABELS[record.type]);}

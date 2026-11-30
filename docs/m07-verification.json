@@ -1,0 +1,1283 @@
+{
+  "milestone": "M07",
+  "status": "agent-verified",
+  "checked_at": "2026-11-01T04:24:24.961609+00:00",
+  "base_commit": "aa7c883",
+  "tests": {
+    "backend_full": {
+      "passed": 605,
+      "warnings": 13,
+      "seconds": 74.1
+    },
+    "web": {
+      "passed": 134
+    },
+    "typecheck": "passed",
+    "production_build": "passed",
+    "diff_check": "passed"
+  },
+  "live_initial": {
+    "milestone": "M07",
+    "checked_at": "2026-11-01T04:20:13.380735+00:00",
+    "status": "passed",
+    "cases": [
+      {
+        "status": "passed",
+        "candidate_count": 30,
+        "ranked_count": 10,
+        "selected_chunks": 2,
+        "selected_documents": 1,
+        "context_tokens": 606,
+        "ordering_changed": true,
+        "context_chunk_ids": [
+          "ac853b36-9832-572f-97e5-153eb341407e",
+          "a947032d-1336-5957-967d-39d151f968f9"
+        ],
+        "ranks": [
+          {
+            "chunk_id": "229cc5be-0a4a-5f3c-9187-851e0ebf68c3",
+            "fused_rank": 1,
+            "rerank_rank": 8,
+            "rerank_score": 0.91550726,
+            "included": false,
+            "exclusion_reason": "document_limit"
+          },
+          {
+            "chunk_id": "f87fa9b7-0f9a-56c0-970d-ccb79cf1c0f9",
+            "fused_rank": 2,
+            "rerank_rank": 4,
+            "rerank_score": 0.9530133,
+            "included": false,
+            "exclusion_reason": "document_limit"
+          },
+          {
+            "chunk_id": "19f5948a-172c-55dc-a892-515fea50e0d6",
+            "fused_rank": 3,
+            "rerank_rank": null,
+            "rerank_score": null,
+            "included": false,
+            "exclusion_reason": "not_in_rerank_top_n"
+          },
+          {
+            "chunk_id": "2375f520-5274-584d-aa5b-d6af7d1bc36b",
+            "fused_rank": 4,
+            "rerank_rank": null,
+            "rerank_score": null,
+            "included": false,
+            "exclusion_reason": "not_in_rerank_top_n"
+          },
+          {
+            "chunk_id": "3c354bc4-1519-5926-acfb-f9f6fb2c5aec",
+            "fused_rank": 5,
+            "rerank_rank": null,
+            "rerank_score": null,
+            "included": false,
+            "exclusion_reason": "not_in_rerank_top_n"
+          },
+          {
+            "chunk_id": "231a4670-8fe0-5189-b577-a5d611200647",
+            "fused_rank": 6,
+            "rerank_rank": null,
+            "rerank_score": null,
+            "included": false,
+            "exclusion_reason": "not_in_rerank_top_n"
+          },
+          {
+            "chunk_id": "333aeee7-fdb3-5d29-802f-3da10c47cb0a",
+            "fused_rank": 7,
+            "rerank_rank": null,
+            "rerank_score": null,
+            "included": false,
+            "exclusion_reason": "not_in_rerank_top_n"
+          },
+          {
+            "chunk_id": "743dc087-55a0-583e-a607-581a15e6f1ad",
+            "fused_rank": 8,
+            "rerank_rank": 10,
+            "rerank_score": 0.8828326,
+            "included": false,
+            "exclusion_reason": "document_limit"
+          },
+          {
+            "chunk_id": "5e46aada-229b-5fe3-8820-d841c1290ae3",
+            "fused_rank": 9,
+            "rerank_rank": null,
+            "rerank_score": null,
+            "included": false,
+            "exclusion_reason": "not_in_rerank_top_n"
+          },
+          {
+            "chunk_id": "c1daa150-cd17-55ff-bfe2-a1c78d4e5ab2",
+            "fused_rank": 10,
+            "rerank_rank": null,
+            "rerank_score": null,
+            "included": false,
+            "exclusion_reason": "not_in_rerank_top_n"
+          },
+          {
+            "chunk_id": "b1391c7d-b1ec-57d8-91a3-f20c2b9ae96b",
+            "fused_rank": 11,
+            "rerank_rank": 5,
+            "rerank_score": 0.9528382,
+            "included": false,
+            "exclusion_reason": "document_limit"
+          },
+          {
+            "chunk_id": "248645f9-3134-5d68-94f4-6d62e48a9cd5",
+            "fused_rank": 12,
+            "rerank_rank": 9,
+            "rerank_score": 0.89858866,
+            "included": false,
+            "exclusion_reason": "document_limit"
+          },
+          {
+            "chunk_id": "388d931b-2f14-5131-acab-b66edad87ead",
+            "fused_rank": 13,
+            "rerank_rank": null,
+            "rerank_score": null,
+            "included": false,
+            "exclusion_reason": "not_in_rerank_top_n"
+          },
+          {
+            "chunk_id": "480ce7c5-6b62-5a47-b853-325928e5e9dd",
+            "fused_rank": 14,
+            "rerank_rank": null,
+            "rerank_score": null,
+            "included": false,
+            "exclusion_reason": "not_in_rerank_top_n"
+          },
+          {
+            "chunk_id": "2dac93fd-290c-5950-8f8b-fa50c28882e4",
+            "fused_rank": 15,
+            "rerank_rank": 3,
+            "rerank_score": 0.9540518,
+            "included": false,
+            "exclusion_reason": "document_limit"
+          },
+          {
+            "chunk_id": "84252605-2274-5241-88a7-c1cdd80bb913",
+            "fused_rank": 16,
+            "rerank_rank": null,
+            "rerank_score": null,
+            "included": false,
+            "exclusion_reason": "not_in_rerank_top_n"
+          },
+          {
+            "chunk_id": "cba3076f-ed45-5bae-b2b6-ace9bfd693d7",
+            "fused_rank": 17,
+            "rerank_rank": 7,
+            "rerank_score": 0.9458012,
+            "included": false,
+            "exclusion_reason": "document_limit"
+          },
+          {
+            "chunk_id": "296c5434-3f16-5cfa-adac-d4304d39b180",
+            "fused_rank": 18,
+            "rerank_rank": null,
+            "rerank_score": null,
+            "included": false,
+            "exclusion_reason": "not_in_rerank_top_n"
+          },
+          {
+            "chunk_id": "42301106-6bfc-53c3-845a-b8e0bb85a5b2",
+            "fused_rank": 19,
+            "rerank_rank": null,
+            "rerank_score": null,
+            "included": false,
+            "exclusion_reason": "not_in_rerank_top_n"
+          },
+          {
+            "chunk_id": "32ec3e98-db11-5fcd-9b78-03b2faa16c7e",
+            "fused_rank": 20,
+            "rerank_rank": null,
+            "rerank_score": null,
+            "included": false,
+            "exclusion_reason": "not_in_rerank_top_n"
+          },
+          {
+            "chunk_id": "84c6afa2-56fb-56d6-9c78-3ea84835ab52",
+            "fused_rank": 21,
+            "rerank_rank": null,
+            "rerank_score": null,
+            "included": false,
+            "exclusion_reason": "not_in_rerank_top_n"
+          },
+          {
+            "chunk_id": "523806e1-7814-5ca5-bb59-ddfe5ae5c66a",
+            "fused_rank": 22,
+            "rerank_rank": null,
+            "rerank_score": null,
+            "included": false,
+            "exclusion_reason": "not_in_rerank_top_n"
+          },
+          {
+            "chunk_id": "517d0037-3d61-5e12-873c-ef55317e6300",
+            "fused_rank": 23,
+            "rerank_rank": null,
+            "rerank_score": null,
+            "included": false,
+            "exclusion_reason": "not_in_rerank_top_n"
+          },
+          {
+            "chunk_id": "bede99f6-0a81-50a0-a922-e1f00e05ad97",
+            "fused_rank": 24,
+            "rerank_rank": null,
+            "rerank_score": null,
+            "included": false,
+            "exclusion_reason": "not_in_rerank_top_n"
+          },
+          {
+            "chunk_id": "ac853b36-9832-572f-97e5-153eb341407e",
+            "fused_rank": 25,
+            "rerank_rank": 1,
+            "rerank_score": 0.9588471,
+            "included": true,
+            "exclusion_reason": null
+          },
+          {
+            "chunk_id": "c9ed34a1-b4bd-59d0-83e9-13f0b629a5a4",
+            "fused_rank": 26,
+            "rerank_rank": 6,
+            "rerank_score": 0.9507779,
+            "included": false,
+            "exclusion_reason": "document_limit"
+          },
+          {
+            "chunk_id": "d8b96f79-5592-53be-a8cd-1b14bcbee8bd",
+            "fused_rank": 27,
+            "rerank_rank": null,
+            "rerank_score": null,
+            "included": false,
+            "exclusion_reason": "not_in_rerank_top_n"
+          },
+          {
+            "chunk_id": "a868154c-4673-5108-b135-c4d3f4c35fbd",
+            "fused_rank": 28,
+            "rerank_rank": null,
+            "rerank_score": null,
+            "included": false,
+            "exclusion_reason": "not_in_rerank_top_n"
+          },
+          {
+            "chunk_id": "a947032d-1336-5957-967d-39d151f968f9",
+            "fused_rank": 29,
+            "rerank_rank": 2,
+            "rerank_score": 0.9570375,
+            "included": true,
+            "exclusion_reason": null
+          },
+          {
+            "chunk_id": "8d6346e7-e6c7-5102-a2ca-e314b62a9912",
+            "fused_rank": 30,
+            "rerank_rank": null,
+            "rerank_score": null,
+            "included": false,
+            "exclusion_reason": "not_in_rerank_top_n"
+          }
+        ],
+        "name": "exact_topic",
+        "context_id": "8c642375-9345-4d41-944b-15a7381c476d",
+        "search_id": "167baac7-af95-45cf-884d-9e3235f51f3d",
+        "trace_id": "b3e832de-6faa-4516-9062-d77544efeb54",
+        "trace_delivery_status": "submitted",
+        "usage": {
+          "rerank_calls": 1,
+          "rerank_units": 1,
+          "estimated_rerank_usd": 0.002,
+          "reserved_rerank_usd": 0.002,
+          "uncertain": false,
+          "cost_status": "partial"
+        },
+        "cache_reuse": true,
+        "source_excerpts_verified": true
+      },
+      {
+        "status": "passed",
+        "candidate_count": 30,
+        "ranked_count": 10,
+        "selected_chunks": 2,
+        "selected_documents": 1,
+        "context_tokens": 764,
+        "ordering_changed": true,
+        "context_chunk_ids": [
+          "9f8f54ec-69a2-5c1d-81c9-50dae541e522",
+          "229cc5be-0a4a-5f3c-9187-851e0ebf68c3"
+        ],
+        "ranks": [
+          {
+            "chunk_id": "229cc5be-0a4a-5f3c-9187-851e0ebf68c3",
+            "fused_rank": 1,
+            "rerank_rank": 2,
+            "rerank_score": 0.94176143,
+            "included": true,
+            "exclusion_reason": null
+          },
+          {
+            "chunk_id": "388d931b-2f14-5131-acab-b66edad87ead",
+            "fused_rank": 2,
+            "rerank_rank": null,
+            "rerank_score": null,
+            "included": false,
+            "exclusion_reason": "not_in_rerank_top_n"
+          },
+          {
+            "chunk_id": "231a4670-8fe0-5189-b577-a5d611200647",
+            "fused_rank": 3,
+            "rerank_rank": null,
+            "rerank_score": null,
+            "included": false,
+            "exclusion_reason": "not_in_rerank_top_n"
+          },
+          {
+            "chunk_id": "333aeee7-fdb3-5d29-802f-3da10c47cb0a",
+            "fused_rank": 4,
+            "rerank_rank": 10,
+            "rerank_score": 0.5261297,
+            "included": false,
+            "exclusion_reason": "document_limit"
+          },
+          {
+            "chunk_id": "19f5948a-172c-55dc-a892-515fea50e0d6",
+            "fused_rank": 5,
+            "rerank_rank": null,
+            "rerank_score": null,
+            "included": false,
+            "exclusion_reason": "not_in_rerank_top_n"
+          },
+          {
+            "chunk_id": "2375f520-5274-584d-aa5b-d6af7d1bc36b",
+            "fused_rank": 6,
+            "rerank_rank": null,
+            "rerank_score": null,
+            "included": false,
+            "exclusion_reason": "not_in_rerank_top_n"
+          },
+          {
+            "chunk_id": "743dc087-55a0-583e-a607-581a15e6f1ad",
+            "fused_rank": 7,
+            "rerank_rank": null,
+            "rerank_score": null,
+            "included": false,
+            "exclusion_reason": "not_in_rerank_top_n"
+          },
+          {
+            "chunk_id": "480ce7c5-6b62-5a47-b853-325928e5e9dd",
+            "fused_rank": 8,
+            "rerank_rank": 8,
+            "rerank_score": 0.59561014,
+            "included": false,
+            "exclusion_reason": "document_limit"
+          },
+          {
+            "chunk_id": "3c354bc4-1519-5926-acfb-f9f6fb2c5aec",
+            "fused_rank": 9,
+            "rerank_rank": null,
+            "rerank_score": null,
+            "included": false,
+            "exclusion_reason": "not_in_rerank_top_n"
+          },
+          {
+            "chunk_id": "b1391c7d-b1ec-57d8-91a3-f20c2b9ae96b",
+            "fused_rank": 10,
+            "rerank_rank": 5,
+            "rerank_score": 0.74632394,
+            "included": false,
+            "exclusion_reason": "document_limit"
+          },
+          {
+            "chunk_id": "248645f9-3134-5d68-94f4-6d62e48a9cd5",
+            "fused_rank": 11,
+            "rerank_rank": null,
+            "rerank_score": null,
+            "included": false,
+            "exclusion_reason": "not_in_rerank_top_n"
+          },
+          {
+            "chunk_id": "5e46aada-229b-5fe3-8820-d841c1290ae3",
+            "fused_rank": 12,
+            "rerank_rank": null,
+            "rerank_score": null,
+            "included": false,
+            "exclusion_reason": "not_in_rerank_top_n"
+          },
+          {
+            "chunk_id": "e142a01d-aeec-51b7-9a00-7f3a48a99649",
+            "fused_rank": 13,
+            "rerank_rank": null,
+            "rerank_score": null,
+            "included": false,
+            "exclusion_reason": "not_in_rerank_top_n"
+          },
+          {
+            "chunk_id": "2dac93fd-290c-5950-8f8b-fa50c28882e4",
+            "fused_rank": 14,
+            "rerank_rank": 4,
+            "rerank_score": 0.8362874,
+            "included": false,
+            "exclusion_reason": "document_limit"
+          },
+          {
+            "chunk_id": "2064bcbf-ebde-585d-a8ff-971e53a541cf",
+            "fused_rank": 15,
+            "rerank_rank": null,
+            "rerank_score": null,
+            "included": false,
+            "exclusion_reason": "not_in_rerank_top_n"
+          },
+          {
+            "chunk_id": "9f8f54ec-69a2-5c1d-81c9-50dae541e522",
+            "fused_rank": 16,
+            "rerank_rank": 1,
+            "rerank_score": 0.9725193,
+            "included": true,
+            "exclusion_reason": null
+          },
+          {
+            "chunk_id": "ac853b36-9832-572f-97e5-153eb341407e",
+            "fused_rank": 17,
+            "rerank_rank": 7,
+            "rerank_score": 0.633637,
+            "included": false,
+            "exclusion_reason": "document_limit"
+          },
+          {
+            "chunk_id": "32ec3e98-db11-5fcd-9b78-03b2faa16c7e",
+            "fused_rank": 18,
+            "rerank_rank": null,
+            "rerank_score": null,
+            "included": false,
+            "exclusion_reason": "not_in_rerank_top_n"
+          },
+          {
+            "chunk_id": "42301106-6bfc-53c3-845a-b8e0bb85a5b2",
+            "fused_rank": 19,
+            "rerank_rank": null,
+            "rerank_score": null,
+            "included": false,
+            "exclusion_reason": "not_in_rerank_top_n"
+          },
+          {
+            "chunk_id": "296c5434-3f16-5cfa-adac-d4304d39b180",
+            "fused_rank": 20,
+            "rerank_rank": null,
+            "rerank_score": null,
+            "included": false,
+            "exclusion_reason": "not_in_rerank_top_n"
+          },
+          {
+            "chunk_id": "517d0037-3d61-5e12-873c-ef55317e6300",
+            "fused_rank": 21,
+            "rerank_rank": null,
+            "rerank_score": null,
+            "included": false,
+            "exclusion_reason": "not_in_rerank_top_n"
+          },
+          {
+            "chunk_id": "523806e1-7814-5ca5-bb59-ddfe5ae5c66a",
+            "fused_rank": 22,
+            "rerank_rank": null,
+            "rerank_score": null,
+            "included": false,
+            "exclusion_reason": "not_in_rerank_top_n"
+          },
+          {
+            "chunk_id": "a947032d-1336-5957-967d-39d151f968f9",
+            "fused_rank": 23,
+            "rerank_rank": 6,
+            "rerank_score": 0.674801,
+            "included": false,
+            "exclusion_reason": "document_limit"
+          },
+          {
+            "chunk_id": "84252605-2274-5241-88a7-c1cdd80bb913",
+            "fused_rank": 24,
+            "rerank_rank": null,
+            "rerank_score": null,
+            "included": false,
+            "exclusion_reason": "not_in_rerank_top_n"
+          },
+          {
+            "chunk_id": "cba3076f-ed45-5bae-b2b6-ace9bfd693d7",
+            "fused_rank": 25,
+            "rerank_rank": 9,
+            "rerank_score": 0.54667765,
+            "included": false,
+            "exclusion_reason": "document_limit"
+          },
+          {
+            "chunk_id": "67b8fb03-de31-5a95-823f-c58b55112b4b",
+            "fused_rank": 26,
+            "rerank_rank": 3,
+            "rerank_score": 0.86904925,
+            "included": false,
+            "exclusion_reason": "document_limit"
+          },
+          {
+            "chunk_id": "c1daa150-cd17-55ff-bfe2-a1c78d4e5ab2",
+            "fused_rank": 27,
+            "rerank_rank": null,
+            "rerank_score": null,
+            "included": false,
+            "exclusion_reason": "not_in_rerank_top_n"
+          },
+          {
+            "chunk_id": "bede99f6-0a81-50a0-a922-e1f00e05ad97",
+            "fused_rank": 28,
+            "rerank_rank": null,
+            "rerank_score": null,
+            "included": false,
+            "exclusion_reason": "not_in_rerank_top_n"
+          },
+          {
+            "chunk_id": "d8b96f79-5592-53be-a8cd-1b14bcbee8bd",
+            "fused_rank": 29,
+            "rerank_rank": null,
+            "rerank_score": null,
+            "included": false,
+            "exclusion_reason": "not_in_rerank_top_n"
+          },
+          {
+            "chunk_id": "84c6afa2-56fb-56d6-9c78-3ea84835ab52",
+            "fused_rank": 30,
+            "rerank_rank": null,
+            "rerank_score": null,
+            "included": false,
+            "exclusion_reason": "not_in_rerank_top_n"
+          }
+        ],
+        "name": "paraphrase",
+        "context_id": "9815f9f5-b360-4c30-a632-bef19d2ae1e9",
+        "search_id": "9054a1fa-958d-43ae-bf2c-630c11f65f02",
+        "trace_id": "cb26bf02-4819-4dcd-87a5-d2c62fdb06fe",
+        "trace_delivery_status": "submitted",
+        "usage": {
+          "rerank_calls": 1,
+          "rerank_units": 1,
+          "estimated_rerank_usd": 0.002,
+          "reserved_rerank_usd": 0.002,
+          "uncertain": false,
+          "cost_status": "partial"
+        },
+        "cache_reuse": true,
+        "source_excerpts_verified": true
+      },
+      {
+        "status": "passed",
+        "candidate_count": 1,
+        "ranked_count": 1,
+        "selected_chunks": 1,
+        "selected_documents": 1,
+        "context_tokens": 377,
+        "ordering_changed": false,
+        "context_chunk_ids": [
+          "229cc5be-0a4a-5f3c-9187-851e0ebf68c3"
+        ],
+        "ranks": [
+          {
+            "chunk_id": "229cc5be-0a4a-5f3c-9187-851e0ebf68c3",
+            "fused_rank": 1,
+            "rerank_rank": 1,
+            "rerank_score": 0.915356,
+            "included": true,
+            "exclusion_reason": null
+          }
+        ],
+        "name": "single_candidate_unchanged",
+        "context_id": "ed52e609-b1c0-43e5-aba0-d0ca5d1c9a89",
+        "search_id": "8cdabfa4-5e02-44a9-910f-7e4b0045c267",
+        "trace_id": "52141285-85ea-46cb-b2dd-269db5f4be25",
+        "trace_delivery_status": "submitted",
+        "usage": {
+          "rerank_calls": 1,
+          "rerank_units": 1,
+          "estimated_rerank_usd": 0.002,
+          "reserved_rerank_usd": 0.002,
+          "uncertain": false,
+          "cost_status": "partial"
+        },
+        "cache_reuse": true,
+        "source_excerpts_verified": true
+      }
+    ],
+    "limitation": "Small development comparison, not a retrieval benchmark or scientific support assessment.",
+    "embedding_ledger_before": {
+      "calls": 6,
+      "tokens": 17797,
+      "estimated_embedding_usd": 0.00035593999999999996,
+      "uncertain": 0
+    },
+    "embedding_ledger_after": {
+      "calls": 6,
+      "tokens": 17797,
+      "estimated_embedding_usd": 0.00035593999999999996,
+      "uncertain": 0
+    },
+    "new_embedding_calls": 0,
+    "live_trace_readback": {
+      "status": "passed",
+      "traces": [
+        {
+          "trace_id": "b3e832de-6faa-4516-9062-d77544efeb54",
+          "completed_children": 4,
+          "safe_metadata_checked": true
+        },
+        {
+          "trace_id": "cb26bf02-4819-4dcd-87a5-d2c62fdb06fe",
+          "completed_children": 4,
+          "safe_metadata_checked": true
+        },
+        {
+          "trace_id": "52141285-85ea-46cb-b2dd-269db5f4be25",
+          "completed_children": 4,
+          "safe_metadata_checked": true
+        }
+      ]
+    }
+  },
+  "post_review_cached_replay": {
+    "milestone": "M07",
+    "checked_at": "2026-11-01T04:22:59.319429+00:00",
+    "status": "passed",
+    "cases": [
+      {
+        "status": "passed",
+        "candidate_count": 30,
+        "ranked_count": 10,
+        "selected_chunks": 2,
+        "selected_documents": 1,
+        "context_tokens": 606,
+        "ordering_changed": true,
+        "context_chunk_ids": [
+          "ac853b36-9832-572f-97e5-153eb341407e",
+          "a947032d-1336-5957-967d-39d151f968f9"
+        ],
+        "ranks": [
+          {
+            "chunk_id": "229cc5be-0a4a-5f3c-9187-851e0ebf68c3",
+            "fused_rank": 1,
+            "rerank_rank": 8,
+            "rerank_score": 0.91550726,
+            "included": false,
+            "exclusion_reason": "document_limit"
+          },
+          {
+            "chunk_id": "f87fa9b7-0f9a-56c0-970d-ccb79cf1c0f9",
+            "fused_rank": 2,
+            "rerank_rank": 4,
+            "rerank_score": 0.9530133,
+            "included": false,
+            "exclusion_reason": "document_limit"
+          },
+          {
+            "chunk_id": "19f5948a-172c-55dc-a892-515fea50e0d6",
+            "fused_rank": 3,
+            "rerank_rank": null,
+            "rerank_score": null,
+            "included": false,
+            "exclusion_reason": "not_in_rerank_top_n"
+          },
+          {
+            "chunk_id": "2375f520-5274-584d-aa5b-d6af7d1bc36b",
+            "fused_rank": 4,
+            "rerank_rank": null,
+            "rerank_score": null,
+            "included": false,
+            "exclusion_reason": "not_in_rerank_top_n"
+          },
+          {
+            "chunk_id": "3c354bc4-1519-5926-acfb-f9f6fb2c5aec",
+            "fused_rank": 5,
+            "rerank_rank": null,
+            "rerank_score": null,
+            "included": false,
+            "exclusion_reason": "not_in_rerank_top_n"
+          },
+          {
+            "chunk_id": "231a4670-8fe0-5189-b577-a5d611200647",
+            "fused_rank": 6,
+            "rerank_rank": null,
+            "rerank_score": null,
+            "included": false,
+            "exclusion_reason": "not_in_rerank_top_n"
+          },
+          {
+            "chunk_id": "333aeee7-fdb3-5d29-802f-3da10c47cb0a",
+            "fused_rank": 7,
+            "rerank_rank": null,
+            "rerank_score": null,
+            "included": false,
+            "exclusion_reason": "not_in_rerank_top_n"
+          },
+          {
+            "chunk_id": "743dc087-55a0-583e-a607-581a15e6f1ad",
+            "fused_rank": 8,
+            "rerank_rank": 10,
+            "rerank_score": 0.8828326,
+            "included": false,
+            "exclusion_reason": "document_limit"
+          },
+          {
+            "chunk_id": "5e46aada-229b-5fe3-8820-d841c1290ae3",
+            "fused_rank": 9,
+            "rerank_rank": null,
+            "rerank_score": null,
+            "included": false,
+            "exclusion_reason": "not_in_rerank_top_n"
+          },
+          {
+            "chunk_id": "c1daa150-cd17-55ff-bfe2-a1c78d4e5ab2",
+            "fused_rank": 10,
+            "rerank_rank": null,
+            "rerank_score": null,
+            "included": false,
+            "exclusion_reason": "not_in_rerank_top_n"
+          },
+          {
+            "chunk_id": "b1391c7d-b1ec-57d8-91a3-f20c2b9ae96b",
+            "fused_rank": 11,
+            "rerank_rank": 5,
+            "rerank_score": 0.9528382,
+            "included": false,
+            "exclusion_reason": "document_limit"
+          },
+          {
+            "chunk_id": "248645f9-3134-5d68-94f4-6d62e48a9cd5",
+            "fused_rank": 12,
+            "rerank_rank": 9,
+            "rerank_score": 0.89858866,
+            "included": false,
+            "exclusion_reason": "document_limit"
+          },
+          {
+            "chunk_id": "388d931b-2f14-5131-acab-b66edad87ead",
+            "fused_rank": 13,
+            "rerank_rank": null,
+            "rerank_score": null,
+            "included": false,
+            "exclusion_reason": "not_in_rerank_top_n"
+          },
+          {
+            "chunk_id": "480ce7c5-6b62-5a47-b853-325928e5e9dd",
+            "fused_rank": 14,
+            "rerank_rank": null,
+            "rerank_score": null,
+            "included": false,
+            "exclusion_reason": "not_in_rerank_top_n"
+          },
+          {
+            "chunk_id": "2dac93fd-290c-5950-8f8b-fa50c28882e4",
+            "fused_rank": 15,
+            "rerank_rank": 3,
+            "rerank_score": 0.9540518,
+            "included": false,
+            "exclusion_reason": "document_limit"
+          },
+          {
+            "chunk_id": "84252605-2274-5241-88a7-c1cdd80bb913",
+            "fused_rank": 16,
+            "rerank_rank": null,
+            "rerank_score": null,
+            "included": false,
+            "exclusion_reason": "not_in_rerank_top_n"
+          },
+          {
+            "chunk_id": "cba3076f-ed45-5bae-b2b6-ace9bfd693d7",
+            "fused_rank": 17,
+            "rerank_rank": 7,
+            "rerank_score": 0.9458012,
+            "included": false,
+            "exclusion_reason": "document_limit"
+          },
+          {
+            "chunk_id": "296c5434-3f16-5cfa-adac-d4304d39b180",
+            "fused_rank": 18,
+            "rerank_rank": null,
+            "rerank_score": null,
+            "included": false,
+            "exclusion_reason": "not_in_rerank_top_n"
+          },
+          {
+            "chunk_id": "42301106-6bfc-53c3-845a-b8e0bb85a5b2",
+            "fused_rank": 19,
+            "rerank_rank": null,
+            "rerank_score": null,
+            "included": false,
+            "exclusion_reason": "not_in_rerank_top_n"
+          },
+          {
+            "chunk_id": "32ec3e98-db11-5fcd-9b78-03b2faa16c7e",
+            "fused_rank": 20,
+            "rerank_rank": null,
+            "rerank_score": null,
+            "included": false,
+            "exclusion_reason": "not_in_rerank_top_n"
+          },
+          {
+            "chunk_id": "84c6afa2-56fb-56d6-9c78-3ea84835ab52",
+            "fused_rank": 21,
+            "rerank_rank": null,
+            "rerank_score": null,
+            "included": false,
+            "exclusion_reason": "not_in_rerank_top_n"
+          },
+          {
+            "chunk_id": "523806e1-7814-5ca5-bb59-ddfe5ae5c66a",
+            "fused_rank": 22,
+            "rerank_rank": null,
+            "rerank_score": null,
+            "included": false,
+            "exclusion_reason": "not_in_rerank_top_n"
+          },
+          {
+            "chunk_id": "517d0037-3d61-5e12-873c-ef55317e6300",
+            "fused_rank": 23,
+            "rerank_rank": null,
+            "rerank_score": null,
+            "included": false,
+            "exclusion_reason": "not_in_rerank_top_n"
+          },
+          {
+            "chunk_id": "bede99f6-0a81-50a0-a922-e1f00e05ad97",
+            "fused_rank": 24,
+            "rerank_rank": null,
+            "rerank_score": null,
+            "included": false,
+            "exclusion_reason": "not_in_rerank_top_n"
+          },
+          {
+            "chunk_id": "ac853b36-9832-572f-97e5-153eb341407e",
+            "fused_rank": 25,
+            "rerank_rank": 1,
+            "rerank_score": 0.9588471,
+            "included": true,
+            "exclusion_reason": null
+          },
+          {
+            "chunk_id": "c9ed34a1-b4bd-59d0-83e9-13f0b629a5a4",
+            "fused_rank": 26,
+            "rerank_rank": 6,
+            "rerank_score": 0.9507779,
+            "included": false,
+            "exclusion_reason": "document_limit"
+          },
+          {
+            "chunk_id": "d8b96f79-5592-53be-a8cd-1b14bcbee8bd",
+            "fused_rank": 27,
+            "rerank_rank": null,
+            "rerank_score": null,
+            "included": false,
+            "exclusion_reason": "not_in_rerank_top_n"
+          },
+          {
+            "chunk_id": "a868154c-4673-5108-b135-c4d3f4c35fbd",
+            "fused_rank": 28,
+            "rerank_rank": null,
+            "rerank_score": null,
+            "included": false,
+            "exclusion_reason": "not_in_rerank_top_n"
+          },
+          {
+            "chunk_id": "a947032d-1336-5957-967d-39d151f968f9",
+            "fused_rank": 29,
+            "rerank_rank": 2,
+            "rerank_score": 0.9570375,
+            "included": true,
+            "exclusion_reason": null
+          },
+          {
+            "chunk_id": "8d6346e7-e6c7-5102-a2ca-e314b62a9912",
+            "fused_rank": 30,
+            "rerank_rank": null,
+            "rerank_score": null,
+            "included": false,
+            "exclusion_reason": "not_in_rerank_top_n"
+          }
+        ],
+        "name": "exact_topic",
+        "context_id": "8c642375-9345-4d41-944b-15a7381c476d",
+        "search_id": "167baac7-af95-45cf-884d-9e3235f51f3d",
+        "trace_id": "b3e832de-6faa-4516-9062-d77544efeb54",
+        "trace_delivery_status": "submitted",
+        "usage": {
+          "rerank_calls": 1,
+          "rerank_units": 1,
+          "estimated_rerank_usd": 0.002,
+          "reserved_rerank_usd": 0.002,
+          "uncertain": false,
+          "cost_status": "partial"
+        },
+        "cache_reuse": true,
+        "source_excerpts_verified": true
+      },
+      {
+        "status": "passed",
+        "candidate_count": 30,
+        "ranked_count": 10,
+        "selected_chunks": 2,
+        "selected_documents": 1,
+        "context_tokens": 764,
+        "ordering_changed": true,
+        "context_chunk_ids": [
+          "9f8f54ec-69a2-5c1d-81c9-50dae541e522",
+          "229cc5be-0a4a-5f3c-9187-851e0ebf68c3"
+        ],
+        "ranks": [
+          {
+            "chunk_id": "229cc5be-0a4a-5f3c-9187-851e0ebf68c3",
+            "fused_rank": 1,
+            "rerank_rank": 2,
+            "rerank_score": 0.94176143,
+            "included": true,
+            "exclusion_reason": null
+          },
+          {
+            "chunk_id": "388d931b-2f14-5131-acab-b66edad87ead",
+            "fused_rank": 2,
+            "rerank_rank": null,
+            "rerank_score": null,
+            "included": false,
+            "exclusion_reason": "not_in_rerank_top_n"
+          },
+          {
+            "chunk_id": "231a4670-8fe0-5189-b577-a5d611200647",
+            "fused_rank": 3,
+            "rerank_rank": null,
+            "rerank_score": null,
+            "included": false,
+            "exclusion_reason": "not_in_rerank_top_n"
+          },
+          {
+            "chunk_id": "333aeee7-fdb3-5d29-802f-3da10c47cb0a",
+            "fused_rank": 4,
+            "rerank_rank": 10,
+            "rerank_score": 0.5261297,
+            "included": false,
+            "exclusion_reason": "document_limit"
+          },
+          {
+            "chunk_id": "19f5948a-172c-55dc-a892-515fea50e0d6",
+            "fused_rank": 5,
+            "rerank_rank": null,
+            "rerank_score": null,
+            "included": false,
+            "exclusion_reason": "not_in_rerank_top_n"
+          },
+          {
+            "chunk_id": "2375f520-5274-584d-aa5b-d6af7d1bc36b",
+            "fused_rank": 6,
+            "rerank_rank": null,
+            "rerank_score": null,
+            "included": false,
+            "exclusion_reason": "not_in_rerank_top_n"
+          },
+          {
+            "chunk_id": "743dc087-55a0-583e-a607-581a15e6f1ad",
+            "fused_rank": 7,
+            "rerank_rank": null,
+            "rerank_score": null,
+            "included": false,
+            "exclusion_reason": "not_in_rerank_top_n"
+          },
+          {
+            "chunk_id": "480ce7c5-6b62-5a47-b853-325928e5e9dd",
+            "fused_rank": 8,
+            "rerank_rank": 8,
+            "rerank_score": 0.59561014,
+            "included": false,
+            "exclusion_reason": "document_limit"
+          },
+          {
+            "chunk_id": "3c354bc4-1519-5926-acfb-f9f6fb2c5aec",
+            "fused_rank": 9,
+            "rerank_rank": null,
+            "rerank_score": null,
+            "included": false,
+            "exclusion_reason": "not_in_rerank_top_n"
+          },
+          {
+            "chunk_id": "b1391c7d-b1ec-57d8-91a3-f20c2b9ae96b",
+            "fused_rank": 10,
+            "rerank_rank": 5,
+            "rerank_score": 0.74632394,
+            "included": false,
+            "exclusion_reason": "document_limit"
+          },
+          {
+            "chunk_id": "248645f9-3134-5d68-94f4-6d62e48a9cd5",
+            "fused_rank": 11,
+            "rerank_rank": null,
+            "rerank_score": null,
+            "included": false,
+            "exclusion_reason": "not_in_rerank_top_n"
+          },
+          {
+            "chunk_id": "5e46aada-229b-5fe3-8820-d841c1290ae3",
+            "fused_rank": 12,
+            "rerank_rank": null,
+            "rerank_score": null,
+            "included": false,
+            "exclusion_reason": "not_in_rerank_top_n"
+          },
+          {
+            "chunk_id": "e142a01d-aeec-51b7-9a00-7f3a48a99649",
+            "fused_rank": 13,
+            "rerank_rank": null,
+            "rerank_score": null,
+            "included": false,
+            "exclusion_reason": "not_in_rerank_top_n"
+          },
+          {
+            "chunk_id": "2dac93fd-290c-5950-8f8b-fa50c28882e4",
+            "fused_rank": 14,
+            "rerank_rank": 4,
+            "rerank_score": 0.8362874,
+            "included": false,
+            "exclusion_reason": "document_limit"
+          },
+          {
+            "chunk_id": "2064bcbf-ebde-585d-a8ff-971e53a541cf",
+            "fused_rank": 15,
+            "rerank_rank": null,
+            "rerank_score": null,
+            "included": false,
+            "exclusion_reason": "not_in_rerank_top_n"
+          },
+          {
+            "chunk_id": "9f8f54ec-69a2-5c1d-81c9-50dae541e522",
+            "fused_rank": 16,
+            "rerank_rank": 1,
+            "rerank_score": 0.9725193,
+            "included": true,
+            "exclusion_reason": null
+          },
+          {
+            "chunk_id": "ac853b36-9832-572f-97e5-153eb341407e",
+            "fused_rank": 17,
+            "rerank_rank": 7,
+            "rerank_score": 0.633637,
+            "included": false,
+            "exclusion_reason": "document_limit"
+          },
+          {
+            "chunk_id": "32ec3e98-db11-5fcd-9b78-03b2faa16c7e",
+            "fused_rank": 18,
+            "rerank_rank": null,
+            "rerank_score": null,
+            "included": false,
+            "exclusion_reason": "not_in_rerank_top_n"
+          },
+          {
+            "chunk_id": "42301106-6bfc-53c3-845a-b8e0bb85a5b2",
+            "fused_rank": 19,
+            "rerank_rank": null,
+            "rerank_score": null,
+            "included": false,
+            "exclusion_reason": "not_in_rerank_top_n"
+          },
+          {
+            "chunk_id": "296c5434-3f16-5cfa-adac-d4304d39b180",
+            "fused_rank": 20,
+            "rerank_rank": null,
+            "rerank_score": null,
+            "included": false,
+            "exclusion_reason": "not_in_rerank_top_n"
+          },
+          {
+            "chunk_id": "517d0037-3d61-5e12-873c-ef55317e6300",
+            "fused_rank": 21,
+            "rerank_rank": null,
+            "rerank_score": null,
+            "included": false,
+            "exclusion_reason": "not_in_rerank_top_n"
+          },
+          {
+            "chunk_id": "523806e1-7814-5ca5-bb59-ddfe5ae5c66a",
+            "fused_rank": 22,
+            "rerank_rank": null,
+            "rerank_score": null,
+            "included": false,
+            "exclusion_reason": "not_in_rerank_top_n"
+          },
+          {
+            "chunk_id": "a947032d-1336-5957-967d-39d151f968f9",
+            "fused_rank": 23,
+            "rerank_rank": 6,
+            "rerank_score": 0.674801,
+            "included": false,
+            "exclusion_reason": "document_limit"
+          },
+          {
+            "chunk_id": "84252605-2274-5241-88a7-c1cdd80bb913",
+            "fused_rank": 24,
+            "rerank_rank": null,
+            "rerank_score": null,
+            "included": false,
+            "exclusion_reason": "not_in_rerank_top_n"
+          },
+          {
+            "chunk_id": "cba3076f-ed45-5bae-b2b6-ace9bfd693d7",
+            "fused_rank": 25,
+            "rerank_rank": 9,
+            "rerank_score": 0.54667765,
+            "included": false,
+            "exclusion_reason": "document_limit"
+          },
+          {
+            "chunk_id": "67b8fb03-de31-5a95-823f-c58b55112b4b",
+            "fused_rank": 26,
+            "rerank_rank": 3,
+            "rerank_score": 0.86904925,
+            "included": false,
+            "exclusion_reason": "document_limit"
+          },
+          {
+            "chunk_id": "c1daa150-cd17-55ff-bfe2-a1c78d4e5ab2",
+            "fused_rank": 27,
+            "rerank_rank": null,
+            "rerank_score": null,
+            "included": false,
+            "exclusion_reason": "not_in_rerank_top_n"
+          },
+          {
+            "chunk_id": "bede99f6-0a81-50a0-a922-e1f00e05ad97",
+            "fused_rank": 28,
+            "rerank_rank": null,
+            "rerank_score": null,
+            "included": false,
+            "exclusion_reason": "not_in_rerank_top_n"
+          },
+          {
+            "chunk_id": "d8b96f79-5592-53be-a8cd-1b14bcbee8bd",
+            "fused_rank": 29,
+            "rerank_rank": null,
+            "rerank_score": null,
+            "included": false,
+            "exclusion_reason": "not_in_rerank_top_n"
+          },
+          {
+            "chunk_id": "84c6afa2-56fb-56d6-9c78-3ea84835ab52",
+            "fused_rank": 30,
+            "rerank_rank": null,
+            "rerank_score": null,
+            "included": false,
+            "exclusion_reason": "not_in_rerank_top_n"
+          }
+        ],
+        "name": "paraphrase",
+        "context_id": "9815f9f5-b360-4c30-a632-bef19d2ae1e9",
+        "search_id": "9054a1fa-958d-43ae-bf2c-630c11f65f02",
+        "trace_id": "cb26bf02-4819-4dcd-87a5-d2c62fdb06fe",
+        "trace_delivery_status": "submitted",
+        "usage": {
+          "rerank_calls": 1,
+          "rerank_units": 1,
+          "estimated_rerank_usd": 0.002,
+          "reserved_rerank_usd": 0.002,
+          "uncertain": false,
+          "cost_status": "partial"
+        },
+        "cache_reuse": true,
+        "source_excerpts_verified": true
+      },
+      {
+        "status": "passed",
+        "candidate_count": 1,
+        "ranked_count": 1,
+        "selected_chunks": 1,
+        "selected_documents": 1,
+        "context_tokens": 377,
+        "ordering_changed": false,
+        "context_chunk_ids": [
+          "229cc5be-0a4a-5f3c-9187-851e0ebf68c3"
+        ],
+        "ranks": [
+          {
+            "chunk_id": "229cc5be-0a4a-5f3c-9187-851e0ebf68c3",
+            "fused_rank": 1,
+            "rerank_rank": 1,
+            "rerank_score": 0.915356,
+            "included": true,
+            "exclusion_reason": null
+          }
+        ],
+        "name": "single_candidate_unchanged",
+        "context_id": "ed52e609-b1c0-43e5-aba0-d0ca5d1c9a89",
+        "search_id": "8cdabfa4-5e02-44a9-910f-7e4b0045c267",
+        "trace_id": "52141285-85ea-46cb-b2dd-269db5f4be25",
+        "trace_delivery_status": "submitted",
+        "usage": {
+          "rerank_calls": 1,
+          "rerank_units": 1,
+          "estimated_rerank_usd": 0.002,
+          "reserved_rerank_usd": 0.002,
+          "uncertain": false,
+          "cost_status": "partial"
+        },
+        "cache_reuse": true,
+        "source_excerpts_verified": true
+      }
+    ],
+    "limitation": "Small development comparison, not a retrieval benchmark or scientific support assessment.",
+    "embedding_ledger_before": {
+      "calls": 6,
+      "tokens": 17797,
+      "estimated_embedding_usd": 0.00035593999999999996,
+      "uncertain": 0
+    },
+    "embedding_ledger_after": {
+      "calls": 6,
+      "tokens": 17797,
+      "estimated_embedding_usd": 0.00035593999999999996,
+      "uncertain": 0
+    },
+    "new_embedding_calls": 0,
+    "live_trace_readback": {
+      "status": "passed",
+      "traces": [
+        {
+          "trace_id": "b3e832de-6faa-4516-9062-d77544efeb54",
+          "completed_children": 4,
+          "safe_metadata_checked": true
+        },
+        {
+          "trace_id": "cb26bf02-4819-4dcd-87a5-d2c62fdb06fe",
+          "completed_children": 4,
+          "safe_metadata_checked": true
+        },
+        {
+          "trace_id": "52141285-85ea-46cb-b2dd-269db5f4be25",
+          "completed_children": 4,
+          "safe_metadata_checked": true
+        }
+      ]
+    }
+  },
+  "rerank_ledger": {
+    "calls": 3,
+    "settled_usd": 0.006,
+    "uncertain_calls": 0,
+    "replay_new_calls": 0
+  },
+  "manual": {
+    "browser": "native Chrome",
+    "desktop": "Exact query: context, before/after table, both selected source excerpts and original-operation usage inspected. One-candidate query: unchanged rank1 inspected. Editing combined limit cleared context and source inspection.",
+    "narrow": "390x844 script-free iframe of actual app: cached paraphrase, context text and controls wrap. No physical-device claim.",
+    "timeout": "Actual ContextResultView rendered using clearly labeled illustrative simulated timeout fixture, desktop and390px; fused order, unavailable scores and warning inspected. Provider timeout behavior separately tested with deterministic doubles; no live timeout claimed.",
+    "keyboard": "Native selector arrows/Enter and field editing used.",
+    "source_spans": "Exact query includes canonical Discussion chunks ac853b36-9832-572f-97e5-153eb341407e and a947032d-1336-5957-967d-39d151f968f9 (606 tokens total). Only selected context IDs may reach later generation."
+  },
+  "review": {
+    "independent_agent": "m07_review",
+    "finding": "P2 local stage audit missing when cloud tracing fails",
+    "fix": "Additive workspace-scoped sanitized contexts.audit, persisted before egress and after stages; trace-outage and post-egress revocation regressions passed. Independent re-review clean.",
+    "extra_checks": "14 offline tests and4 pure selection boundary probes passed."
+  },
+  "limitations": [
+    "Single real source; development comparison is not a scientific or retrieval benchmark.",
+    "Exact target Results moved fused11 to rerank5, but was excluded by2-per-document limit; selected passages are Discussion. No relevance improvement claim.",
+    "Prepatch live context rows retain empty local audit; no timing history invented. New operations persist audit, covered with isolated PostgreSQL tests.",
+    "15-second elapsed check may overrun by one bounded15-second read timeout.",
+    "Partial cost excludes Pinecone search/storage and other fixed charges.",
+    "Existing LangSmith deprecation warnings remain."
+  ]
+}

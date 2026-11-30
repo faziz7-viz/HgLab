@@ -1,0 +1,9 @@
+export const id="14b85ca1-4e4a-4e88-b979-a5213d03b583",other="25b85ca1-4e4a-4e88-b979-a5213d03b583",hash="a".repeat(64);
+export const config={model:"text-embedding-3-small",dimensions:1536,metric:"cosine",normalization_version:"m05-input-v1",config_hash:hash};
+export const usage={input_tokens:10,embedding_calls:1,cache_hits:0,estimated_embedding_usd:0.0000002,reserved_embedding_usd:0.0000002,cost_status:"partial",uncertain:false,read_units:0,write_units:0};
+export const member={document_id:id,version_id:id,metadata_revision_id:id,chunk_set_id:id,title:"Illustrative passage",coverage:"abstract_only",chunk_count:1};
+export const snapshot={id,status:"dense_ready",created_at:"2026-10-31T16:00:00Z",config,configuration_hash:hash,members:[member],chunk_count:1,attempt:1,max_attempts:3,retryable:false,error_code:null,usage,events:[],trace_id:id,trace_delivery_status:"disabled"};
+export const option={...member,embedding_input_tokens:10,max_tokens:500,overlap_tokens:75,created_at:snapshot.created_at};
+export const options={configured:{openai:true,pinecone:true,index:true},config,chunk_sets:[option],next_cursor:null,price:{version:"2026-10-31",currency:"USD",input_per_million:0.02,source_url:"https://developers.openai.com/api/docs/models/text-embedding-3-small",checked_at:"2026-10-31",total_status:"partial"}};
+export const candidate={rank:1,chunk_id:id,document_id:id,version_id:id,chunk_set_id:id,title:"Illustrative passage",source_url:"https://example.org/paper",section_path:["Abstract"],text:"Illustrative, not research evidence.",token_count:7,coverage:"abstract_only",quantitative_extraction_eligible:false,score:0.8};
+export const result={id,snapshot_id:id,created_at:snapshot.created_at,query_hash:hash,configuration_hash:hash,cached:false,results:[candidate],candidate_count:1,rejected_count:0,warnings:[],usage,events:[],trace_id:id,trace_delivery_status:"disabled"};

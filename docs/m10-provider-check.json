@@ -1,0 +1,13 @@
+{
+  "checked_date": "2026-11-01",
+  "neo4j_python_driver": "6.4.1",
+  "python_3_14_support": "official PyPI classifiers/readme",
+  "community_server_target": "2026.10.1",
+  "local_only": true,
+  "sources": [
+    "https://pypi.org/project/neo4j/6.4.1/",
+    "https://neo4j.com/docs/api/python-driver/current/api.html",
+    "https://neo4j.com/docs/operations-manual/current/installation/osx/",
+    "https://formulae.brew.sh/formula/neo4j"
+  ]
+}

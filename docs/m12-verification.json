@@ -1,0 +1,152 @@
+{
+  "milestone": "M12",
+  "status": "agent-verified",
+  "human_approved": false,
+  "base_commit": "970166a",
+  "authorization": "Autonomous sequential work through M14; no deployment/publication or M15.",
+  "backend": {
+    "full_passed": 1723,
+    "warnings": 13,
+    "seconds": 607.87,
+    "exit_code": 0,
+    "log": ".local/m12-backend-integrated-final.log",
+    "note": "Includes recovery and final helper changes. Earlier1688-pass baseline and focused subset counts are not additive unique tests."
+  },
+  "web": {
+    "passed": 287,
+    "failures": 0,
+    "skipped": 0,
+    "typecheck": "passed",
+    "production_build": "passed",
+    "log_prefix": ".local/m12-web-review-navigation-final-"
+  },
+  "live": {
+    "status": "passed",
+    "source_run_id": "d7a442ab-8b64-4b91-ba93-fa5df6f4636f",
+    "brief_id": "ed89fa35-c92b-4b01-9a59-3aa81f8da76b",
+    "current_revision": 3,
+    "current_revision_id": "33571707-d9a0-4e9a-b44c-c0ab2a2b72bd",
+    "current_status": "verified",
+    "human_review_performed": false,
+    "operations": 13,
+    "exports": 6,
+    "new_scientific_calls": 0,
+    "proofs": {
+      "verified": {
+        "scope": "paired_export_source_bindings",
+        "mode": "verified",
+        "revision_id": "84a68b81-b82e-4057-b378-f0ba64d8a1e2",
+        "source_versions_verified": 1,
+        "markdown_sha256": "8d3359101def779e346a9c97ee6fd76826df21c92749a50d3b203da85778b88c",
+        "manifest_sha256": "b64fea54d2d4f961f40948d002e07c1b41c144315651388682b0b6a15e925ad1",
+        "human_review_claimed": false
+      },
+      "draft": {
+        "scope": "paired_export_source_bindings",
+        "mode": "draft",
+        "revision_id": "aad0d12a-8f39-42bd-a7f0-3edc1de055df",
+        "source_versions_verified": 1,
+        "markdown_sha256": "1b9412ed76c6ca560b13e76f20093886bc1cb115a297a10646ead41154bece85",
+        "manifest_sha256": "7d956a4e63950f4c495385f406f86a2f8906b85e237176d770da1070fc5a2d66",
+        "human_review_claimed": false
+      },
+      "revision_transition": {
+        "scope": "revision_transition",
+        "original_revision_id": "84a68b81-b82e-4057-b378-f0ba64d8a1e2",
+        "edited_revision_id": "aad0d12a-8f39-42bd-a7f0-3edc1de055df",
+        "historical_immutable": true
+      },
+      "restoration": {
+        "scope": "restored_original_content",
+        "revision": 3,
+        "revision_id": "33571707-d9a0-4e9a-b44c-c0ab2a2b72bd",
+        "new_verification_id": "a6b95723-174f-4f5d-9adb-2fec560c5536",
+        "human_review_claimed": false
+      },
+      "restored": {
+        "scope": "paired_export_source_bindings",
+        "mode": "verified",
+        "revision_id": "33571707-d9a0-4e9a-b44c-c0ab2a2b72bd",
+        "source_versions_verified": 1,
+        "markdown_sha256": "3dd4ba9b22282bdcfd30968abcb1e45ebdab02b5659a78f55792857b1f73d603",
+        "manifest_sha256": "d6643280b9ff5172daec4370c524ec78d8f7f985a808855515799ae7e9f5519e",
+        "human_review_claimed": false
+      },
+      "no_scientific_work": {
+        "scope": "unchanged_scientific_run",
+        "run_id": "d7a442ab-8b64-4b91-ba93-fa5df6f4636f",
+        "new_scientific_calls": 0,
+        "unchanged_journal_entries": 3,
+        "unchanged_stage_results": 11,
+        "checkpoint_unchanged": true,
+        "usage_unchanged": true,
+        "source_artifact_ids_unchanged": true
+      }
+    },
+    "private_report": ".local/m12-live-20261104.json",
+    "source_preflight": ".local/m12-source-preflight-20261104.json",
+    "committed_key_resolution": {
+      "status": "passed",
+      "operations_checked": 4,
+      "new_retirements": 0,
+      "report": ".local/m12-resolution-live-20261104.json"
+    },
+    "page_availability": {
+      "status": "passed",
+      "pages": 4,
+      "ready": true,
+      "report": ".local/m12-runtime-check.json"
+    }
+  },
+  "acceptance": {
+    "eight_server_rendered_sections": true,
+    "immutable_revisions_and_historical_checks": true,
+    "edited_claim_resets_verification": true,
+    "unsupported_claim_and_count_rejected": true,
+    "labeled_unresolved_draft_export": true,
+    "markdown_manifest_source_version_and_hash_parity": true,
+    "illustrative_export_rejection": "isolated PostgreSQL and contract tests",
+    "source_withdrawal_and_full_dependency_purge": "isolated PostgreSQL tests; original research corpus retained",
+    "human_attestation_gate": "isolated fixtures only; no real human action"
+  },
+  "review": {
+    "status": "closed-no-outstanding-material-findings",
+    "reports": [
+      ".superpowers/sdd/2026-11-04-m12/backend-review.md",
+      ".superpowers/sdd/2026-11-04-m12/web-review.md",
+      ".superpowers/sdd/2026-11-04-m12/helper-review.md",
+      ".superpowers/sdd/2026-11-04-m12/whole-m12-review.md"
+    ],
+    "fixed": [
+      "Exact verification/review replay identities and locked current revision reads",
+      "Correct hybrid corpus date and closed response bindings",
+      "Complete source dependency closure including uncited originating-corpus members",
+      "Lossless bounded original context and aggregate request-body deadline",
+      "Closed independent Markdown/warning proof and recomputed content hashes",
+      "Exact independent request/response export and content bindings",
+      "Nonblocking source artifact descriptor admission",
+      "Atomic pending-key resolution or retirement after prose loss or source withdrawal",
+      "Aggregate browser deadline across dependent requests and checks",
+      "Preservation of unsaved edits across create/recovery navigation"
+    ]
+  },
+  "limitations": [
+    "Machine verification reuses exact originally supported wording; arbitrary rewrites and notes remain unresolved rather than receiving a new semantic review.",
+    "The live source supports one narrow claim, not a comprehensive systematic review or human scientific assessment.",
+    "Independent-study and participant counts remain unassessed; graph relationships do not establish independence.",
+    "Native browser inventory is empty and Chrome reports cgWindowNotFound; desktop/narrow/keyboard/hydration/browser-download checks remain untested.",
+    "Source withdrawal blocks future reads and purges saved payloads; downloaded copies outside the application cannot be recalled.",
+    "Human attestation is local and unauthenticated; no real attestation was submitted by an agent.",
+    "Local operation deadlines are cooperative application bounds.",
+    "Pre-release development keys without the later body digest fail closed; no real M12 key predates the field.",
+    "Thirteen existing upstream LangSmith deprecation warnings remain."
+  ],
+  "retained_incomplete_evidence": [
+    {
+      "log": ".local/m12-backend-final.log",
+      "status": "interrupted-without-observed-exit; not a pass"
+    }
+  ],
+  "app_url": "http://127.0.0.1:3000/brief?brief=ed89fa35-c92b-4b01-9a59-3aa81f8da76b",
+  "opening_instructions": "README.md; docs/m12-walkthrough.md"
+}

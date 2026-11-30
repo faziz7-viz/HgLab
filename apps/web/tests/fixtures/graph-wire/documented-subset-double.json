@@ -1,0 +1,1617 @@
+{
+  "status": {
+    "saved_results": [],
+    "assessment_id": "44f6ec51-2d37-41b3-9e2e-d1a0a49ab093",
+    "dataset": {
+      "id": "ba1df246-e9f2-4f7c-a481-44fad7a8652a",
+      "kind": "illustrative",
+      "label": "Illustrative only \u2014 Documented subset"
+    },
+    "evidence_registry_snapshot_id": "fa296cb1-f4f3-4ac9-88aa-ac67838fa46d",
+    "registry_revision": 17,
+    "current_registry_revision": 17,
+    "projection_revision": 17,
+    "state": "ready",
+    "reason": null,
+    "event": {
+      "id": "999440a1-0d1c-4542-bcea-05f49600a992",
+      "dataset_id": "ba1df246-e9f2-4f7c-a481-44fad7a8652a",
+      "evidence_registry_snapshot_id": "fa296cb1-f4f3-4ac9-88aa-ac67838fa46d",
+      "target_revision": 17,
+      "projection_version": "m10-v1",
+      "status": "completed",
+      "attempt": 1,
+      "max_attempts": 3,
+      "next_attempt_at": null,
+      "last_error": null,
+      "created_at": "2026-11-01T05:36:04.887093+00:00",
+      "started_at": "2026-11-01T05:36:04.921789+00:00",
+      "finished_at": "2026-11-01T05:36:04.923359+00:00"
+    },
+    "roots": {
+      "shared_resource": [
+        {
+          "id": "19c81212-fe9b-4625-9922-ce10a8c8f4d7",
+          "label": "Illustrative cohort"
+        }
+      ],
+      "overlap": [
+        {
+          "id": "1cbfedd0-36a2-46d5-bdfa-046c432e556a",
+          "label": "Cohort use \u2014 Illustrative analysis 2"
+        },
+        {
+          "id": "be64b7af-614f-472a-988a-59494bf663c4",
+          "label": "Cohort use \u2014 Illustrative analysis 1"
+        }
+      ],
+      "meta_membership": [
+        {
+          "id": "0f254a49-cc42-4730-83b2-f3b82d4d428c",
+          "label": "Illustrative analysis 1"
+        },
+        {
+          "id": "5fb593f2-67df-4a7c-84c5-b9545bf26150",
+          "label": "Illustrative analysis 2"
+        }
+      ]
+    },
+    "warnings": []
+  },
+  "result": {
+    "id": "ee75818f-ccfd-42d1-8688-8d16e88b92d8",
+    "created_at": "2026-11-01T05:36:04.954650+00:00",
+    "assessment_id": "44f6ec51-2d37-41b3-9e2e-d1a0a49ab093",
+    "dataset_id": "ba1df246-e9f2-4f7c-a481-44fad7a8652a",
+    "evidence_registry_snapshot_id": "fa296cb1-f4f3-4ac9-88aa-ac67838fa46d",
+    "registry_revision": 17,
+    "current_registry_revision": 17,
+    "projection_revision": 17,
+    "template": "overlap",
+    "root_ids": [
+      "1cbfedd0-36a2-46d5-bdfa-046c432e556a",
+      "be64b7af-614f-472a-988a-59494bf663c4"
+    ],
+    "max_hops": 2,
+    "max_nodes": 100,
+    "returned_node_count": 2,
+    "nodes": [
+      {
+        "id": "1cbfedd0-36a2-46d5-bdfa-046c432e556a",
+        "type": "CohortUse",
+        "record_revision_id": "5a889ba8-b81b-4d4a-827b-df20ca7d6919",
+        "label": "Cohort use \u2014 Illustrative analysis 2",
+        "review_status": "fixture_curated",
+        "missingness": [
+          "No participant overlap established."
+        ]
+      },
+      {
+        "id": "be64b7af-614f-472a-988a-59494bf663c4",
+        "type": "CohortUse",
+        "record_revision_id": "d06ae4ce-af29-4120-b926-d93a951bbe2b",
+        "label": "Cohort use \u2014 Illustrative analysis 1",
+        "review_status": "fixture_curated",
+        "missingness": [
+          "No participant overlap established."
+        ]
+      }
+    ],
+    "edges": [
+      {
+        "id": "68f52dfc-ead8-58dd-bba1-c5fe3e712580",
+        "type": "OVERLAP_ASSERTION",
+        "source": "be64b7af-614f-472a-988a-59494bf663c4",
+        "target": "1cbfedd0-36a2-46d5-bdfa-046c432e556a",
+        "record_id": "6fa973b7-5d92-496c-8b0d-867dc517d346",
+        "record_revision_id": "756d1bf4-c230-449c-9b00-995d7d448c1a",
+        "source_assertion_ids": [
+          "b5c4a0f0-e568-4613-8177-aa1f04032523"
+        ],
+        "relation": "subset"
+      }
+    ],
+    "records": [
+      {
+        "id": "1cbfedd0-36a2-46d5-bdfa-046c432e556a",
+        "data": {
+          "release": null,
+          "cohort_id": "19c81212-fe9b-4625-9922-ce10a8c8f4d7",
+          "analysis_id": "5fb593f2-67df-4a7c-84c5-b9545bf26150",
+          "missingness": [
+            "No participant overlap established."
+          ],
+          "subset_label": null,
+          "reported_sample": null,
+          "ancestry_reported": null,
+          "inclusion_criteria": null,
+          "recruitment_period": null
+        },
+        "type": "cohort_use",
+        "status": "fixture_curated",
+        "revision": 2,
+        "created_at": "2026-11-01T05:36:04.895711+00:00",
+        "dataset_id": "ba1df246-e9f2-4f7c-a481-44fad7a8652a",
+        "revision_id": "5a889ba8-b81b-4d4a-827b-df20ca7d6919",
+        "latest_review": {
+          "id": "0480146d-ebe1-42fe-8e13-606fda53a26d",
+          "method": "fixture_curated",
+          "reason": "Fixed synthetic scenario.",
+          "decision": "accept",
+          "record_id": "1cbfedd0-36a2-46d5-bdfa-046c432e556a",
+          "created_at": "2026-11-01T05:36:04.895540+00:00",
+          "reviewer_id": "illustrative-fixture",
+          "from_revision_id": "317bf3ad-f5d6-43f5-a06c-41c8b857f606",
+          "result_revision_id": "5a889ba8-b81b-4d4a-827b-df20ca7d6919"
+        },
+        "identity_ambiguity": false,
+        "source_assertion_ids": [
+          "76495d56-2440-4cf0-89c0-97b0b1152ecc"
+        ]
+      },
+      {
+        "id": "6fa973b7-5d92-496c-8b0d-867dc517d346",
+        "data": {
+          "relation": "subset",
+          "overlap_n": null,
+          "rationale": "Illustrative only.",
+          "left_cohort_use_id": "be64b7af-614f-472a-988a-59494bf663c4",
+          "right_cohort_use_id": "1cbfedd0-36a2-46d5-bdfa-046c432e556a",
+          "denominator_definition": null
+        },
+        "type": "overlap_assertion",
+        "status": "fixture_curated",
+        "revision": 2,
+        "created_at": "2026-11-01T05:36:04.896539+00:00",
+        "dataset_id": "ba1df246-e9f2-4f7c-a481-44fad7a8652a",
+        "revision_id": "756d1bf4-c230-449c-9b00-995d7d448c1a",
+        "latest_review": {
+          "id": "209b3bc9-f48f-4bf6-86d7-eb295f19082d",
+          "method": "fixture_curated",
+          "reason": "Fixed synthetic scenario.",
+          "decision": "accept",
+          "record_id": "6fa973b7-5d92-496c-8b0d-867dc517d346",
+          "created_at": "2026-11-01T05:36:04.896330+00:00",
+          "reviewer_id": "illustrative-fixture",
+          "from_revision_id": "29b9f159-7200-4d5b-90d2-4b2a2921c32f",
+          "result_revision_id": "756d1bf4-c230-449c-9b00-995d7d448c1a"
+        },
+        "identity_ambiguity": false,
+        "source_assertion_ids": [
+          "b5c4a0f0-e568-4613-8177-aa1f04032523"
+        ]
+      },
+      {
+        "id": "be64b7af-614f-472a-988a-59494bf663c4",
+        "data": {
+          "release": null,
+          "cohort_id": "19c81212-fe9b-4625-9922-ce10a8c8f4d7",
+          "analysis_id": "0f254a49-cc42-4730-83b2-f3b82d4d428c",
+          "missingness": [
+            "No participant overlap established."
+          ],
+          "subset_label": null,
+          "reported_sample": null,
+          "ancestry_reported": null,
+          "inclusion_criteria": null,
+          "recruitment_period": null
+        },
+        "type": "cohort_use",
+        "status": "fixture_curated",
+        "revision": 2,
+        "created_at": "2026-11-01T05:36:04.894648+00:00",
+        "dataset_id": "ba1df246-e9f2-4f7c-a481-44fad7a8652a",
+        "revision_id": "d06ae4ce-af29-4120-b926-d93a951bbe2b",
+        "latest_review": {
+          "id": "36d2994b-ea69-429a-a8b9-3c0af6eb746c",
+          "method": "fixture_curated",
+          "reason": "Fixed synthetic scenario.",
+          "decision": "accept",
+          "record_id": "be64b7af-614f-472a-988a-59494bf663c4",
+          "created_at": "2026-11-01T05:36:04.894466+00:00",
+          "reviewer_id": "illustrative-fixture",
+          "from_revision_id": "94c33c82-fbc2-40d4-b5ce-35ede817579e",
+          "result_revision_id": "d06ae4ce-af29-4120-b926-d93a951bbe2b"
+        },
+        "identity_ambiguity": false,
+        "source_assertion_ids": [
+          "b4732200-60cd-4a29-90d2-2ee5129162f9"
+        ]
+      }
+    ],
+    "assertions": [
+      {
+        "id": "b4732200-60cd-4a29-90d2-2ee5129162f9",
+        "doi": null,
+        "quote": "Illustrative analysis 1 uses Illustrative cohort; participant overlap is unknown.",
+        "title": "Illustrative fixture \u2014 not a publication",
+        "chunk_id": "b8315399-2ce2-46b3-8ec3-ee6aea5c7604",
+        "coverage": "illustrative",
+        "statement": "Illustrative analysis 1 uses Illustrative cohort; participant overlap is unknown.",
+        "created_at": "2026-11-01T05:36:04.893923+00:00",
+        "dataset_id": "ba1df246-e9f2-4f7c-a481-44fad7a8652a",
+        "source_end": 81,
+        "version_id": "d2959c52-3482-4687-b164-33a5a914e9e4",
+        "document_id": "f4c279f4-c5d9-48d6-9cb1-b8c3b0da958a",
+        "source_start": 0,
+        "canonical_url": null,
+        "source_span_id": "59f13fb3-3226-4b57-92e7-b0179ce5099e",
+        "metadata_revision_id": "65738cc8-0d60-4232-9a89-c756aafb93a0"
+      },
+      {
+        "id": "76495d56-2440-4cf0-89c0-97b0b1152ecc",
+        "doi": null,
+        "quote": "Illustrative analysis 2 uses Illustrative cohort; participant overlap is unknown.",
+        "title": "Illustrative fixture \u2014 not a publication",
+        "chunk_id": "8a74acf4-aea5-4a7d-98cb-3c3ba8b066f5",
+        "coverage": "illustrative",
+        "statement": "Illustrative analysis 2 uses Illustrative cohort; participant overlap is unknown.",
+        "created_at": "2026-11-01T05:36:04.895123+00:00",
+        "dataset_id": "ba1df246-e9f2-4f7c-a481-44fad7a8652a",
+        "source_end": 81,
+        "version_id": "c1948b7a-67d0-4c7a-869b-0328787f05f7",
+        "document_id": "f4c279f4-c5d9-48d6-9cb1-b8c3b0da958a",
+        "source_start": 0,
+        "canonical_url": null,
+        "source_span_id": "101d034a-92ed-4df2-abb1-58a2099e07ad",
+        "metadata_revision_id": "d31d5f66-8b4c-4293-a035-4c383cf23ec2"
+      },
+      {
+        "id": "b5c4a0f0-e568-4613-8177-aa1f04032523",
+        "doi": null,
+        "quote": "The left cohort use is a subset of the right cohort use.",
+        "title": "Illustrative fixture \u2014 not a publication",
+        "chunk_id": "2ebbda18-6012-4c79-b3dd-15aaf0619d6d",
+        "coverage": "illustrative",
+        "statement": "The left cohort use is a subset of the right cohort use.",
+        "created_at": "2026-11-01T05:36:04.895936+00:00",
+        "dataset_id": "ba1df246-e9f2-4f7c-a481-44fad7a8652a",
+        "source_end": 56,
+        "version_id": "9e98ffd3-3af2-4b62-bdd9-388724c49427",
+        "document_id": "f4c279f4-c5d9-48d6-9cb1-b8c3b0da958a",
+        "source_start": 0,
+        "canonical_url": null,
+        "source_span_id": "c803f984-9df2-4be1-b262-d927a3f2b495",
+        "metadata_revision_id": "e458539a-5eb5-4da4-b201-f1ec087d2b05"
+      }
+    ],
+    "reviews": [
+      {
+        "id": "0480146d-ebe1-42fe-8e13-606fda53a26d",
+        "method": "fixture_curated",
+        "reason": "Fixed synthetic scenario.",
+        "decision": "accept",
+        "record_id": "1cbfedd0-36a2-46d5-bdfa-046c432e556a",
+        "created_at": "2026-11-01T05:36:04.895540+00:00",
+        "reviewer_id": "illustrative-fixture",
+        "from_revision_id": "317bf3ad-f5d6-43f5-a06c-41c8b857f606",
+        "result_revision_id": "5a889ba8-b81b-4d4a-827b-df20ca7d6919"
+      },
+      {
+        "id": "209b3bc9-f48f-4bf6-86d7-eb295f19082d",
+        "method": "fixture_curated",
+        "reason": "Fixed synthetic scenario.",
+        "decision": "accept",
+        "record_id": "6fa973b7-5d92-496c-8b0d-867dc517d346",
+        "created_at": "2026-11-01T05:36:04.896330+00:00",
+        "reviewer_id": "illustrative-fixture",
+        "from_revision_id": "29b9f159-7200-4d5b-90d2-4b2a2921c32f",
+        "result_revision_id": "756d1bf4-c230-449c-9b00-995d7d448c1a"
+      },
+      {
+        "id": "36d2994b-ea69-429a-a8b9-3c0af6eb746c",
+        "method": "fixture_curated",
+        "reason": "Fixed synthetic scenario.",
+        "decision": "accept",
+        "record_id": "be64b7af-614f-472a-988a-59494bf663c4",
+        "created_at": "2026-11-01T05:36:04.894466+00:00",
+        "reviewer_id": "illustrative-fixture",
+        "from_revision_id": "94c33c82-fbc2-40d4-b5ce-35ede817579e",
+        "result_revision_id": "d06ae4ce-af29-4120-b926-d93a951bbe2b"
+      }
+    ],
+    "state": "ready",
+    "truncated": false,
+    "overlap_assessment": "unassessed",
+    "independent_studies": null,
+    "unique_participants": null,
+    "safe_to_sum": false,
+    "explanation": "Documented relationships are shown for the saved basis.",
+    "warnings": [
+      "A path is not a new transitive scientific assertion."
+    ]
+  },
+  "view": {
+    "dataset": {
+      "id": "ba1df246-e9f2-4f7c-a481-44fad7a8652a",
+      "kind": "illustrative",
+      "label": "Illustrative only \u2014 Documented subset"
+    },
+    "draft_id": null,
+    "context_id": null,
+    "snapshot_id": null,
+    "document_ids": [
+      "f4c279f4-c5d9-48d6-9cb1-b8c3b0da958a"
+    ],
+    "registry_revision": 17,
+    "records": [
+      {
+        "id": "0f254a49-cc42-4730-83b2-f3b82d4d428c",
+        "data": {
+          "label": "Illustrative analysis 1",
+          "stage": null,
+          "effect": null,
+          "method": null,
+          "gene_ids": [],
+          "study_id": "2d5462c2-efff-460e-9ffd-46889c052e4f",
+          "variant_ids": [],
+          "mapping_status": "unmapped",
+          "reported_sample": null,
+          "phenotype_original": null,
+          "phenotype_normalized_id": null
+        },
+        "type": "analysis",
+        "status": "fixture_curated",
+        "revision": 2,
+        "created_at": "2026-11-01T05:36:04.891601+00:00",
+        "dataset_id": "ba1df246-e9f2-4f7c-a481-44fad7a8652a",
+        "revision_id": "316db8ed-5dca-4eb3-b364-e95af97d0f35",
+        "latest_review": {
+          "id": "d7545182-4447-4c40-bf0d-f5a068ede6d1",
+          "method": "fixture_curated",
+          "reason": "Fixed synthetic scenario.",
+          "decision": "accept",
+          "record_id": "0f254a49-cc42-4730-83b2-f3b82d4d428c",
+          "created_at": "2026-11-01T05:36:04.891295+00:00",
+          "reviewer_id": "illustrative-fixture",
+          "from_revision_id": "ac71c90a-a5f4-473e-928a-2577eb5ca040",
+          "result_revision_id": "316db8ed-5dca-4eb3-b364-e95af97d0f35"
+        },
+        "identity_ambiguity": false,
+        "source_assertion_ids": [
+          "901803a9-10cd-447b-ac23-5fb9237887bc"
+        ]
+      },
+      {
+        "id": "facc4fa7-2202-425f-844d-a1bbcde0cecd",
+        "data": {
+          "relation": "explicitly_disjoint",
+          "overlap_n": null,
+          "rationale": "Illustrative only.",
+          "left_cohort_use_id": "be64b7af-614f-472a-988a-59494bf663c4",
+          "right_cohort_use_id": "1cbfedd0-36a2-46d5-bdfa-046c432e556a",
+          "denominator_definition": null
+        },
+        "type": "overlap_assertion",
+        "status": "proposed",
+        "revision": 1,
+        "created_at": "2026-11-01T05:36:04.896931+00:00",
+        "dataset_id": "ba1df246-e9f2-4f7c-a481-44fad7a8652a",
+        "revision_id": "436f4daf-1b53-4847-aace-36fe8a2f4d05",
+        "latest_review": null,
+        "identity_ambiguity": false,
+        "source_assertion_ids": [
+          "2b095c80-7bb3-43e8-8a2e-a921666b8f90"
+        ]
+      },
+      {
+        "id": "1cbfedd0-36a2-46d5-bdfa-046c432e556a",
+        "data": {
+          "release": null,
+          "cohort_id": "19c81212-fe9b-4625-9922-ce10a8c8f4d7",
+          "analysis_id": "5fb593f2-67df-4a7c-84c5-b9545bf26150",
+          "missingness": [
+            "No participant overlap established."
+          ],
+          "subset_label": null,
+          "reported_sample": null,
+          "ancestry_reported": null,
+          "inclusion_criteria": null,
+          "recruitment_period": null
+        },
+        "type": "cohort_use",
+        "status": "fixture_curated",
+        "revision": 2,
+        "created_at": "2026-11-01T05:36:04.895711+00:00",
+        "dataset_id": "ba1df246-e9f2-4f7c-a481-44fad7a8652a",
+        "revision_id": "5a889ba8-b81b-4d4a-827b-df20ca7d6919",
+        "latest_review": {
+          "id": "0480146d-ebe1-42fe-8e13-606fda53a26d",
+          "method": "fixture_curated",
+          "reason": "Fixed synthetic scenario.",
+          "decision": "accept",
+          "record_id": "1cbfedd0-36a2-46d5-bdfa-046c432e556a",
+          "created_at": "2026-11-01T05:36:04.895540+00:00",
+          "reviewer_id": "illustrative-fixture",
+          "from_revision_id": "317bf3ad-f5d6-43f5-a06c-41c8b857f606",
+          "result_revision_id": "5a889ba8-b81b-4d4a-827b-df20ca7d6919"
+        },
+        "identity_ambiguity": false,
+        "source_assertion_ids": [
+          "76495d56-2440-4cf0-89c0-97b0b1152ecc"
+        ]
+      },
+      {
+        "id": "6fa973b7-5d92-496c-8b0d-867dc517d346",
+        "data": {
+          "relation": "subset",
+          "overlap_n": null,
+          "rationale": "Illustrative only.",
+          "left_cohort_use_id": "be64b7af-614f-472a-988a-59494bf663c4",
+          "right_cohort_use_id": "1cbfedd0-36a2-46d5-bdfa-046c432e556a",
+          "denominator_definition": null
+        },
+        "type": "overlap_assertion",
+        "status": "fixture_curated",
+        "revision": 2,
+        "created_at": "2026-11-01T05:36:04.896539+00:00",
+        "dataset_id": "ba1df246-e9f2-4f7c-a481-44fad7a8652a",
+        "revision_id": "756d1bf4-c230-449c-9b00-995d7d448c1a",
+        "latest_review": {
+          "id": "209b3bc9-f48f-4bf6-86d7-eb295f19082d",
+          "method": "fixture_curated",
+          "reason": "Fixed synthetic scenario.",
+          "decision": "accept",
+          "record_id": "6fa973b7-5d92-496c-8b0d-867dc517d346",
+          "created_at": "2026-11-01T05:36:04.896330+00:00",
+          "reviewer_id": "illustrative-fixture",
+          "from_revision_id": "29b9f159-7200-4d5b-90d2-4b2a2921c32f",
+          "result_revision_id": "756d1bf4-c230-449c-9b00-995d7d448c1a"
+        },
+        "identity_ambiguity": false,
+        "source_assertion_ids": [
+          "b5c4a0f0-e568-4613-8177-aa1f04032523"
+        ]
+      },
+      {
+        "id": "5fb593f2-67df-4a7c-84c5-b9545bf26150",
+        "data": {
+          "label": "Illustrative analysis 2",
+          "stage": null,
+          "effect": null,
+          "method": null,
+          "gene_ids": [],
+          "study_id": "2d5462c2-efff-460e-9ffd-46889c052e4f",
+          "variant_ids": [],
+          "mapping_status": "unmapped",
+          "reported_sample": null,
+          "phenotype_original": null,
+          "phenotype_normalized_id": null
+        },
+        "type": "analysis",
+        "status": "fixture_curated",
+        "revision": 2,
+        "created_at": "2026-11-01T05:36:04.892589+00:00",
+        "dataset_id": "ba1df246-e9f2-4f7c-a481-44fad7a8652a",
+        "revision_id": "88116164-ae58-480a-83cd-562ed9fd4107",
+        "latest_review": {
+          "id": "32cc8f70-630b-481e-8c01-6070f69310c5",
+          "method": "fixture_curated",
+          "reason": "Fixed synthetic scenario.",
+          "decision": "accept",
+          "record_id": "5fb593f2-67df-4a7c-84c5-b9545bf26150",
+          "created_at": "2026-11-01T05:36:04.892420+00:00",
+          "reviewer_id": "illustrative-fixture",
+          "from_revision_id": "0d6b205b-7a96-419d-aa40-1d2032c45c0a",
+          "result_revision_id": "88116164-ae58-480a-83cd-562ed9fd4107"
+        },
+        "identity_ambiguity": false,
+        "source_assertion_ids": [
+          "d3d57803-ed32-4d81-8a33-c928c70c4ade"
+        ]
+      },
+      {
+        "id": "be64b7af-614f-472a-988a-59494bf663c4",
+        "data": {
+          "release": null,
+          "cohort_id": "19c81212-fe9b-4625-9922-ce10a8c8f4d7",
+          "analysis_id": "0f254a49-cc42-4730-83b2-f3b82d4d428c",
+          "missingness": [
+            "No participant overlap established."
+          ],
+          "subset_label": null,
+          "reported_sample": null,
+          "ancestry_reported": null,
+          "inclusion_criteria": null,
+          "recruitment_period": null
+        },
+        "type": "cohort_use",
+        "status": "fixture_curated",
+        "revision": 2,
+        "created_at": "2026-11-01T05:36:04.894648+00:00",
+        "dataset_id": "ba1df246-e9f2-4f7c-a481-44fad7a8652a",
+        "revision_id": "d06ae4ce-af29-4120-b926-d93a951bbe2b",
+        "latest_review": {
+          "id": "36d2994b-ea69-429a-a8b9-3c0af6eb746c",
+          "method": "fixture_curated",
+          "reason": "Fixed synthetic scenario.",
+          "decision": "accept",
+          "record_id": "be64b7af-614f-472a-988a-59494bf663c4",
+          "created_at": "2026-11-01T05:36:04.894466+00:00",
+          "reviewer_id": "illustrative-fixture",
+          "from_revision_id": "94c33c82-fbc2-40d4-b5ce-35ede817579e",
+          "result_revision_id": "d06ae4ce-af29-4120-b926-d93a951bbe2b"
+        },
+        "identity_ambiguity": false,
+        "source_assertion_ids": [
+          "b4732200-60cd-4a29-90d2-2ee5129162f9"
+        ]
+      },
+      {
+        "id": "2d5462c2-efff-460e-9ffd-46889c052e4f",
+        "data": {
+          "label": "Illustrative study 1",
+          "design": null,
+          "identity_basis": "Synthetic fixture",
+          "potential_duplicate_ids": []
+        },
+        "type": "study",
+        "status": "fixture_curated",
+        "revision": 2,
+        "created_at": "2026-11-01T05:36:04.889507+00:00",
+        "dataset_id": "ba1df246-e9f2-4f7c-a481-44fad7a8652a",
+        "revision_id": "df530217-9f1a-43ac-bd72-16fba63912b1",
+        "latest_review": {
+          "id": "73c8faf6-50b3-4da2-ac32-347b8f1d74c3",
+          "method": "fixture_curated",
+          "reason": "Fixed synthetic scenario.",
+          "decision": "accept",
+          "record_id": "2d5462c2-efff-460e-9ffd-46889c052e4f",
+          "created_at": "2026-11-01T05:36:04.889287+00:00",
+          "reviewer_id": "illustrative-fixture",
+          "from_revision_id": "d479ed77-c238-42b7-9c19-4d4d84fabfec",
+          "result_revision_id": "df530217-9f1a-43ac-bd72-16fba63912b1"
+        },
+        "identity_ambiguity": false,
+        "source_assertion_ids": [
+          "23c75baf-e9fe-40c2-9294-0727696d68df"
+        ]
+      },
+      {
+        "id": "8382e28e-f194-49c7-9512-083e7182b4f1",
+        "data": {
+          "study_id": "2d5462c2-efff-460e-9ffd-46889c052e4f",
+          "document_id": "f4c279f4-c5d9-48d6-9cb1-b8c3b0da958a"
+        },
+        "type": "document_study",
+        "status": "fixture_curated",
+        "revision": 2,
+        "created_at": "2026-11-01T05:36:04.890551+00:00",
+        "dataset_id": "ba1df246-e9f2-4f7c-a481-44fad7a8652a",
+        "revision_id": "e8e08a86-ddb6-424a-8f97-5f7759705f8c",
+        "latest_review": {
+          "id": "f3c817c2-787d-47cb-acec-95f90a89ec1c",
+          "method": "fixture_curated",
+          "reason": "Fixed synthetic scenario.",
+          "decision": "accept",
+          "record_id": "8382e28e-f194-49c7-9512-083e7182b4f1",
+          "created_at": "2026-11-01T05:36:04.890370+00:00",
+          "reviewer_id": "illustrative-fixture",
+          "from_revision_id": "5b7bda37-d589-49c4-9cfe-f13c327f3c9c",
+          "result_revision_id": "e8e08a86-ddb6-424a-8f97-5f7759705f8c"
+        },
+        "identity_ambiguity": false,
+        "source_assertion_ids": [
+          "ea046469-e81f-4b34-be56-2f13a6573145"
+        ]
+      },
+      {
+        "id": "19c81212-fe9b-4625-9922-ce10a8c8f4d7",
+        "data": {
+          "aliases": [],
+          "canonical_name": "Illustrative cohort",
+          "resource_identifiers": []
+        },
+        "type": "cohort",
+        "status": "fixture_curated",
+        "revision": 2,
+        "created_at": "2026-11-01T05:36:04.893454+00:00",
+        "dataset_id": "ba1df246-e9f2-4f7c-a481-44fad7a8652a",
+        "revision_id": "ff64b6f2-1345-4219-b035-575250e3c461",
+        "latest_review": {
+          "id": "097a5812-2d68-4df0-86f0-6269040b63c9",
+          "method": "fixture_curated",
+          "reason": "Fixed synthetic scenario.",
+          "decision": "accept",
+          "record_id": "19c81212-fe9b-4625-9922-ce10a8c8f4d7",
+          "created_at": "2026-11-01T05:36:04.893290+00:00",
+          "reviewer_id": "illustrative-fixture",
+          "from_revision_id": "8b6740ed-25f7-4569-8657-6982f0f13aea",
+          "result_revision_id": "ff64b6f2-1345-4219-b035-575250e3c461"
+        },
+        "identity_ambiguity": false,
+        "source_assertion_ids": [
+          "47ef107d-676d-4fe3-a440-38dc9782dac9"
+        ]
+      }
+    ],
+    "assertions": [
+      {
+        "id": "23c75baf-e9fe-40c2-9294-0727696d68df",
+        "doi": null,
+        "quote": "Synthetic study: Illustrative study 1.",
+        "title": "Illustrative fixture \u2014 not a publication",
+        "chunk_id": "bc31cc4a-8631-4f3f-a0f4-dd61b6cb1387",
+        "coverage": "illustrative",
+        "statement": "Synthetic study: Illustrative study 1.",
+        "created_at": "2026-11-01T05:36:04.888167+00:00",
+        "dataset_id": "ba1df246-e9f2-4f7c-a481-44fad7a8652a",
+        "source_end": 38,
+        "version_id": "8b8830e5-91cb-40e8-9352-de0b9f424723",
+        "document_id": "f4c279f4-c5d9-48d6-9cb1-b8c3b0da958a",
+        "source_start": 0,
+        "canonical_url": null,
+        "source_span_id": "4d819a47-f3e1-4674-81bb-d10bd6a2d231",
+        "metadata_revision_id": "7f5fb782-e024-4597-800d-b0ece699b3d5"
+      },
+      {
+        "id": "ea046469-e81f-4b34-be56-2f13a6573145",
+        "doi": null,
+        "quote": "Illustrative report 1 describes Illustrative study 1.",
+        "title": "Illustrative fixture \u2014 not a publication",
+        "chunk_id": "50d9d977-c7e6-4e07-bcd1-1859d5ab3053",
+        "coverage": "illustrative",
+        "statement": "Illustrative report 1 describes Illustrative study 1.",
+        "created_at": "2026-11-01T05:36:04.889883+00:00",
+        "dataset_id": "ba1df246-e9f2-4f7c-a481-44fad7a8652a",
+        "source_end": 53,
+        "version_id": "9815c7ba-b98c-4be8-b8b5-066e655f5151",
+        "document_id": "f4c279f4-c5d9-48d6-9cb1-b8c3b0da958a",
+        "source_start": 0,
+        "canonical_url": null,
+        "source_span_id": "f66fc6d0-6b96-4bea-a62b-17737d79f142",
+        "metadata_revision_id": "bddc438b-2b93-4cab-a535-e805cca9fa59"
+      },
+      {
+        "id": "901803a9-10cd-447b-ac23-5fb9237887bc",
+        "doi": null,
+        "quote": "Illustrative analysis 1 is an analysis of Illustrative study 1.",
+        "title": "Illustrative fixture \u2014 not a publication",
+        "chunk_id": "888768f2-1116-402d-adb1-e70624f48013",
+        "coverage": "illustrative",
+        "statement": "Illustrative analysis 1 is an analysis of Illustrative study 1.",
+        "created_at": "2026-11-01T05:36:04.890831+00:00",
+        "dataset_id": "ba1df246-e9f2-4f7c-a481-44fad7a8652a",
+        "source_end": 63,
+        "version_id": "488b6368-f8ef-49e8-b24e-b8f60ec2c106",
+        "document_id": "f4c279f4-c5d9-48d6-9cb1-b8c3b0da958a",
+        "source_start": 0,
+        "canonical_url": null,
+        "source_span_id": "40e98364-283b-459d-8127-9690bb9d1000",
+        "metadata_revision_id": "6738900d-2d2c-4916-98fc-ee8f6a1067c2"
+      },
+      {
+        "id": "d3d57803-ed32-4d81-8a33-c928c70c4ade",
+        "doi": null,
+        "quote": "Illustrative analysis 2 is an analysis of Illustrative study 1.",
+        "title": "Illustrative fixture \u2014 not a publication",
+        "chunk_id": "5bc7001f-1963-417d-8dd4-9ab0820f5429",
+        "coverage": "illustrative",
+        "statement": "Illustrative analysis 2 is an analysis of Illustrative study 1.",
+        "created_at": "2026-11-01T05:36:04.891999+00:00",
+        "dataset_id": "ba1df246-e9f2-4f7c-a481-44fad7a8652a",
+        "source_end": 63,
+        "version_id": "7116c87c-1ede-4759-8c9b-368221c6830a",
+        "document_id": "f4c279f4-c5d9-48d6-9cb1-b8c3b0da958a",
+        "source_start": 0,
+        "canonical_url": null,
+        "source_span_id": "9a9cb22d-d6c9-4ea3-8f2c-a7a034f0a4f2",
+        "metadata_revision_id": "d89f9f02-d8f7-471d-9ad2-d47b35422625"
+      },
+      {
+        "id": "47ef107d-676d-4fe3-a440-38dc9782dac9",
+        "doi": null,
+        "quote": "Synthetic cohort: Illustrative cohort.",
+        "title": "Illustrative fixture \u2014 not a publication",
+        "chunk_id": "621aa720-8a6f-4e2e-889f-aacec3015716",
+        "coverage": "illustrative",
+        "statement": "Synthetic cohort: Illustrative cohort.",
+        "created_at": "2026-11-01T05:36:04.892845+00:00",
+        "dataset_id": "ba1df246-e9f2-4f7c-a481-44fad7a8652a",
+        "source_end": 38,
+        "version_id": "94d2ee96-b99f-47b2-90a5-4e74adbc6545",
+        "document_id": "f4c279f4-c5d9-48d6-9cb1-b8c3b0da958a",
+        "source_start": 0,
+        "canonical_url": null,
+        "source_span_id": "ce72bd79-474f-4ec2-aba9-bb57a2e4b017",
+        "metadata_revision_id": "8f883873-1684-49aa-8fc8-5226187b829d"
+      },
+      {
+        "id": "b4732200-60cd-4a29-90d2-2ee5129162f9",
+        "doi": null,
+        "quote": "Illustrative analysis 1 uses Illustrative cohort; participant overlap is unknown.",
+        "title": "Illustrative fixture \u2014 not a publication",
+        "chunk_id": "b8315399-2ce2-46b3-8ec3-ee6aea5c7604",
+        "coverage": "illustrative",
+        "statement": "Illustrative analysis 1 uses Illustrative cohort; participant overlap is unknown.",
+        "created_at": "2026-11-01T05:36:04.893923+00:00",
+        "dataset_id": "ba1df246-e9f2-4f7c-a481-44fad7a8652a",
+        "source_end": 81,
+        "version_id": "d2959c52-3482-4687-b164-33a5a914e9e4",
+        "document_id": "f4c279f4-c5d9-48d6-9cb1-b8c3b0da958a",
+        "source_start": 0,
+        "canonical_url": null,
+        "source_span_id": "59f13fb3-3226-4b57-92e7-b0179ce5099e",
+        "metadata_revision_id": "65738cc8-0d60-4232-9a89-c756aafb93a0"
+      },
+      {
+        "id": "76495d56-2440-4cf0-89c0-97b0b1152ecc",
+        "doi": null,
+        "quote": "Illustrative analysis 2 uses Illustrative cohort; participant overlap is unknown.",
+        "title": "Illustrative fixture \u2014 not a publication",
+        "chunk_id": "8a74acf4-aea5-4a7d-98cb-3c3ba8b066f5",
+        "coverage": "illustrative",
+        "statement": "Illustrative analysis 2 uses Illustrative cohort; participant overlap is unknown.",
+        "created_at": "2026-11-01T05:36:04.895123+00:00",
+        "dataset_id": "ba1df246-e9f2-4f7c-a481-44fad7a8652a",
+        "source_end": 81,
+        "version_id": "c1948b7a-67d0-4c7a-869b-0328787f05f7",
+        "document_id": "f4c279f4-c5d9-48d6-9cb1-b8c3b0da958a",
+        "source_start": 0,
+        "canonical_url": null,
+        "source_span_id": "101d034a-92ed-4df2-abb1-58a2099e07ad",
+        "metadata_revision_id": "d31d5f66-8b4c-4293-a035-4c383cf23ec2"
+      },
+      {
+        "id": "b5c4a0f0-e568-4613-8177-aa1f04032523",
+        "doi": null,
+        "quote": "The left cohort use is a subset of the right cohort use.",
+        "title": "Illustrative fixture \u2014 not a publication",
+        "chunk_id": "2ebbda18-6012-4c79-b3dd-15aaf0619d6d",
+        "coverage": "illustrative",
+        "statement": "The left cohort use is a subset of the right cohort use.",
+        "created_at": "2026-11-01T05:36:04.895936+00:00",
+        "dataset_id": "ba1df246-e9f2-4f7c-a481-44fad7a8652a",
+        "source_end": 56,
+        "version_id": "9e98ffd3-3af2-4b62-bdd9-388724c49427",
+        "document_id": "f4c279f4-c5d9-48d6-9cb1-b8c3b0da958a",
+        "source_start": 0,
+        "canonical_url": null,
+        "source_span_id": "c803f984-9df2-4be1-b262-d927a3f2b495",
+        "metadata_revision_id": "e458539a-5eb5-4da4-b201-f1ec087d2b05"
+      },
+      {
+        "id": "2b095c80-7bb3-43e8-8a2e-a921666b8f90",
+        "doi": null,
+        "quote": "Unsupported proposal: the cohort uses are explicitly disjoint.",
+        "title": "Unsupported proposal \u2014 illustrative only",
+        "chunk_id": "7ed6cbcb-2b43-4567-9871-a7e2d375753d",
+        "coverage": "illustrative",
+        "statement": "Unsupported proposal: the cohort uses are explicitly disjoint.",
+        "created_at": "2026-11-01T05:36:04.896728+00:00",
+        "dataset_id": "ba1df246-e9f2-4f7c-a481-44fad7a8652a",
+        "source_end": 62,
+        "version_id": "abf1cbb7-b87f-432e-964e-03bcaa56cee8",
+        "document_id": "f4c279f4-c5d9-48d6-9cb1-b8c3b0da958a",
+        "source_start": 0,
+        "canonical_url": null,
+        "source_span_id": "8ebe184b-4e6c-4130-ae2a-5df1df5be8ae",
+        "metadata_revision_id": "4d9af55c-93e3-4790-b558-eb1973da12b1"
+      }
+    ],
+    "reviews": [
+      {
+        "id": "d7545182-4447-4c40-bf0d-f5a068ede6d1",
+        "method": "fixture_curated",
+        "reason": "Fixed synthetic scenario.",
+        "decision": "accept",
+        "record_id": "0f254a49-cc42-4730-83b2-f3b82d4d428c",
+        "created_at": "2026-11-01T05:36:04.891295+00:00",
+        "reviewer_id": "illustrative-fixture",
+        "from_revision_id": "ac71c90a-a5f4-473e-928a-2577eb5ca040",
+        "result_revision_id": "316db8ed-5dca-4eb3-b364-e95af97d0f35"
+      },
+      {
+        "id": "0480146d-ebe1-42fe-8e13-606fda53a26d",
+        "method": "fixture_curated",
+        "reason": "Fixed synthetic scenario.",
+        "decision": "accept",
+        "record_id": "1cbfedd0-36a2-46d5-bdfa-046c432e556a",
+        "created_at": "2026-11-01T05:36:04.895540+00:00",
+        "reviewer_id": "illustrative-fixture",
+        "from_revision_id": "317bf3ad-f5d6-43f5-a06c-41c8b857f606",
+        "result_revision_id": "5a889ba8-b81b-4d4a-827b-df20ca7d6919"
+      },
+      {
+        "id": "209b3bc9-f48f-4bf6-86d7-eb295f19082d",
+        "method": "fixture_curated",
+        "reason": "Fixed synthetic scenario.",
+        "decision": "accept",
+        "record_id": "6fa973b7-5d92-496c-8b0d-867dc517d346",
+        "created_at": "2026-11-01T05:36:04.896330+00:00",
+        "reviewer_id": "illustrative-fixture",
+        "from_revision_id": "29b9f159-7200-4d5b-90d2-4b2a2921c32f",
+        "result_revision_id": "756d1bf4-c230-449c-9b00-995d7d448c1a"
+      },
+      {
+        "id": "32cc8f70-630b-481e-8c01-6070f69310c5",
+        "method": "fixture_curated",
+        "reason": "Fixed synthetic scenario.",
+        "decision": "accept",
+        "record_id": "5fb593f2-67df-4a7c-84c5-b9545bf26150",
+        "created_at": "2026-11-01T05:36:04.892420+00:00",
+        "reviewer_id": "illustrative-fixture",
+        "from_revision_id": "0d6b205b-7a96-419d-aa40-1d2032c45c0a",
+        "result_revision_id": "88116164-ae58-480a-83cd-562ed9fd4107"
+      },
+      {
+        "id": "36d2994b-ea69-429a-a8b9-3c0af6eb746c",
+        "method": "fixture_curated",
+        "reason": "Fixed synthetic scenario.",
+        "decision": "accept",
+        "record_id": "be64b7af-614f-472a-988a-59494bf663c4",
+        "created_at": "2026-11-01T05:36:04.894466+00:00",
+        "reviewer_id": "illustrative-fixture",
+        "from_revision_id": "94c33c82-fbc2-40d4-b5ce-35ede817579e",
+        "result_revision_id": "d06ae4ce-af29-4120-b926-d93a951bbe2b"
+      },
+      {
+        "id": "73c8faf6-50b3-4da2-ac32-347b8f1d74c3",
+        "method": "fixture_curated",
+        "reason": "Fixed synthetic scenario.",
+        "decision": "accept",
+        "record_id": "2d5462c2-efff-460e-9ffd-46889c052e4f",
+        "created_at": "2026-11-01T05:36:04.889287+00:00",
+        "reviewer_id": "illustrative-fixture",
+        "from_revision_id": "d479ed77-c238-42b7-9c19-4d4d84fabfec",
+        "result_revision_id": "df530217-9f1a-43ac-bd72-16fba63912b1"
+      },
+      {
+        "id": "f3c817c2-787d-47cb-acec-95f90a89ec1c",
+        "method": "fixture_curated",
+        "reason": "Fixed synthetic scenario.",
+        "decision": "accept",
+        "record_id": "8382e28e-f194-49c7-9512-083e7182b4f1",
+        "created_at": "2026-11-01T05:36:04.890370+00:00",
+        "reviewer_id": "illustrative-fixture",
+        "from_revision_id": "5b7bda37-d589-49c4-9cfe-f13c327f3c9c",
+        "result_revision_id": "e8e08a86-ddb6-424a-8f97-5f7759705f8c"
+      },
+      {
+        "id": "097a5812-2d68-4df0-86f0-6269040b63c9",
+        "method": "fixture_curated",
+        "reason": "Fixed synthetic scenario.",
+        "decision": "accept",
+        "record_id": "19c81212-fe9b-4625-9922-ce10a8c8f4d7",
+        "created_at": "2026-11-01T05:36:04.893290+00:00",
+        "reviewer_id": "illustrative-fixture",
+        "from_revision_id": "8b6740ed-25f7-4569-8657-6982f0f13aea",
+        "result_revision_id": "ff64b6f2-1345-4219-b035-575250e3c461"
+      }
+    ],
+    "original_assessment": null,
+    "selected_assessment": {
+      "id": "44f6ec51-2d37-41b3-9e2e-d1a0a49ab093",
+      "basis": "illustrative",
+      "draft_id": null,
+      "summaries": [
+        {
+          "id": "ed116ee1-ea5c-4e61-b7ab-d659172fa4f7",
+          "unit": "documents",
+          "scope": "illustrative_scenario_documents",
+          "value": 1,
+          "reason": null,
+          "statement": "The illustrative scenario contains 1 documents.",
+          "member_ids": [
+            "f4c279f4-c5d9-48d6-9cb1-b8c3b0da958a"
+          ],
+          "snapshot_id": null,
+          "document_ids": [
+            "f4c279f4-c5d9-48d6-9cb1-b8c3b0da958a"
+          ],
+          "assessment_id": "44f6ec51-2d37-41b3-9e2e-d1a0a49ab093",
+          "method_version": "m09-v1",
+          "overlap_assessment": "unassessed",
+          "unresolved_record_ids": [],
+          "evidence_registry_snapshot_id": "fa296cb1-f4f3-4ac9-88aa-ac67838fa46d"
+        },
+        {
+          "id": "404b183a-97b7-4788-be56-0bd6aaf999b6",
+          "unit": "identified_studies",
+          "scope": "illustrative_scenario_documents",
+          "value": 1,
+          "reason": null,
+          "statement": "The illustrative scenario contains 1 identified studies.",
+          "member_ids": [
+            "2d5462c2-efff-460e-9ffd-46889c052e4f"
+          ],
+          "snapshot_id": null,
+          "document_ids": [
+            "f4c279f4-c5d9-48d6-9cb1-b8c3b0da958a"
+          ],
+          "assessment_id": "44f6ec51-2d37-41b3-9e2e-d1a0a49ab093",
+          "method_version": "m09-v1",
+          "overlap_assessment": "unassessed",
+          "unresolved_record_ids": [],
+          "evidence_registry_snapshot_id": "fa296cb1-f4f3-4ac9-88aa-ac67838fa46d"
+        },
+        {
+          "id": "11c30f0f-fb5f-4d7f-ac30-10d21c52aed4",
+          "unit": "analysis_records",
+          "scope": "illustrative_scenario_documents",
+          "value": 2,
+          "reason": null,
+          "statement": "The illustrative scenario contains 2 analysis records.",
+          "member_ids": [
+            "0f254a49-cc42-4730-83b2-f3b82d4d428c",
+            "5fb593f2-67df-4a7c-84c5-b9545bf26150"
+          ],
+          "snapshot_id": null,
+          "document_ids": [
+            "f4c279f4-c5d9-48d6-9cb1-b8c3b0da958a"
+          ],
+          "assessment_id": "44f6ec51-2d37-41b3-9e2e-d1a0a49ab093",
+          "method_version": "m09-v1",
+          "overlap_assessment": "unassessed",
+          "unresolved_record_ids": [],
+          "evidence_registry_snapshot_id": "fa296cb1-f4f3-4ac9-88aa-ac67838fa46d"
+        },
+        {
+          "id": "0a55e6ae-d327-4e73-9d86-945600a43c8f",
+          "unit": "cohort_records",
+          "scope": "illustrative_scenario_documents",
+          "value": 1,
+          "reason": null,
+          "statement": "The illustrative scenario contains 1 cohort records.",
+          "member_ids": [
+            "19c81212-fe9b-4625-9922-ce10a8c8f4d7"
+          ],
+          "snapshot_id": null,
+          "document_ids": [
+            "f4c279f4-c5d9-48d6-9cb1-b8c3b0da958a"
+          ],
+          "assessment_id": "44f6ec51-2d37-41b3-9e2e-d1a0a49ab093",
+          "method_version": "m09-v1",
+          "overlap_assessment": "unassessed",
+          "unresolved_record_ids": [],
+          "evidence_registry_snapshot_id": "fa296cb1-f4f3-4ac9-88aa-ac67838fa46d"
+        },
+        {
+          "id": "c83422a1-6bf0-47a2-b987-e876ca7d1ffd",
+          "unit": "unique_participants",
+          "scope": "illustrative_scenario_documents",
+          "value": null,
+          "reason": "Unique participants cannot be determined from these records.",
+          "statement": null,
+          "member_ids": [],
+          "snapshot_id": null,
+          "document_ids": [
+            "f4c279f4-c5d9-48d6-9cb1-b8c3b0da958a"
+          ],
+          "assessment_id": "44f6ec51-2d37-41b3-9e2e-d1a0a49ab093",
+          "method_version": "m09-v1",
+          "overlap_assessment": "unassessed",
+          "unresolved_record_ids": [],
+          "evidence_registry_snapshot_id": "fa296cb1-f4f3-4ac9-88aa-ac67838fa46d"
+        },
+        {
+          "id": "a70ec5bc-5b31-42f2-8816-26cf3a81ab63",
+          "unit": "independent_studies",
+          "scope": "illustrative_scenario_documents",
+          "value": null,
+          "reason": "Study independence is not established by these records.",
+          "statement": null,
+          "member_ids": [],
+          "snapshot_id": null,
+          "document_ids": [
+            "f4c279f4-c5d9-48d6-9cb1-b8c3b0da958a"
+          ],
+          "assessment_id": "44f6ec51-2d37-41b3-9e2e-d1a0a49ab093",
+          "method_version": "m09-v1",
+          "overlap_assessment": "unassessed",
+          "unresolved_record_ids": [],
+          "evidence_registry_snapshot_id": "fa296cb1-f4f3-4ac9-88aa-ac67838fa46d"
+        }
+      ],
+      "context_id": null,
+      "created_at": "2026-11-01T05:36:04.899947+00:00",
+      "dataset_id": "ba1df246-e9f2-4f7c-a481-44fad7a8652a",
+      "snapshot_id": null,
+      "document_ids": [
+        "f4c279f4-c5d9-48d6-9cb1-b8c3b0da958a"
+      ],
+      "registry_revision": 17,
+      "evidence_registry_snapshot_id": "fa296cb1-f4f3-4ac9-88aa-ac67838fa46d"
+    },
+    "assessments": [
+      {
+        "id": "44f6ec51-2d37-41b3-9e2e-d1a0a49ab093",
+        "basis": "illustrative",
+        "registry_revision": 17,
+        "created_at": "2026-11-01T05:36:04.899947+00:00"
+      }
+    ],
+    "legacy_unassessed": false,
+    "source_options": [],
+    "warnings": [
+      "Illustrative fixture only; not research evidence."
+    ]
+  },
+  "snapshot_detail": {
+    "snapshot": {
+      "id": "fa296cb1-f4f3-4ac9-88aa-ac67838fa46d",
+      "revision": 17,
+      "created_at": "2026-11-01T05:36:04.897387+00:00",
+      "dataset_id": "ba1df246-e9f2-4f7c-a481-44fad7a8652a",
+      "study_revision_ids": [
+        "df530217-9f1a-43ac-bd72-16fba63912b1"
+      ],
+      "cohort_revision_ids": [
+        "ff64b6f2-1345-4219-b035-575250e3c461"
+      ],
+      "record_revision_ids": [
+        "316db8ed-5dca-4eb3-b364-e95af97d0f35",
+        "436f4daf-1b53-4847-aace-36fe8a2f4d05",
+        "5a889ba8-b81b-4d4a-827b-df20ca7d6919",
+        "756d1bf4-c230-449c-9b00-995d7d448c1a",
+        "88116164-ae58-480a-83cd-562ed9fd4107",
+        "d06ae4ce-af29-4120-b926-d93a951bbe2b",
+        "df530217-9f1a-43ac-bd72-16fba63912b1",
+        "e8e08a86-ddb6-424a-8f97-5f7759705f8c",
+        "ff64b6f2-1345-4219-b035-575250e3c461"
+      ],
+      "analysis_revision_ids": [
+        "316db8ed-5dca-4eb3-b364-e95af97d0f35",
+        "88116164-ae58-480a-83cd-562ed9fd4107"
+      ],
+      "cohort_use_revision_ids": [
+        "5a889ba8-b81b-4d4a-827b-df20ca7d6919",
+        "d06ae4ce-af29-4120-b926-d93a951bbe2b"
+      ],
+      "graph_projection_revision": null,
+      "meta_membership_revision_ids": [],
+      "overlap_assertion_revision_ids": [
+        "436f4daf-1b53-4847-aace-36fe8a2f4d05",
+        "756d1bf4-c230-449c-9b00-995d7d448c1a"
+      ],
+      "document_study_link_revision_ids": [
+        "e8e08a86-ddb6-424a-8f97-5f7759705f8c"
+      ]
+    },
+    "records": [
+      {
+        "id": "0f254a49-cc42-4730-83b2-f3b82d4d428c",
+        "data": {
+          "label": "Illustrative analysis 1",
+          "stage": null,
+          "effect": null,
+          "method": null,
+          "gene_ids": [],
+          "study_id": "2d5462c2-efff-460e-9ffd-46889c052e4f",
+          "variant_ids": [],
+          "mapping_status": "unmapped",
+          "reported_sample": null,
+          "phenotype_original": null,
+          "phenotype_normalized_id": null
+        },
+        "type": "analysis",
+        "status": "fixture_curated",
+        "revision": 2,
+        "created_at": "2026-11-01T05:36:04.891601+00:00",
+        "dataset_id": "ba1df246-e9f2-4f7c-a481-44fad7a8652a",
+        "revision_id": "316db8ed-5dca-4eb3-b364-e95af97d0f35",
+        "latest_review": {
+          "id": "d7545182-4447-4c40-bf0d-f5a068ede6d1",
+          "method": "fixture_curated",
+          "reason": "Fixed synthetic scenario.",
+          "decision": "accept",
+          "record_id": "0f254a49-cc42-4730-83b2-f3b82d4d428c",
+          "created_at": "2026-11-01T05:36:04.891295+00:00",
+          "reviewer_id": "illustrative-fixture",
+          "from_revision_id": "ac71c90a-a5f4-473e-928a-2577eb5ca040",
+          "result_revision_id": "316db8ed-5dca-4eb3-b364-e95af97d0f35"
+        },
+        "identity_ambiguity": false,
+        "source_assertion_ids": [
+          "901803a9-10cd-447b-ac23-5fb9237887bc"
+        ]
+      },
+      {
+        "id": "facc4fa7-2202-425f-844d-a1bbcde0cecd",
+        "data": {
+          "relation": "explicitly_disjoint",
+          "overlap_n": null,
+          "rationale": "Illustrative only.",
+          "left_cohort_use_id": "be64b7af-614f-472a-988a-59494bf663c4",
+          "right_cohort_use_id": "1cbfedd0-36a2-46d5-bdfa-046c432e556a",
+          "denominator_definition": null
+        },
+        "type": "overlap_assertion",
+        "status": "proposed",
+        "revision": 1,
+        "created_at": "2026-11-01T05:36:04.896931+00:00",
+        "dataset_id": "ba1df246-e9f2-4f7c-a481-44fad7a8652a",
+        "revision_id": "436f4daf-1b53-4847-aace-36fe8a2f4d05",
+        "latest_review": null,
+        "identity_ambiguity": false,
+        "source_assertion_ids": [
+          "2b095c80-7bb3-43e8-8a2e-a921666b8f90"
+        ]
+      },
+      {
+        "id": "1cbfedd0-36a2-46d5-bdfa-046c432e556a",
+        "data": {
+          "release": null,
+          "cohort_id": "19c81212-fe9b-4625-9922-ce10a8c8f4d7",
+          "analysis_id": "5fb593f2-67df-4a7c-84c5-b9545bf26150",
+          "missingness": [
+            "No participant overlap established."
+          ],
+          "subset_label": null,
+          "reported_sample": null,
+          "ancestry_reported": null,
+          "inclusion_criteria": null,
+          "recruitment_period": null
+        },
+        "type": "cohort_use",
+        "status": "fixture_curated",
+        "revision": 2,
+        "created_at": "2026-11-01T05:36:04.895711+00:00",
+        "dataset_id": "ba1df246-e9f2-4f7c-a481-44fad7a8652a",
+        "revision_id": "5a889ba8-b81b-4d4a-827b-df20ca7d6919",
+        "latest_review": {
+          "id": "0480146d-ebe1-42fe-8e13-606fda53a26d",
+          "method": "fixture_curated",
+          "reason": "Fixed synthetic scenario.",
+          "decision": "accept",
+          "record_id": "1cbfedd0-36a2-46d5-bdfa-046c432e556a",
+          "created_at": "2026-11-01T05:36:04.895540+00:00",
+          "reviewer_id": "illustrative-fixture",
+          "from_revision_id": "317bf3ad-f5d6-43f5-a06c-41c8b857f606",
+          "result_revision_id": "5a889ba8-b81b-4d4a-827b-df20ca7d6919"
+        },
+        "identity_ambiguity": false,
+        "source_assertion_ids": [
+          "76495d56-2440-4cf0-89c0-97b0b1152ecc"
+        ]
+      },
+      {
+        "id": "6fa973b7-5d92-496c-8b0d-867dc517d346",
+        "data": {
+          "relation": "subset",
+          "overlap_n": null,
+          "rationale": "Illustrative only.",
+          "left_cohort_use_id": "be64b7af-614f-472a-988a-59494bf663c4",
+          "right_cohort_use_id": "1cbfedd0-36a2-46d5-bdfa-046c432e556a",
+          "denominator_definition": null
+        },
+        "type": "overlap_assertion",
+        "status": "fixture_curated",
+        "revision": 2,
+        "created_at": "2026-11-01T05:36:04.896539+00:00",
+        "dataset_id": "ba1df246-e9f2-4f7c-a481-44fad7a8652a",
+        "revision_id": "756d1bf4-c230-449c-9b00-995d7d448c1a",
+        "latest_review": {
+          "id": "209b3bc9-f48f-4bf6-86d7-eb295f19082d",
+          "method": "fixture_curated",
+          "reason": "Fixed synthetic scenario.",
+          "decision": "accept",
+          "record_id": "6fa973b7-5d92-496c-8b0d-867dc517d346",
+          "created_at": "2026-11-01T05:36:04.896330+00:00",
+          "reviewer_id": "illustrative-fixture",
+          "from_revision_id": "29b9f159-7200-4d5b-90d2-4b2a2921c32f",
+          "result_revision_id": "756d1bf4-c230-449c-9b00-995d7d448c1a"
+        },
+        "identity_ambiguity": false,
+        "source_assertion_ids": [
+          "b5c4a0f0-e568-4613-8177-aa1f04032523"
+        ]
+      },
+      {
+        "id": "5fb593f2-67df-4a7c-84c5-b9545bf26150",
+        "data": {
+          "label": "Illustrative analysis 2",
+          "stage": null,
+          "effect": null,
+          "method": null,
+          "gene_ids": [],
+          "study_id": "2d5462c2-efff-460e-9ffd-46889c052e4f",
+          "variant_ids": [],
+          "mapping_status": "unmapped",
+          "reported_sample": null,
+          "phenotype_original": null,
+          "phenotype_normalized_id": null
+        },
+        "type": "analysis",
+        "status": "fixture_curated",
+        "revision": 2,
+        "created_at": "2026-11-01T05:36:04.892589+00:00",
+        "dataset_id": "ba1df246-e9f2-4f7c-a481-44fad7a8652a",
+        "revision_id": "88116164-ae58-480a-83cd-562ed9fd4107",
+        "latest_review": {
+          "id": "32cc8f70-630b-481e-8c01-6070f69310c5",
+          "method": "fixture_curated",
+          "reason": "Fixed synthetic scenario.",
+          "decision": "accept",
+          "record_id": "5fb593f2-67df-4a7c-84c5-b9545bf26150",
+          "created_at": "2026-11-01T05:36:04.892420+00:00",
+          "reviewer_id": "illustrative-fixture",
+          "from_revision_id": "0d6b205b-7a96-419d-aa40-1d2032c45c0a",
+          "result_revision_id": "88116164-ae58-480a-83cd-562ed9fd4107"
+        },
+        "identity_ambiguity": false,
+        "source_assertion_ids": [
+          "d3d57803-ed32-4d81-8a33-c928c70c4ade"
+        ]
+      },
+      {
+        "id": "be64b7af-614f-472a-988a-59494bf663c4",
+        "data": {
+          "release": null,
+          "cohort_id": "19c81212-fe9b-4625-9922-ce10a8c8f4d7",
+          "analysis_id": "0f254a49-cc42-4730-83b2-f3b82d4d428c",
+          "missingness": [
+            "No participant overlap established."
+          ],
+          "subset_label": null,
+          "reported_sample": null,
+          "ancestry_reported": null,
+          "inclusion_criteria": null,
+          "recruitment_period": null
+        },
+        "type": "cohort_use",
+        "status": "fixture_curated",
+        "revision": 2,
+        "created_at": "2026-11-01T05:36:04.894648+00:00",
+        "dataset_id": "ba1df246-e9f2-4f7c-a481-44fad7a8652a",
+        "revision_id": "d06ae4ce-af29-4120-b926-d93a951bbe2b",
+        "latest_review": {
+          "id": "36d2994b-ea69-429a-a8b9-3c0af6eb746c",
+          "method": "fixture_curated",
+          "reason": "Fixed synthetic scenario.",
+          "decision": "accept",
+          "record_id": "be64b7af-614f-472a-988a-59494bf663c4",
+          "created_at": "2026-11-01T05:36:04.894466+00:00",
+          "reviewer_id": "illustrative-fixture",
+          "from_revision_id": "94c33c82-fbc2-40d4-b5ce-35ede817579e",
+          "result_revision_id": "d06ae4ce-af29-4120-b926-d93a951bbe2b"
+        },
+        "identity_ambiguity": false,
+        "source_assertion_ids": [
+          "b4732200-60cd-4a29-90d2-2ee5129162f9"
+        ]
+      },
+      {
+        "id": "2d5462c2-efff-460e-9ffd-46889c052e4f",
+        "data": {
+          "label": "Illustrative study 1",
+          "design": null,
+          "identity_basis": "Synthetic fixture",
+          "potential_duplicate_ids": []
+        },
+        "type": "study",
+        "status": "fixture_curated",
+        "revision": 2,
+        "created_at": "2026-11-01T05:36:04.889507+00:00",
+        "dataset_id": "ba1df246-e9f2-4f7c-a481-44fad7a8652a",
+        "revision_id": "df530217-9f1a-43ac-bd72-16fba63912b1",
+        "latest_review": {
+          "id": "73c8faf6-50b3-4da2-ac32-347b8f1d74c3",
+          "method": "fixture_curated",
+          "reason": "Fixed synthetic scenario.",
+          "decision": "accept",
+          "record_id": "2d5462c2-efff-460e-9ffd-46889c052e4f",
+          "created_at": "2026-11-01T05:36:04.889287+00:00",
+          "reviewer_id": "illustrative-fixture",
+          "from_revision_id": "d479ed77-c238-42b7-9c19-4d4d84fabfec",
+          "result_revision_id": "df530217-9f1a-43ac-bd72-16fba63912b1"
+        },
+        "identity_ambiguity": false,
+        "source_assertion_ids": [
+          "23c75baf-e9fe-40c2-9294-0727696d68df"
+        ]
+      },
+      {
+        "id": "8382e28e-f194-49c7-9512-083e7182b4f1",
+        "data": {
+          "study_id": "2d5462c2-efff-460e-9ffd-46889c052e4f",
+          "document_id": "f4c279f4-c5d9-48d6-9cb1-b8c3b0da958a"
+        },
+        "type": "document_study",
+        "status": "fixture_curated",
+        "revision": 2,
+        "created_at": "2026-11-01T05:36:04.890551+00:00",
+        "dataset_id": "ba1df246-e9f2-4f7c-a481-44fad7a8652a",
+        "revision_id": "e8e08a86-ddb6-424a-8f97-5f7759705f8c",
+        "latest_review": {
+          "id": "f3c817c2-787d-47cb-acec-95f90a89ec1c",
+          "method": "fixture_curated",
+          "reason": "Fixed synthetic scenario.",
+          "decision": "accept",
+          "record_id": "8382e28e-f194-49c7-9512-083e7182b4f1",
+          "created_at": "2026-11-01T05:36:04.890370+00:00",
+          "reviewer_id": "illustrative-fixture",
+          "from_revision_id": "5b7bda37-d589-49c4-9cfe-f13c327f3c9c",
+          "result_revision_id": "e8e08a86-ddb6-424a-8f97-5f7759705f8c"
+        },
+        "identity_ambiguity": false,
+        "source_assertion_ids": [
+          "ea046469-e81f-4b34-be56-2f13a6573145"
+        ]
+      },
+      {
+        "id": "19c81212-fe9b-4625-9922-ce10a8c8f4d7",
+        "data": {
+          "aliases": [],
+          "canonical_name": "Illustrative cohort",
+          "resource_identifiers": []
+        },
+        "type": "cohort",
+        "status": "fixture_curated",
+        "revision": 2,
+        "created_at": "2026-11-01T05:36:04.893454+00:00",
+        "dataset_id": "ba1df246-e9f2-4f7c-a481-44fad7a8652a",
+        "revision_id": "ff64b6f2-1345-4219-b035-575250e3c461",
+        "latest_review": {
+          "id": "097a5812-2d68-4df0-86f0-6269040b63c9",
+          "method": "fixture_curated",
+          "reason": "Fixed synthetic scenario.",
+          "decision": "accept",
+          "record_id": "19c81212-fe9b-4625-9922-ce10a8c8f4d7",
+          "created_at": "2026-11-01T05:36:04.893290+00:00",
+          "reviewer_id": "illustrative-fixture",
+          "from_revision_id": "8b6740ed-25f7-4569-8657-6982f0f13aea",
+          "result_revision_id": "ff64b6f2-1345-4219-b035-575250e3c461"
+        },
+        "identity_ambiguity": false,
+        "source_assertion_ids": [
+          "47ef107d-676d-4fe3-a440-38dc9782dac9"
+        ]
+      }
+    ],
+    "assertions": [
+      {
+        "id": "23c75baf-e9fe-40c2-9294-0727696d68df",
+        "doi": null,
+        "quote": "Synthetic study: Illustrative study 1.",
+        "title": "Illustrative fixture \u2014 not a publication",
+        "chunk_id": "bc31cc4a-8631-4f3f-a0f4-dd61b6cb1387",
+        "coverage": "illustrative",
+        "statement": "Synthetic study: Illustrative study 1.",
+        "created_at": "2026-11-01T05:36:04.888167+00:00",
+        "dataset_id": "ba1df246-e9f2-4f7c-a481-44fad7a8652a",
+        "source_end": 38,
+        "version_id": "8b8830e5-91cb-40e8-9352-de0b9f424723",
+        "document_id": "f4c279f4-c5d9-48d6-9cb1-b8c3b0da958a",
+        "source_start": 0,
+        "canonical_url": null,
+        "source_span_id": "4d819a47-f3e1-4674-81bb-d10bd6a2d231",
+        "metadata_revision_id": "7f5fb782-e024-4597-800d-b0ece699b3d5"
+      },
+      {
+        "id": "ea046469-e81f-4b34-be56-2f13a6573145",
+        "doi": null,
+        "quote": "Illustrative report 1 describes Illustrative study 1.",
+        "title": "Illustrative fixture \u2014 not a publication",
+        "chunk_id": "50d9d977-c7e6-4e07-bcd1-1859d5ab3053",
+        "coverage": "illustrative",
+        "statement": "Illustrative report 1 describes Illustrative study 1.",
+        "created_at": "2026-11-01T05:36:04.889883+00:00",
+        "dataset_id": "ba1df246-e9f2-4f7c-a481-44fad7a8652a",
+        "source_end": 53,
+        "version_id": "9815c7ba-b98c-4be8-b8b5-066e655f5151",
+        "document_id": "f4c279f4-c5d9-48d6-9cb1-b8c3b0da958a",
+        "source_start": 0,
+        "canonical_url": null,
+        "source_span_id": "f66fc6d0-6b96-4bea-a62b-17737d79f142",
+        "metadata_revision_id": "bddc438b-2b93-4cab-a535-e805cca9fa59"
+      },
+      {
+        "id": "901803a9-10cd-447b-ac23-5fb9237887bc",
+        "doi": null,
+        "quote": "Illustrative analysis 1 is an analysis of Illustrative study 1.",
+        "title": "Illustrative fixture \u2014 not a publication",
+        "chunk_id": "888768f2-1116-402d-adb1-e70624f48013",
+        "coverage": "illustrative",
+        "statement": "Illustrative analysis 1 is an analysis of Illustrative study 1.",
+        "created_at": "2026-11-01T05:36:04.890831+00:00",
+        "dataset_id": "ba1df246-e9f2-4f7c-a481-44fad7a8652a",
+        "source_end": 63,
+        "version_id": "488b6368-f8ef-49e8-b24e-b8f60ec2c106",
+        "document_id": "f4c279f4-c5d9-48d6-9cb1-b8c3b0da958a",
+        "source_start": 0,
+        "canonical_url": null,
+        "source_span_id": "40e98364-283b-459d-8127-9690bb9d1000",
+        "metadata_revision_id": "6738900d-2d2c-4916-98fc-ee8f6a1067c2"
+      },
+      {
+        "id": "d3d57803-ed32-4d81-8a33-c928c70c4ade",
+        "doi": null,
+        "quote": "Illustrative analysis 2 is an analysis of Illustrative study 1.",
+        "title": "Illustrative fixture \u2014 not a publication",
+        "chunk_id": "5bc7001f-1963-417d-8dd4-9ab0820f5429",
+        "coverage": "illustrative",
+        "statement": "Illustrative analysis 2 is an analysis of Illustrative study 1.",
+        "created_at": "2026-11-01T05:36:04.891999+00:00",
+        "dataset_id": "ba1df246-e9f2-4f7c-a481-44fad7a8652a",
+        "source_end": 63,
+        "version_id": "7116c87c-1ede-4759-8c9b-368221c6830a",
+        "document_id": "f4c279f4-c5d9-48d6-9cb1-b8c3b0da958a",
+        "source_start": 0,
+        "canonical_url": null,
+        "source_span_id": "9a9cb22d-d6c9-4ea3-8f2c-a7a034f0a4f2",
+        "metadata_revision_id": "d89f9f02-d8f7-471d-9ad2-d47b35422625"
+      },
+      {
+        "id": "47ef107d-676d-4fe3-a440-38dc9782dac9",
+        "doi": null,
+        "quote": "Synthetic cohort: Illustrative cohort.",
+        "title": "Illustrative fixture \u2014 not a publication",
+        "chunk_id": "621aa720-8a6f-4e2e-889f-aacec3015716",
+        "coverage": "illustrative",
+        "statement": "Synthetic cohort: Illustrative cohort.",
+        "created_at": "2026-11-01T05:36:04.892845+00:00",
+        "dataset_id": "ba1df246-e9f2-4f7c-a481-44fad7a8652a",
+        "source_end": 38,
+        "version_id": "94d2ee96-b99f-47b2-90a5-4e74adbc6545",
+        "document_id": "f4c279f4-c5d9-48d6-9cb1-b8c3b0da958a",
+        "source_start": 0,
+        "canonical_url": null,
+        "source_span_id": "ce72bd79-474f-4ec2-aba9-bb57a2e4b017",
+        "metadata_revision_id": "8f883873-1684-49aa-8fc8-5226187b829d"
+      },
+      {
+        "id": "b4732200-60cd-4a29-90d2-2ee5129162f9",
+        "doi": null,
+        "quote": "Illustrative analysis 1 uses Illustrative cohort; participant overlap is unknown.",
+        "title": "Illustrative fixture \u2014 not a publication",
+        "chunk_id": "b8315399-2ce2-46b3-8ec3-ee6aea5c7604",
+        "coverage": "illustrative",
+        "statement": "Illustrative analysis 1 uses Illustrative cohort; participant overlap is unknown.",
+        "created_at": "2026-11-01T05:36:04.893923+00:00",
+        "dataset_id": "ba1df246-e9f2-4f7c-a481-44fad7a8652a",
+        "source_end": 81,
+        "version_id": "d2959c52-3482-4687-b164-33a5a914e9e4",
+        "document_id": "f4c279f4-c5d9-48d6-9cb1-b8c3b0da958a",
+        "source_start": 0,
+        "canonical_url": null,
+        "source_span_id": "59f13fb3-3226-4b57-92e7-b0179ce5099e",
+        "metadata_revision_id": "65738cc8-0d60-4232-9a89-c756aafb93a0"
+      },
+      {
+        "id": "76495d56-2440-4cf0-89c0-97b0b1152ecc",
+        "doi": null,
+        "quote": "Illustrative analysis 2 uses Illustrative cohort; participant overlap is unknown.",
+        "title": "Illustrative fixture \u2014 not a publication",
+        "chunk_id": "8a74acf4-aea5-4a7d-98cb-3c3ba8b066f5",
+        "coverage": "illustrative",
+        "statement": "Illustrative analysis 2 uses Illustrative cohort; participant overlap is unknown.",
+        "created_at": "2026-11-01T05:36:04.895123+00:00",
+        "dataset_id": "ba1df246-e9f2-4f7c-a481-44fad7a8652a",
+        "source_end": 81,
+        "version_id": "c1948b7a-67d0-4c7a-869b-0328787f05f7",
+        "document_id": "f4c279f4-c5d9-48d6-9cb1-b8c3b0da958a",
+        "source_start": 0,
+        "canonical_url": null,
+        "source_span_id": "101d034a-92ed-4df2-abb1-58a2099e07ad",
+        "metadata_revision_id": "d31d5f66-8b4c-4293-a035-4c383cf23ec2"
+      },
+      {
+        "id": "b5c4a0f0-e568-4613-8177-aa1f04032523",
+        "doi": null,
+        "quote": "The left cohort use is a subset of the right cohort use.",
+        "title": "Illustrative fixture \u2014 not a publication",
+        "chunk_id": "2ebbda18-6012-4c79-b3dd-15aaf0619d6d",
+        "coverage": "illustrative",
+        "statement": "The left cohort use is a subset of the right cohort use.",
+        "created_at": "2026-11-01T05:36:04.895936+00:00",
+        "dataset_id": "ba1df246-e9f2-4f7c-a481-44fad7a8652a",
+        "source_end": 56,
+        "version_id": "9e98ffd3-3af2-4b62-bdd9-388724c49427",
+        "document_id": "f4c279f4-c5d9-48d6-9cb1-b8c3b0da958a",
+        "source_start": 0,
+        "canonical_url": null,
+        "source_span_id": "c803f984-9df2-4be1-b262-d927a3f2b495",
+        "metadata_revision_id": "e458539a-5eb5-4da4-b201-f1ec087d2b05"
+      },
+      {
+        "id": "2b095c80-7bb3-43e8-8a2e-a921666b8f90",
+        "doi": null,
+        "quote": "Unsupported proposal: the cohort uses are explicitly disjoint.",
+        "title": "Unsupported proposal \u2014 illustrative only",
+        "chunk_id": "7ed6cbcb-2b43-4567-9871-a7e2d375753d",
+        "coverage": "illustrative",
+        "statement": "Unsupported proposal: the cohort uses are explicitly disjoint.",
+        "created_at": "2026-11-01T05:36:04.896728+00:00",
+        "dataset_id": "ba1df246-e9f2-4f7c-a481-44fad7a8652a",
+        "source_end": 62,
+        "version_id": "abf1cbb7-b87f-432e-964e-03bcaa56cee8",
+        "document_id": "f4c279f4-c5d9-48d6-9cb1-b8c3b0da958a",
+        "source_start": 0,
+        "canonical_url": null,
+        "source_span_id": "8ebe184b-4e6c-4130-ae2a-5df1df5be8ae",
+        "metadata_revision_id": "4d9af55c-93e3-4790-b558-eb1973da12b1"
+      }
+    ],
+    "reviews": [
+      {
+        "id": "d7545182-4447-4c40-bf0d-f5a068ede6d1",
+        "method": "fixture_curated",
+        "reason": "Fixed synthetic scenario.",
+        "decision": "accept",
+        "record_id": "0f254a49-cc42-4730-83b2-f3b82d4d428c",
+        "created_at": "2026-11-01T05:36:04.891295+00:00",
+        "reviewer_id": "illustrative-fixture",
+        "from_revision_id": "ac71c90a-a5f4-473e-928a-2577eb5ca040",
+        "result_revision_id": "316db8ed-5dca-4eb3-b364-e95af97d0f35"
+      },
+      {
+        "id": "0480146d-ebe1-42fe-8e13-606fda53a26d",
+        "method": "fixture_curated",
+        "reason": "Fixed synthetic scenario.",
+        "decision": "accept",
+        "record_id": "1cbfedd0-36a2-46d5-bdfa-046c432e556a",
+        "created_at": "2026-11-01T05:36:04.895540+00:00",
+        "reviewer_id": "illustrative-fixture",
+        "from_revision_id": "317bf3ad-f5d6-43f5-a06c-41c8b857f606",
+        "result_revision_id": "5a889ba8-b81b-4d4a-827b-df20ca7d6919"
+      },
+      {
+        "id": "209b3bc9-f48f-4bf6-86d7-eb295f19082d",
+        "method": "fixture_curated",
+        "reason": "Fixed synthetic scenario.",
+        "decision": "accept",
+        "record_id": "6fa973b7-5d92-496c-8b0d-867dc517d346",
+        "created_at": "2026-11-01T05:36:04.896330+00:00",
+        "reviewer_id": "illustrative-fixture",
+        "from_revision_id": "29b9f159-7200-4d5b-90d2-4b2a2921c32f",
+        "result_revision_id": "756d1bf4-c230-449c-9b00-995d7d448c1a"
+      },
+      {
+        "id": "32cc8f70-630b-481e-8c01-6070f69310c5",
+        "method": "fixture_curated",
+        "reason": "Fixed synthetic scenario.",
+        "decision": "accept",
+        "record_id": "5fb593f2-67df-4a7c-84c5-b9545bf26150",
+        "created_at": "2026-11-01T05:36:04.892420+00:00",
+        "reviewer_id": "illustrative-fixture",
+        "from_revision_id": "0d6b205b-7a96-419d-aa40-1d2032c45c0a",
+        "result_revision_id": "88116164-ae58-480a-83cd-562ed9fd4107"
+      },
+      {
+        "id": "36d2994b-ea69-429a-a8b9-3c0af6eb746c",
+        "method": "fixture_curated",
+        "reason": "Fixed synthetic scenario.",
+        "decision": "accept",
+        "record_id": "be64b7af-614f-472a-988a-59494bf663c4",
+        "created_at": "2026-11-01T05:36:04.894466+00:00",
+        "reviewer_id": "illustrative-fixture",
+        "from_revision_id": "94c33c82-fbc2-40d4-b5ce-35ede817579e",
+        "result_revision_id": "d06ae4ce-af29-4120-b926-d93a951bbe2b"
+      },
+      {
+        "id": "73c8faf6-50b3-4da2-ac32-347b8f1d74c3",
+        "method": "fixture_curated",
+        "reason": "Fixed synthetic scenario.",
+        "decision": "accept",
+        "record_id": "2d5462c2-efff-460e-9ffd-46889c052e4f",
+        "created_at": "2026-11-01T05:36:04.889287+00:00",
+        "reviewer_id": "illustrative-fixture",
+        "from_revision_id": "d479ed77-c238-42b7-9c19-4d4d84fabfec",
+        "result_revision_id": "df530217-9f1a-43ac-bd72-16fba63912b1"
+      },
+      {
+        "id": "f3c817c2-787d-47cb-acec-95f90a89ec1c",
+        "method": "fixture_curated",
+        "reason": "Fixed synthetic scenario.",
+        "decision": "accept",
+        "record_id": "8382e28e-f194-49c7-9512-083e7182b4f1",
+        "created_at": "2026-11-01T05:36:04.890370+00:00",
+        "reviewer_id": "illustrative-fixture",
+        "from_revision_id": "5b7bda37-d589-49c4-9cfe-f13c327f3c9c",
+        "result_revision_id": "e8e08a86-ddb6-424a-8f97-5f7759705f8c"
+      },
+      {
+        "id": "097a5812-2d68-4df0-86f0-6269040b63c9",
+        "method": "fixture_curated",
+        "reason": "Fixed synthetic scenario.",
+        "decision": "accept",
+        "record_id": "19c81212-fe9b-4625-9922-ce10a8c8f4d7",
+        "created_at": "2026-11-01T05:36:04.893290+00:00",
+        "reviewer_id": "illustrative-fixture",
+        "from_revision_id": "8b6740ed-25f7-4569-8657-6982f0f13aea",
+        "result_revision_id": "ff64b6f2-1345-4219-b035-575250e3c461"
+      }
+    ]
+  }
+}

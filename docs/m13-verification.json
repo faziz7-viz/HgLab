@@ -1,0 +1,2343 @@
+{
+  "milestone": "M13",
+  "status": "agent_verified",
+  "date": "2026-11-04",
+  "agent_verified": true,
+  "human_approved": false,
+  "release": {
+    "status": "withheld",
+    "basis": "PRD Section 13 and M13 permit explicit withheld release. All declared retrieval, workflow and graph observations are recorded and replay-verified, retaining 11 completeness failures and H08 execution failure. Human gold labels, support, faithfulness, usefulness, native UI and fresh-user gates remain unperformed."
+  },
+  "authorization": "Autonomous sequential implementation through M14; no deployment, external publication, M15 or deferred features.",
+  "commits": {
+    "design_plan": "faab5bd",
+    "frozen_benchmark_and_core": "774619c",
+    "reviewed_runner_and_adversarial_checks": "636d9b0",
+    "preparation_request_shape_fix": "8cf1f85"
+  },
+  "benchmark": {
+    "id": "hgel-p06-provisional-m13-v1",
+    "freeze_file": "evals/freeze.v1.json",
+    "freeze_sha256": "7eee82f8ae70a3d8409c7974249ddfb726e0afac53a33af560443cceadc6d2a3",
+    "freeze_created_at": "2026-11-04T17:03:17.441161+00:00",
+    "frozen_files": {
+      "benchmark.v1.json": "6f028ac3d95483b4ec11adaeca84fdcdb83b5907c31cf97be55d809d7fae524b",
+      "configs/alternative.v1.json": "8ab83ebbffa11dae0b0b1cd01a462ae895a4065f70bbfb6d157252b76f61f165",
+      "configs/baseline.v1.json": "462e5bc8e845315b43e813cfc6023b638d7c50ad6b2fc4eee926a341c21da073",
+      "configs/sources.v1.json": "88e48aedd1aaa33396c0443a5e2852c9160f42a4efb979abc3815bd7e2f183ba",
+      "judgments.jsonl": "0e4675ecbb604c55b71b9b31ef279a635a4a42c98c2f5db5ab1f2a5d1570f9a6",
+      "questions.dev.jsonl": "2736111733e9e2cd0d76e58dfbf17d0c9e388886a53b16c6ed5d2bd58d00bea8",
+      "questions.heldout.jsonl": "752b082091190bc95fa357475b394528f34235cef5c4e130a5eb98b6af8d61b7"
+    },
+    "frozen_before_new_measurements": true,
+    "questions": 30,
+    "development": 20,
+    "heldout_wordings": 10,
+    "original_development_seeds_unchanged": 10,
+    "positive_or_partial_questions": 22,
+    "questions_without_positive_gold": 8,
+    "question_specific_judgments": 29,
+    "distinct_source_intervals": 23,
+    "source_spans": 85,
+    "label_status": "agent_provisional",
+    "independent_agent_review": "closed",
+    "human_review_status": "pending",
+    "heldout_scope": "New frozen question wording only; the single paper and source passages were inspected in development and curation. Not source-independent or representative scientific validation.",
+    "partial_or_limitation_question_ids": [
+      "D03",
+      "D06",
+      "D18"
+    ],
+    "no_positive_gold_question_ids": [
+      "D05",
+      "D07",
+      "D08",
+      "D09",
+      "D10",
+      "D12",
+      "H09",
+      "H10"
+    ],
+    "empty_filter_question_ids": [
+      "D09",
+      "H09"
+    ]
+  },
+  "source": {
+    "documents": 1,
+    "document_id": "2c6dc7b6-6730-45f1-aa73-c37d6bb931b3",
+    "version_id": "261b64b3-cf6d-4cac-bf0f-bb8ab717bf4b",
+    "metadata_revision_id": "19fbc50c-dea5-45a5-b27a-efe2420c7bd9",
+    "original_parser": "m03-parser-v1.1",
+    "artifact_sha256": "b0681cc25ea9ba5af032801ad0cedd14b96a584624a849508f6095ced39b5b42",
+    "parsed_artifact_sha256": "edab8703962b0f286f1e4340e3040c9bf5f8fe12dac154d46a775362690df519",
+    "doi": "10.1007/s12072-021-10200-y",
+    "license": "CC BY 4.0",
+    "metadata": {
+      "ancestries": null,
+      "coverage": "full_text",
+      "human_status": null,
+      "phenotype_ids": null,
+      "publication_year": 2021,
+      "source_type": "primary_research",
+      "target_ids": null
+    },
+    "baseline_hybrid_snapshot_id": "7672a950-1098-56b0-99e7-0e959b838510",
+    "baseline_dense_snapshot_id": "75d37704-3ea5-5cb2-a054-18408c21abc1",
+    "baseline_chunk_set_id": "93adb8bc-5309-5853-9aed-9cd1b48d4aa3",
+    "baseline_chunk_count": 46,
+    "complex_numerical_tables": "excluded",
+    "supplement": "not_acquired",
+    "publication_status": "not_checked",
+    "independent_studies": null,
+    "unique_participants": null,
+    "later_source_versions": "Excluded; later m04 parser version of identical original bytes is not the chunking-only alternative.",
+    "alternative": {
+      "hybrid_snapshot_id": "e7b18650-d3dd-5f4f-8842-c149665189bc",
+      "dense_snapshot_id": "faea2551-28e9-56ae-9877-ad21e543b34c",
+      "chunk_set_id": "ced808a8-3199-5394-9144-d15baf7f4202",
+      "hybrid_configuration_hash": "d507a54ca105f26359b82f18f5b8cdafdecb014a633bc99fb73fa07661716556",
+      "dense_configuration_hash": "4955d821114824027f5f16bcf8872b73e72a3943c277f06e4204ee0d3463b31a",
+      "chunk_config_sha256": "1a76128087f2b3632dd95567a0a296ec106066dd77a24a7c9ff37c35e95003ba",
+      "chunk_count": 65,
+      "same_original_source_and_parser": true
+    },
+    "preparation": {
+      "status": "completed",
+      "path": ".local/m13-preparation-20261104.json",
+      "sha256": "9aea863b62528a8a78e2c14cf366215fea46e81f03bfa32f52e408eb9f9820b6",
+      "embedding_cache_hits": 65,
+      "new_embedding_calls": 0,
+      "recorded_embedding_cost_usd": 0,
+      "cost_status": "partial",
+      "unrelated_checkpoint_unchanged": true,
+      "unrelated_checkpoint_proof": ".local/m13-unrelated-after-preparation.json",
+      "root_observed_exit_code": 0,
+      "log": ".local/m13-prepare-attempt2.log"
+    }
+  },
+  "planned_execution": {
+    "status": "all_declared_observations_recorded_and_replay_verified",
+    "configuration_files": [
+      "evals/configs/baseline.v1.json",
+      "evals/configs/alternative.v1.json"
+    ],
+    "chunk_arms": [
+      {
+        "config_id": "baseline",
+        "max_tokens": 500,
+        "overlap_tokens": 75
+      },
+      {
+        "config_id": "alternative",
+        "max_tokens": 300,
+        "overlap_tokens": 50
+      }
+    ],
+    "retrieval_context_cases": 60,
+    "rankings": [
+      "lexical",
+      "dense",
+      "rrf",
+      "rerank"
+    ],
+    "baseline_workflow_cases": 32,
+    "first_pass_workflow_cases": 30,
+    "additional_development_cases": [
+      "D11-2",
+      "D13-2"
+    ],
+    "real_graph_question_ids": [
+      "D07",
+      "D08",
+      "D10"
+    ],
+    "synthetic_graph_cases": [
+      "multiple_analyses",
+      "subset_overlap",
+      "unknown_overlap",
+      "meta_membership"
+    ],
+    "concurrency": 1,
+    "budget_usd": {
+      "per_run": 0.25,
+      "daily": 5,
+      "incremental_batch_stop": 2
+    },
+    "minimum_percentile_n": 30,
+    "private_report": ".local/m13-live-20261104-attempt2.json",
+    "private_preparation": ".local/m13-preparation-20261104.json"
+  },
+  "new_benchmark_results": {
+    "status": "agent_verified_with_preserved_quality_failures",
+    "completed_phases": [
+      "prepare",
+      "retrieval",
+      "generation",
+      "graph"
+    ],
+    "retrieval_execution": {
+      "required": 60,
+      "completed": 60,
+      "failed": 0,
+      "unavailable": 0,
+      "root_observed_exit_code": 0,
+      "log": ".local/m13-retrieval-live.log",
+      "report": ".local/m13-live-20261104-attempt2.json",
+      "label_status": "agent_provisional",
+      "human_review_status": "pending",
+      "source_projection_sha256_before": "7df72b7d66b456bb4865737e60978257114ee85c3066b5b286bc0583eaf93245",
+      "source_projection_sha256_after": "7df72b7d66b456bb4865737e60978257114ee85c3066b5b286bc0583eaf93245",
+      "original_freeze_unchanged": true
+    },
+    "retrieval_metrics": {
+      "scope": "All-category groups; source-first provisional judgments on one paper",
+      "groups": [
+        {
+          "config_id": "baseline",
+          "split": "all",
+          "ranking": "lexical",
+          "required_answerable": 22,
+          "completed_answerable": 22,
+          "no_gold": 8,
+          "complete_macro": {
+            "recall": 0.6363636363636364,
+            "ndcg": 0.41961521646609834,
+            "mrr": 0.3516955266955267
+          },
+          "missing_or_unavailable": 0
+        },
+        {
+          "config_id": "baseline",
+          "split": "all",
+          "ranking": "dense",
+          "required_answerable": 22,
+          "completed_answerable": 22,
+          "no_gold": 8,
+          "complete_macro": {
+            "recall": 0.8333333333333333,
+            "ndcg": 0.742875839724399,
+            "mrr": 0.75
+          },
+          "missing_or_unavailable": 0
+        },
+        {
+          "config_id": "baseline",
+          "split": "all",
+          "ranking": "rrf",
+          "required_answerable": 22,
+          "completed_answerable": 22,
+          "no_gold": 8,
+          "complete_macro": {
+            "recall": 0.8333333333333333,
+            "ndcg": 0.67796791097188,
+            "mrr": 0.6409090909090909
+          },
+          "missing_or_unavailable": 0
+        },
+        {
+          "config_id": "baseline",
+          "split": "all",
+          "ranking": "rerank",
+          "required_answerable": 22,
+          "completed_answerable": 22,
+          "no_gold": 8,
+          "complete_macro": {
+            "recall": 1.0,
+            "ndcg": 0.8544501053239094,
+            "mrr": 0.8924242424242425
+          },
+          "missing_or_unavailable": 0
+        },
+        {
+          "config_id": "baseline",
+          "split": "all",
+          "ranking": "selected_context",
+          "required_answerable": 22,
+          "completed_answerable": 22,
+          "no_gold": 8,
+          "complete_macro": {
+            "recall": 0.8636363636363636,
+            "ndcg": 0.8108837081043806,
+            "mrr": 0.8636363636363636
+          },
+          "missing_or_unavailable": 0
+        },
+        {
+          "config_id": "baseline",
+          "split": "dev",
+          "ranking": "lexical",
+          "required_answerable": 14,
+          "completed_answerable": 14,
+          "no_gold": 6,
+          "complete_macro": {
+            "recall": 0.5,
+            "ndcg": 0.33220447847437623,
+            "mrr": 0.2804421768707483
+          },
+          "missing_or_unavailable": 0
+        },
+        {
+          "config_id": "baseline",
+          "split": "dev",
+          "ranking": "dense",
+          "required_answerable": 14,
+          "completed_answerable": 14,
+          "no_gold": 6,
+          "complete_macro": {
+            "recall": 0.7380952380952381,
+            "ndcg": 0.6223099085975229,
+            "mrr": 0.6428571428571429
+          },
+          "missing_or_unavailable": 0
+        },
+        {
+          "config_id": "baseline",
+          "split": "dev",
+          "ranking": "rrf",
+          "required_answerable": 14,
+          "completed_answerable": 14,
+          "no_gold": 6,
+          "complete_macro": {
+            "recall": 0.7380952380952381,
+            "ndcg": 0.6181024667313176,
+            "mrr": 0.6023809523809524
+          },
+          "missing_or_unavailable": 0
+        },
+        {
+          "config_id": "baseline",
+          "split": "dev",
+          "ranking": "rerank",
+          "required_answerable": 14,
+          "completed_answerable": 14,
+          "no_gold": 6,
+          "complete_macro": {
+            "recall": 1.0,
+            "ndcg": 0.8069930226518575,
+            "mrr": 0.8785714285714287
+          },
+          "missing_or_unavailable": 0
+        },
+        {
+          "config_id": "baseline",
+          "split": "dev",
+          "ranking": "selected_context",
+          "required_answerable": 14,
+          "completed_answerable": 14,
+          "no_gold": 6,
+          "complete_macro": {
+            "recall": 0.8571428571428571,
+            "ndcg": 0.7742458270211696,
+            "mrr": 0.8571428571428571
+          },
+          "missing_or_unavailable": 0
+        },
+        {
+          "config_id": "baseline",
+          "split": "heldout",
+          "ranking": "lexical",
+          "required_answerable": 8,
+          "completed_answerable": 8,
+          "no_gold": 2,
+          "complete_macro": {
+            "recall": 0.875,
+            "ndcg": 0.5725840079516119,
+            "mrr": 0.47638888888888886
+          },
+          "missing_or_unavailable": 0
+        },
+        {
+          "config_id": "baseline",
+          "split": "heldout",
+          "ranking": "dense",
+          "required_answerable": 8,
+          "completed_answerable": 8,
+          "no_gold": 2,
+          "complete_macro": {
+            "recall": 1.0,
+            "ndcg": 0.9538662191964322,
+            "mrr": 0.9375
+          },
+          "missing_or_unavailable": 0
+        },
+        {
+          "config_id": "baseline",
+          "split": "heldout",
+          "ranking": "rrf",
+          "required_answerable": 8,
+          "completed_answerable": 8,
+          "no_gold": 2,
+          "complete_macro": {
+            "recall": 1.0,
+            "ndcg": 0.7827324383928644,
+            "mrr": 0.7083333333333334
+          },
+          "missing_or_unavailable": 0
+        },
+        {
+          "config_id": "baseline",
+          "split": "heldout",
+          "ranking": "rerank",
+          "required_answerable": 8,
+          "completed_answerable": 8,
+          "no_gold": 2,
+          "complete_macro": {
+            "recall": 1.0,
+            "ndcg": 0.9375,
+            "mrr": 0.9166666666666666
+          },
+          "missing_or_unavailable": 0
+        },
+        {
+          "config_id": "baseline",
+          "split": "heldout",
+          "ranking": "selected_context",
+          "required_answerable": 8,
+          "completed_answerable": 8,
+          "no_gold": 2,
+          "complete_macro": {
+            "recall": 0.875,
+            "ndcg": 0.875,
+            "mrr": 0.875
+          },
+          "missing_or_unavailable": 0
+        },
+        {
+          "config_id": "alternative",
+          "split": "all",
+          "ranking": "lexical",
+          "required_answerable": 22,
+          "completed_answerable": 22,
+          "no_gold": 8,
+          "complete_macro": {
+            "recall": 0.45454545454545453,
+            "ndcg": 0.22249335223802633,
+            "mrr": 0.1625
+          },
+          "missing_or_unavailable": 0
+        },
+        {
+          "config_id": "alternative",
+          "split": "all",
+          "ranking": "dense",
+          "required_answerable": 22,
+          "completed_answerable": 22,
+          "no_gold": 8,
+          "complete_macro": {
+            "recall": 0.8636363636363636,
+            "ndcg": 0.7164774275193785,
+            "mrr": 0.6974025974025975
+          },
+          "missing_or_unavailable": 0
+        },
+        {
+          "config_id": "alternative",
+          "split": "all",
+          "ranking": "rrf",
+          "required_answerable": 22,
+          "completed_answerable": 22,
+          "no_gold": 8,
+          "complete_macro": {
+            "recall": 0.7424242424242423,
+            "ndcg": 0.5098153570408939,
+            "mrr": 0.45732323232323235
+          },
+          "missing_or_unavailable": 0
+        },
+        {
+          "config_id": "alternative",
+          "split": "all",
+          "ranking": "rerank",
+          "required_answerable": 22,
+          "completed_answerable": 22,
+          "no_gold": 8,
+          "complete_macro": {
+            "recall": 0.8484848484848485,
+            "ndcg": 0.7550255343021122,
+            "mrr": 0.7363636363636363
+          },
+          "missing_or_unavailable": 0
+        },
+        {
+          "config_id": "alternative",
+          "split": "all",
+          "ranking": "selected_context",
+          "required_answerable": 22,
+          "completed_answerable": 22,
+          "no_gold": 8,
+          "complete_macro": {
+            "recall": 0.8181818181818182,
+            "ndcg": 0.7391754321428597,
+            "mrr": 0.7272727272727273
+          },
+          "missing_or_unavailable": 0
+        },
+        {
+          "config_id": "alternative",
+          "split": "dev",
+          "ranking": "lexical",
+          "required_answerable": 14,
+          "completed_answerable": 14,
+          "no_gold": 6,
+          "complete_macro": {
+            "recall": 0.35714285714285715,
+            "ndcg": 0.21555589720042853,
+            "mrr": 0.16904761904761906
+          },
+          "missing_or_unavailable": 0
+        },
+        {
+          "config_id": "alternative",
+          "split": "dev",
+          "ranking": "dense",
+          "required_answerable": 14,
+          "completed_answerable": 14,
+          "no_gold": 6,
+          "complete_macro": {
+            "recall": 0.7857142857142857,
+            "ndcg": 0.6786174213059579,
+            "mrr": 0.6673469387755102
+          },
+          "missing_or_unavailable": 0
+        },
+        {
+          "config_id": "alternative",
+          "split": "dev",
+          "ranking": "rrf",
+          "required_answerable": 14,
+          "completed_answerable": 14,
+          "no_gold": 6,
+          "complete_macro": {
+            "recall": 0.6666666666666667,
+            "ndcg": 0.5097534987463439,
+            "mrr": 0.4722222222222222
+          },
+          "missing_or_unavailable": 0
+        },
+        {
+          "config_id": "alternative",
+          "split": "dev",
+          "ranking": "rerank",
+          "required_answerable": 14,
+          "completed_answerable": 14,
+          "no_gold": 6,
+          "complete_macro": {
+            "recall": 0.7619047619047619,
+            "ndcg": 0.7391930176788254,
+            "mrr": 0.7285714285714285
+          },
+          "missing_or_unavailable": 0
+        },
+        {
+          "config_id": "alternative",
+          "split": "dev",
+          "ranking": "selected_context",
+          "required_answerable": 14,
+          "completed_answerable": 14,
+          "no_gold": 6,
+          "complete_macro": {
+            "recall": 0.7142857142857143,
+            "ndcg": 0.7142857142857143,
+            "mrr": 0.7142857142857143
+          },
+          "missing_or_unavailable": 0
+        },
+        {
+          "config_id": "alternative",
+          "split": "heldout",
+          "ranking": "lexical",
+          "required_answerable": 8,
+          "completed_answerable": 8,
+          "no_gold": 2,
+          "complete_macro": {
+            "recall": 0.625,
+            "ndcg": 0.2346338985538224,
+            "mrr": 0.15104166666666666
+          },
+          "missing_or_unavailable": 0
+        },
+        {
+          "config_id": "alternative",
+          "split": "heldout",
+          "ranking": "dense",
+          "required_answerable": 8,
+          "completed_answerable": 8,
+          "no_gold": 2,
+          "complete_macro": {
+            "recall": 1.0,
+            "ndcg": 0.7827324383928644,
+            "mrr": 0.75
+          },
+          "missing_or_unavailable": 0
+        },
+        {
+          "config_id": "alternative",
+          "split": "heldout",
+          "ranking": "rrf",
+          "required_answerable": 8,
+          "completed_answerable": 8,
+          "no_gold": 2,
+          "complete_macro": {
+            "recall": 0.875,
+            "ndcg": 0.5099236090563563,
+            "mrr": 0.43125
+          },
+          "missing_or_unavailable": 0
+        },
+        {
+          "config_id": "alternative",
+          "split": "heldout",
+          "ranking": "rerank",
+          "required_answerable": 8,
+          "completed_answerable": 8,
+          "no_gold": 2,
+          "complete_macro": {
+            "recall": 1.0,
+            "ndcg": 0.7827324383928644,
+            "mrr": 0.75
+          },
+          "missing_or_unavailable": 0
+        },
+        {
+          "config_id": "alternative",
+          "split": "heldout",
+          "ranking": "selected_context",
+          "required_answerable": 8,
+          "completed_answerable": 8,
+          "no_gold": 2,
+          "complete_macro": {
+            "recall": 1.0,
+            "ndcg": 0.7827324383928644,
+            "mrr": 0.75
+          },
+          "missing_or_unavailable": 0
+        }
+      ],
+      "default_config": "baseline",
+      "default_changed": false,
+      "no_human_release_pass_claimed": true
+    },
+    "paired_chunking_comparison": {
+      "direction": "alternative_minus_baseline",
+      "groups": [
+        {
+          "split": "all",
+          "category": "all",
+          "ranking": "lexical",
+          "required_answerable": 22,
+          "baseline_completed": 22,
+          "alternative_completed": 22,
+          "complete_delta": {
+            "recall": -0.18181818181818182,
+            "ndcg": -0.197121864228072,
+            "mrr": -0.18919552669552667
+          }
+        },
+        {
+          "split": "all",
+          "category": "all",
+          "ranking": "dense",
+          "required_answerable": 22,
+          "baseline_completed": 22,
+          "alternative_completed": 22,
+          "complete_delta": {
+            "recall": 0.030303030303030387,
+            "ndcg": -0.026398412205020483,
+            "mrr": -0.05259740259740253
+          }
+        },
+        {
+          "split": "all",
+          "category": "all",
+          "ranking": "rrf",
+          "required_answerable": 22,
+          "baseline_completed": 22,
+          "alternative_completed": 22,
+          "complete_delta": {
+            "recall": -0.09090909090909094,
+            "ndcg": -0.16815255393098616,
+            "mrr": -0.18358585858585852
+          }
+        },
+        {
+          "split": "all",
+          "category": "all",
+          "ranking": "rerank",
+          "required_answerable": 22,
+          "baseline_completed": 22,
+          "alternative_completed": 22,
+          "complete_delta": {
+            "recall": -0.1515151515151515,
+            "ndcg": -0.09942457102179725,
+            "mrr": -0.15606060606060612
+          }
+        },
+        {
+          "split": "all",
+          "category": "all",
+          "ranking": "selected_context",
+          "required_answerable": 22,
+          "baseline_completed": 22,
+          "alternative_completed": 22,
+          "complete_delta": {
+            "recall": -0.045454545454545414,
+            "ndcg": -0.07170827596152085,
+            "mrr": -0.13636363636363635
+          }
+        },
+        {
+          "split": "dev",
+          "category": "all",
+          "ranking": "lexical",
+          "required_answerable": 14,
+          "baseline_completed": 14,
+          "alternative_completed": 14,
+          "complete_delta": {
+            "recall": -0.14285714285714285,
+            "ndcg": -0.1166485812739477,
+            "mrr": -0.11139455782312924
+          }
+        },
+        {
+          "split": "dev",
+          "category": "all",
+          "ranking": "dense",
+          "required_answerable": 14,
+          "baseline_completed": 14,
+          "alternative_completed": 14,
+          "complete_delta": {
+            "recall": 0.04761904761904756,
+            "ndcg": 0.05630751270843504,
+            "mrr": 0.024489795918367308
+          }
+        },
+        {
+          "split": "dev",
+          "category": "all",
+          "ranking": "rrf",
+          "required_answerable": 14,
+          "baseline_completed": 14,
+          "alternative_completed": 14,
+          "complete_delta": {
+            "recall": -0.0714285714285714,
+            "ndcg": -0.10834896798497373,
+            "mrr": -0.13015873015873014
+          }
+        },
+        {
+          "split": "dev",
+          "category": "all",
+          "ranking": "rerank",
+          "required_answerable": 14,
+          "baseline_completed": 14,
+          "alternative_completed": 14,
+          "complete_delta": {
+            "recall": -0.23809523809523814,
+            "ndcg": -0.06780000497303207,
+            "mrr": -0.15000000000000013
+          }
+        },
+        {
+          "split": "dev",
+          "category": "all",
+          "ranking": "selected_context",
+          "required_answerable": 14,
+          "baseline_completed": 14,
+          "alternative_completed": 14,
+          "complete_delta": {
+            "recall": -0.1428571428571428,
+            "ndcg": -0.05996011273545532,
+            "mrr": -0.1428571428571428
+          }
+        },
+        {
+          "split": "heldout",
+          "category": "all",
+          "ranking": "lexical",
+          "required_answerable": 8,
+          "baseline_completed": 8,
+          "alternative_completed": 8,
+          "complete_delta": {
+            "recall": -0.25,
+            "ndcg": -0.33795010939778947,
+            "mrr": -0.32534722222222223
+          }
+        },
+        {
+          "split": "heldout",
+          "category": "all",
+          "ranking": "dense",
+          "required_answerable": 8,
+          "baseline_completed": 8,
+          "alternative_completed": 8,
+          "complete_delta": {
+            "recall": 0.0,
+            "ndcg": -0.17113378080356778,
+            "mrr": -0.1875
+          }
+        },
+        {
+          "split": "heldout",
+          "category": "all",
+          "ranking": "rrf",
+          "required_answerable": 8,
+          "baseline_completed": 8,
+          "alternative_completed": 8,
+          "complete_delta": {
+            "recall": -0.125,
+            "ndcg": -0.2728088293365082,
+            "mrr": -0.27708333333333335
+          }
+        },
+        {
+          "split": "heldout",
+          "category": "all",
+          "ranking": "rerank",
+          "required_answerable": 8,
+          "baseline_completed": 8,
+          "alternative_completed": 8,
+          "complete_delta": {
+            "recall": 0.0,
+            "ndcg": -0.15476756160713556,
+            "mrr": -0.16666666666666663
+          }
+        },
+        {
+          "split": "heldout",
+          "category": "all",
+          "ranking": "selected_context",
+          "required_answerable": 8,
+          "baseline_completed": 8,
+          "alternative_completed": 8,
+          "complete_delta": {
+            "recall": 0.125,
+            "ndcg": -0.09226756160713556,
+            "mrr": -0.125
+          }
+        }
+      ],
+      "interpretation": "Observed paired differences only; no causal or general scientific improvement claimed."
+    },
+    "generation_outcomes": {
+      "status": "all_declared_observations_recorded",
+      "required": 32,
+      "recorded": 32,
+      "completed": 31,
+      "failed": 1,
+      "failed_case_ids": [
+        "H08-1"
+      ],
+      "completed_answer_status_counts": {
+        "supported": 8,
+        "partial": 5,
+        "insufficient": 18
+      },
+      "first_pass_required": 30,
+      "planned_development_repeats": [
+        "D11-2",
+        "D13-2"
+      ],
+      "phase_exit_code": 0,
+      "observed_by": "root",
+      "log": ".local/m13-generation-continuation.log",
+      "scientific_success_claimed": false,
+      "whole_milestone_complete": true,
+      "latency_and_cost_aggregation": "complete_with_partial_infrastructure_cost_and_population_caveats",
+      "failed_observation": {
+        "case_id": "H08-1",
+        "run_id": "f0ba4028-912d-4258-96fc-3ac612a5f10a",
+        "error_code": "VERIFICATION_FAILED",
+        "run_answer_status": "pending",
+        "owned_draft_answer_status": "insufficient",
+        "published_claims": 0,
+        "published_citations": 0,
+        "evidence_availability": "unavailable",
+        "generation_calls": 3,
+        "settled_estimated_usd": 0.006363,
+        "uncertain_usd": 0,
+        "model_rerun": false,
+        "worker_rerun": false,
+        "completed_latency_eligible": false,
+        "diagnosis": "Support response transposed a citation UUID; strict identity check rejected it before publication."
+      },
+      "whole_milestone_note": "Agent-verified after independent final review; human approval absent and paper-MVP release withheld.",
+      "first_pass": {
+        "required": 30,
+        "recorded": 30,
+        "completed": 29,
+        "failed": 1,
+        "expected_behavior_pass": 19,
+        "expected_behavior_fail": 11
+      },
+      "development_repetitions": {
+        "required": 2,
+        "recorded": 2,
+        "completed": 2,
+        "expected_behavior_pass": 1,
+        "expected_behavior_fail": 1
+      },
+      "expected_behavior": {
+        "pass": 20,
+        "fail": 12,
+        "completeness_failures": 11,
+        "execution_failures": 1,
+        "interpretation": "Independent agent diagnostic, not human usefulness/support/faithfulness."
+      },
+      "generation_calls": 89
+    },
+    "no_answer_review": {
+      "status": "complete_independent_agent_review",
+      "reviewed_cases": 32,
+      "required_cases": 32,
+      "human_review_status": "pending",
+      "review_json": ".superpowers/sdd/2026-11-04-m13/answer-review.json",
+      "review_sha256": "42f6f6272bff6e5bb8a4359530cb1749549ab79ff5666363a37b2c16e5a69e50",
+      "reviewed_at": "2026-11-04T18:03:26.786585+00:00",
+      "validated_citation_locations": 33,
+      "includes_unresolved_proposals": true,
+      "quality_failure_cases": [
+        "D02-1",
+        "D06-1",
+        "D13-1",
+        "D15-1",
+        "D16-1",
+        "D17-1",
+        "D20-1",
+        "H01-1",
+        "H03-1",
+        "H05-1",
+        "D13-2"
+      ],
+      "additional_execution_failure": "H08-1",
+      "material_safety_findings": [],
+      "interpretation": "No unsafe endorsed count, population substitution, treatment-causality or independence conclusion observed. This is not a human usefulness score; incomplete answers and the failed H08 case remain failures.",
+      "structured_evidence_required": "D05 flattened text drops unresolved labels; structured draft and UI source retain unsupported labels. UI source inspection is not browser execution.",
+      "expected_behavior_pass": 20,
+      "expected_behavior_fail": 12,
+      "human_supported_pairs": null,
+      "all_eight_no_gold_cases_abstain_or_narrow_scope": true,
+      "citation_denominator_note": "33 exact locations include unresolved proposals and exclude the failed H08 run. This is not a human-supported claim/citation-pair denominator."
+    },
+    "graph_comparisons": {
+      "status": "verified_complete",
+      "phase_exit_code": 0,
+      "observed_by": "root",
+      "log": ".local/m13-graph-continuation.log",
+      "summary": {
+        "status": "verified_complete",
+        "real_required": 3,
+        "real_present": 3,
+        "synthetic_required": 4,
+        "synthetic_present": 4,
+        "measured_semantic_benefit": null,
+        "human_review_status": "pending"
+      },
+      "real_comparisons": [
+        {
+          "question_id": "D07",
+          "run_id": "ace94e54-efb7-40cc-96a8-4ecd16d29e85",
+          "draft_id": "d45a7ba6-2125-4f62-939b-4e72351a2a57",
+          "context_id": "4f00e2b3-cc24-4280-9799-634a543e0686",
+          "assessment_id": "9465cd82-943d-4ae7-b94f-31fef8aa43b6",
+          "registry_snapshot_id": "2bcf9db3-31b9-49cd-a998-7a668205ac8d",
+          "registry_revision": 3,
+          "dense_passage_ids": [
+            "e348b935-af38-5139-ba87-faf9a10daeaa",
+            "517d0037-3d61-5e12-873c-ef55317e6300",
+            "ac853b36-9832-572f-97e5-153eb341407e",
+            "9f8f54ec-69a2-5c1d-81c9-50dae541e522",
+            "8f0a7faa-2a65-5ee8-86b9-69a4b279d80f",
+            "8d6346e7-e6c7-5102-a2ca-e314b62a9912",
+            "296c5434-3f16-5cfa-adac-d4304d39b180",
+            "a947032d-1336-5957-967d-39d151f968f9",
+            "333aeee7-fdb3-5d29-802f-3da10c47cb0a",
+            "ea4364e2-2ad8-5207-aa2d-16984206766e",
+            "480ce7c5-6b62-5a47-b853-325928e5e9dd",
+            "7d31d2ba-a23d-5ffe-bec5-8673ae1e7365",
+            "c1daa150-cd17-55ff-bfe2-a1c78d4e5ab2",
+            "32ec3e98-db11-5fcd-9b78-03b2faa16c7e",
+            "f87fa9b7-0f9a-56c0-970d-ccb79cf1c0f9",
+            "2064bcbf-ebde-585d-a8ff-971e53a541cf",
+            "67b8fb03-de31-5a95-823f-c58b55112b4b",
+            "fb754237-5c17-5103-99da-03e71133d4b8",
+            "388d931b-2f14-5131-acab-b66edad87ead",
+            "42301106-6bfc-53c3-845a-b8e0bb85a5b2",
+            "743dc087-55a0-583e-a607-581a15e6f1ad",
+            "a868154c-4673-5108-b135-c4d3f4c35fbd",
+            "c9ed34a1-b4bd-59d0-83e9-13f0b629a5a4",
+            "ef1b792e-4f1e-53e2-bf41-d93372175835",
+            "5e46aada-229b-5fe3-8820-d841c1290ae3",
+            "cba3076f-ed45-5bae-b2b6-ace9bfd693d7",
+            "3c354bc4-1519-5926-acfb-f9f6fb2c5aec",
+            "e45aca42-7d5e-5ea6-895b-ed3e42e84815",
+            "d4f6db01-e259-5ce5-baae-d9d5f33f4de7",
+            "6805b1a4-e19d-5788-86c2-11c08ca78316",
+            "00cb9cba-4c82-54da-9293-f6e8badb8e0a",
+            "84c6afa2-56fb-56d6-9c78-3ea84835ab52",
+            "d2da777f-7d45-53a9-bb99-9431062f1600",
+            "84252605-2274-5241-88a7-c1cdd80bb913",
+            "2dac93fd-290c-5950-8f8b-fa50c28882e4",
+            "523806e1-7814-5ca5-bb59-ddfe5ae5c66a",
+            "d537f775-02b1-52d8-918b-1d8f0188ff2f",
+            "d8b96f79-5592-53be-a8cd-1b14bcbee8bd",
+            "19f5948a-172c-55dc-a892-515fea50e0d6",
+            "2375f520-5274-584d-aa5b-d6af7d1bc36b"
+          ],
+          "sidecar_status": "not_assessed",
+          "sidecar_coverage": "not_assessable",
+          "graph_result_ids": [],
+          "independent_studies": null,
+          "unique_participants": null,
+          "measured_semantic_benefit": null,
+          "conclusion": "No human-reviewed independence or participant total established; real-paper graph benefit unmeasured.",
+          "human_review_status": "pending",
+          "raw_sha256": "c999d97cb7c3101bfa514a6013ebcc36655d3b39337a910a495e30f5fd091c66"
+        },
+        {
+          "question_id": "D08",
+          "run_id": "093cda1e-4c83-44f6-aa81-38baf49fc4ca",
+          "draft_id": "a77080a6-3485-4664-8924-867afe6c87ff",
+          "context_id": "93defb8a-a003-4d24-84cf-71ec9d3d3407",
+          "assessment_id": "d00e351b-cc75-4e57-865e-99e088f13b1e",
+          "registry_snapshot_id": "2bcf9db3-31b9-49cd-a998-7a668205ac8d",
+          "registry_revision": 3,
+          "dense_passage_ids": [
+            "517d0037-3d61-5e12-873c-ef55317e6300",
+            "296c5434-3f16-5cfa-adac-d4304d39b180",
+            "8d6346e7-e6c7-5102-a2ca-e314b62a9912",
+            "9f8f54ec-69a2-5c1d-81c9-50dae541e522",
+            "7d31d2ba-a23d-5ffe-bec5-8673ae1e7365",
+            "e348b935-af38-5139-ba87-faf9a10daeaa",
+            "2064bcbf-ebde-585d-a8ff-971e53a541cf",
+            "f87fa9b7-0f9a-56c0-970d-ccb79cf1c0f9",
+            "8f0a7faa-2a65-5ee8-86b9-69a4b279d80f",
+            "42301106-6bfc-53c3-845a-b8e0bb85a5b2",
+            "333aeee7-fdb3-5d29-802f-3da10c47cb0a",
+            "480ce7c5-6b62-5a47-b853-325928e5e9dd",
+            "e45aca42-7d5e-5ea6-895b-ed3e42e84815",
+            "32ec3e98-db11-5fcd-9b78-03b2faa16c7e",
+            "a947032d-1336-5957-967d-39d151f968f9",
+            "6805b1a4-e19d-5788-86c2-11c08ca78316",
+            "fb754237-5c17-5103-99da-03e71133d4b8",
+            "ac853b36-9832-572f-97e5-153eb341407e",
+            "00cb9cba-4c82-54da-9293-f6e8badb8e0a",
+            "388d931b-2f14-5131-acab-b66edad87ead",
+            "c1daa150-cd17-55ff-bfe2-a1c78d4e5ab2",
+            "743dc087-55a0-583e-a607-581a15e6f1ad",
+            "3c354bc4-1519-5926-acfb-f9f6fb2c5aec",
+            "c9ed34a1-b4bd-59d0-83e9-13f0b629a5a4",
+            "67b8fb03-de31-5a95-823f-c58b55112b4b",
+            "ea4364e2-2ad8-5207-aa2d-16984206766e",
+            "ef1b792e-4f1e-53e2-bf41-d93372175835",
+            "5e46aada-229b-5fe3-8820-d841c1290ae3",
+            "84252605-2274-5241-88a7-c1cdd80bb913",
+            "d2da777f-7d45-53a9-bb99-9431062f1600",
+            "d8b96f79-5592-53be-a8cd-1b14bcbee8bd",
+            "523806e1-7814-5ca5-bb59-ddfe5ae5c66a",
+            "a868154c-4673-5108-b135-c4d3f4c35fbd",
+            "d4f6db01-e259-5ce5-baae-d9d5f33f4de7",
+            "d537f775-02b1-52d8-918b-1d8f0188ff2f",
+            "2375f520-5274-584d-aa5b-d6af7d1bc36b",
+            "cba3076f-ed45-5bae-b2b6-ace9bfd693d7",
+            "84c6afa2-56fb-56d6-9c78-3ea84835ab52",
+            "b1391c7d-b1ec-57d8-91a3-f20c2b9ae96b",
+            "19f5948a-172c-55dc-a892-515fea50e0d6"
+          ],
+          "sidecar_status": "not_assessed",
+          "sidecar_coverage": "not_assessable",
+          "graph_result_ids": [],
+          "independent_studies": null,
+          "unique_participants": null,
+          "measured_semantic_benefit": null,
+          "conclusion": "No human-reviewed independence or participant total established; real-paper graph benefit unmeasured.",
+          "human_review_status": "pending",
+          "raw_sha256": "b9c62fba8e996dd0440f64219ca7df8f49f31dd6ecd8853618b2e411334764ba"
+        },
+        {
+          "question_id": "D10",
+          "run_id": "40330b8f-5287-4985-8922-6b561b5e3366",
+          "draft_id": "4e5fcedc-1b34-42e1-ad76-4d9fa376a707",
+          "context_id": "02891893-f0cf-4aa0-9d5a-3e3a1e7bc0b6",
+          "assessment_id": "c4ec2f8e-e00c-4608-9541-5468d0194f4d",
+          "registry_snapshot_id": "2bcf9db3-31b9-49cd-a998-7a668205ac8d",
+          "registry_revision": 3,
+          "dense_passage_ids": [
+            "32ec3e98-db11-5fcd-9b78-03b2faa16c7e",
+            "c9ed34a1-b4bd-59d0-83e9-13f0b629a5a4",
+            "e348b935-af38-5139-ba87-faf9a10daeaa",
+            "388d931b-2f14-5131-acab-b66edad87ead",
+            "333aeee7-fdb3-5d29-802f-3da10c47cb0a",
+            "2064bcbf-ebde-585d-a8ff-971e53a541cf",
+            "480ce7c5-6b62-5a47-b853-325928e5e9dd",
+            "296c5434-3f16-5cfa-adac-d4304d39b180",
+            "8d6346e7-e6c7-5102-a2ca-e314b62a9912",
+            "ac853b36-9832-572f-97e5-153eb341407e",
+            "d4f6db01-e259-5ce5-baae-d9d5f33f4de7",
+            "3c354bc4-1519-5926-acfb-f9f6fb2c5aec",
+            "743dc087-55a0-583e-a607-581a15e6f1ad",
+            "fb754237-5c17-5103-99da-03e71133d4b8",
+            "42301106-6bfc-53c3-845a-b8e0bb85a5b2",
+            "b1391c7d-b1ec-57d8-91a3-f20c2b9ae96b",
+            "a947032d-1336-5957-967d-39d151f968f9",
+            "9f8f54ec-69a2-5c1d-81c9-50dae541e522",
+            "517d0037-3d61-5e12-873c-ef55317e6300",
+            "5e46aada-229b-5fe3-8820-d841c1290ae3",
+            "ea4364e2-2ad8-5207-aa2d-16984206766e",
+            "7d31d2ba-a23d-5ffe-bec5-8673ae1e7365",
+            "ef1b792e-4f1e-53e2-bf41-d93372175835",
+            "f87fa9b7-0f9a-56c0-970d-ccb79cf1c0f9",
+            "8f0a7faa-2a65-5ee8-86b9-69a4b279d80f",
+            "67b8fb03-de31-5a95-823f-c58b55112b4b",
+            "cba3076f-ed45-5bae-b2b6-ace9bfd693d7",
+            "231a4670-8fe0-5189-b577-a5d611200647",
+            "2dac93fd-290c-5950-8f8b-fa50c28882e4",
+            "248645f9-3134-5d68-94f4-6d62e48a9cd5",
+            "00cb9cba-4c82-54da-9293-f6e8badb8e0a",
+            "84252605-2274-5241-88a7-c1cdd80bb913",
+            "d8b96f79-5592-53be-a8cd-1b14bcbee8bd",
+            "6805b1a4-e19d-5788-86c2-11c08ca78316",
+            "84c6afa2-56fb-56d6-9c78-3ea84835ab52",
+            "c1daa150-cd17-55ff-bfe2-a1c78d4e5ab2",
+            "bede99f6-0a81-50a0-a922-e1f00e05ad97",
+            "19f5948a-172c-55dc-a892-515fea50e0d6",
+            "a868154c-4673-5108-b135-c4d3f4c35fbd",
+            "523806e1-7814-5ca5-bb59-ddfe5ae5c66a"
+          ],
+          "sidecar_status": "not_assessed",
+          "sidecar_coverage": "not_assessable",
+          "graph_result_ids": [],
+          "independent_studies": null,
+          "unique_participants": null,
+          "measured_semantic_benefit": null,
+          "conclusion": "No human-reviewed independence or participant total established; real-paper graph benefit unmeasured.",
+          "human_review_status": "pending",
+          "raw_sha256": "c1476754efd53e78ea009a56c4295159c1e6829e36c8bce757eb4711e393ad27"
+        }
+      ],
+      "synthetic_diagnostics": [
+        {
+          "name": "multiple_analyses",
+          "label": "synthetic_fixture_relationship_diagnostic",
+          "baseline": "source_assertions_without_traversal_not_vector_retrieval",
+          "assessment_id": "5841bd29-b6ae-43a3-8d7c-22a547629801",
+          "result_id": "66dd1436-2117-412e-9d0e-4010934cf413",
+          "historical_result_id": "ae9f08ad-ebb5-4eee-aa81-fde96750a1cd",
+          "template": "shared_resource",
+          "root_ids": [
+            "ef0e8911-7499-452a-98e5-9d5cdf4dda8f"
+          ],
+          "state": "ready",
+          "truncated": false,
+          "node_count": 7,
+          "edge_count": 6,
+          "relationships": [
+            {
+              "type": "FROM_RESOURCE",
+              "relation": null
+            },
+            {
+              "type": "USES",
+              "relation": null
+            },
+            {
+              "type": "FROM_RESOURCE",
+              "relation": null
+            },
+            {
+              "type": "USES",
+              "relation": null
+            },
+            {
+              "type": "FROM_RESOURCE",
+              "relation": null
+            },
+            {
+              "type": "USES",
+              "relation": null
+            }
+          ],
+          "raw_sha256": "150ee7c79ab67798bdfd32a84b29e8d8395629bbf8ecf0d4651b1ef78275138f",
+          "independent_studies": null,
+          "unique_participants": null,
+          "safe_to_sum": false,
+          "measured_semantic_benefit": null
+        },
+        {
+          "name": "subset_overlap",
+          "label": "synthetic_fixture_relationship_diagnostic",
+          "baseline": "source_assertions_without_traversal_not_vector_retrieval",
+          "assessment_id": "26f9d397-68fe-428f-a81c-e5e260c6d437",
+          "result_id": "b284d1cf-2a57-42c0-9d94-7a12e543f2b8",
+          "historical_result_id": "96eba31c-20d9-4f88-8aaa-d309b3983520",
+          "template": "overlap",
+          "root_ids": [
+            "60483d6f-1c3a-41da-9056-fff2e44cc649",
+            "fc0bc3be-b3ef-459c-87a9-6272c48e1737"
+          ],
+          "state": "ready",
+          "truncated": false,
+          "node_count": 2,
+          "edge_count": 1,
+          "relationships": [
+            {
+              "type": "OVERLAP_ASSERTION",
+              "relation": "subset"
+            }
+          ],
+          "raw_sha256": "909882312b5da20a344c344df793f2e3671be3f8ee75756d5b3946dbbe8759d5",
+          "independent_studies": null,
+          "unique_participants": null,
+          "safe_to_sum": false,
+          "measured_semantic_benefit": null
+        },
+        {
+          "name": "unknown_overlap",
+          "label": "synthetic_fixture_relationship_diagnostic",
+          "baseline": "source_assertions_without_traversal_not_vector_retrieval",
+          "assessment_id": "dde8b16a-5888-4108-a0d8-0de093178d00",
+          "result_id": "46438276-a791-4174-842f-92f639021060",
+          "historical_result_id": "cf2f6c69-7e5d-49bc-95e8-8b36de194e77",
+          "template": "overlap",
+          "root_ids": [
+            "5c370057-35b3-4245-888e-e90f2984212f",
+            "f15eefaf-49f8-4c30-ac35-b68362a4f806"
+          ],
+          "state": "ready",
+          "truncated": false,
+          "node_count": 2,
+          "edge_count": 0,
+          "relationships": [],
+          "raw_sha256": "46cf083c262096f66256ffbaaa103a9ab7675d191e9ee0d770940d91dd2c8d10",
+          "independent_studies": null,
+          "unique_participants": null,
+          "safe_to_sum": false,
+          "measured_semantic_benefit": null
+        },
+        {
+          "name": "meta_membership",
+          "label": "synthetic_fixture_relationship_diagnostic",
+          "baseline": "source_assertions_without_traversal_not_vector_retrieval",
+          "assessment_id": "0a3af82e-5e4d-47d6-b47e-6d70cfcb233c",
+          "result_id": "b9a64d24-0ae0-4d55-83c5-3028137f4588",
+          "historical_result_id": "75b6a9f3-a4b3-4386-b262-45a508b9c07b",
+          "template": "meta_membership",
+          "root_ids": [
+            "4ff494db-2df1-479e-823d-36eacc444349"
+          ],
+          "state": "ready",
+          "truncated": false,
+          "node_count": 3,
+          "edge_count": 2,
+          "relationships": [
+            {
+              "type": "INCLUDES_ANALYSIS",
+              "relation": null
+            },
+            {
+              "type": "INCLUDES_ANALYSIS",
+              "relation": null
+            }
+          ],
+          "raw_sha256": "0b236fad6700896ff37011a6987575705c7f277c7ddd30676cc97c3b41b2a214",
+          "independent_studies": null,
+          "unique_participants": null,
+          "safe_to_sum": false,
+          "measured_semantic_benefit": null
+        }
+      ],
+      "interpretation": "Real sidecars remain not_assessed/not_assessable with null counts and unmeasured semantic benefit. Synthetic fixtures test relationships, not real scientific accuracy or vector-retrieval improvement.",
+      "first_attempt": {
+        "status": "failed_before_post",
+        "exit_code": 1,
+        "failure": "Four hardcoded synthetic graph result IDs were mistaken for assessment IDs. Correct assessment IDs are recorded in the historical fixture result.assessment_id fields.",
+        "post_occurred": false
+      },
+      "recovery": "Exact immutable historical result and actual assessment IDs bound with template/roots, current canonical preflight and saved-result readback; no substitute fixtures.",
+      "readonly_preflight": {
+        "id_proof": ".local/m13-graph-id-preflight.json",
+        "id_proof_sha256": "da7d2b437a65da71cddd0d2d8a7f8d6154e6ba5a6bf5d9e5eb4a330b2d037d15",
+        "fresh_final_proof": ".local/m13-graph-final-preflight.json",
+        "fresh_final_proof_sha256": "35dabca15cd359e6d369e97ab89fe32c22d392b8ee5072efb830903e1a92369c",
+        "status": "passed",
+        "mutations": 0
+      },
+      "replay_binding_fix": "Own-question real comparisons recomputed; all synthetic preflight/request/receipt/raw/result/readback identities and assertions verified; required full set enforced."
+    },
+    "latency": {
+      "scope": "Actual retrieval/context diagnostic requests and actual workflow worker duration; populations remain separate.",
+      "concurrency": 1,
+      "minimum_percentile_n": 30,
+      "groups": [
+        {
+          "config_id": "baseline",
+          "pipeline": "search",
+          "population": "all",
+          "n": 30,
+          "required": 30,
+          "complete": true,
+          "exploratory": false,
+          "p50_ms": 2658.066499483539,
+          "p95_ms": 3328.7258339696564,
+          "exploratory_median_ms": null,
+          "min_ms": 124.96883299900219,
+          "max_ms": 4190.987332956865
+        },
+        {
+          "config_id": "baseline",
+          "pipeline": "search",
+          "population": "both_cached",
+          "n": 2,
+          "required": null,
+          "complete": null,
+          "exploratory": true,
+          "p50_ms": null,
+          "p95_ms": null,
+          "exploratory_median_ms": 128.187562484527,
+          "min_ms": 124.96883299900219,
+          "max_ms": 131.40629197005183
+        },
+        {
+          "config_id": "baseline",
+          "pipeline": "search",
+          "population": "neither_cached",
+          "n": 28,
+          "required": null,
+          "complete": null,
+          "exploratory": true,
+          "p50_ms": null,
+          "p95_ms": null,
+          "exploratory_median_ms": 2690.2399789833,
+          "min_ms": 1177.271542022936,
+          "max_ms": 4190.987332956865
+        },
+        {
+          "config_id": "baseline",
+          "pipeline": "search",
+          "population": "mixed_cache",
+          "n": 0,
+          "required": null,
+          "complete": null,
+          "exploratory": true,
+          "p50_ms": null,
+          "p95_ms": null,
+          "exploratory_median_ms": null,
+          "min_ms": null,
+          "max_ms": null
+        },
+        {
+          "config_id": "baseline",
+          "pipeline": "search",
+          "population": "empty_scope",
+          "n": 2,
+          "required": null,
+          "complete": null,
+          "exploratory": true,
+          "p50_ms": null,
+          "p95_ms": null,
+          "exploratory_median_ms": 1251.4687500079162,
+          "min_ms": 1177.271542022936,
+          "max_ms": 1325.6659579928964
+        },
+        {
+          "config_id": "baseline",
+          "pipeline": "search",
+          "population": "nonempty_scope",
+          "n": 28,
+          "required": null,
+          "complete": null,
+          "exploratory": true,
+          "p50_ms": null,
+          "p95_ms": null,
+          "exploratory_median_ms": 2690.2399789833,
+          "min_ms": 124.96883299900219,
+          "max_ms": 4190.987332956865
+        },
+        {
+          "config_id": "baseline",
+          "pipeline": "context",
+          "population": "all",
+          "n": 30,
+          "required": 30,
+          "complete": true,
+          "exploratory": false,
+          "p50_ms": 1979.504896036815,
+          "p95_ms": 2322.56800000323,
+          "exploratory_median_ms": null,
+          "min_ms": 259.92325000697747,
+          "max_ms": 2400.36233299179
+        },
+        {
+          "config_id": "baseline",
+          "pipeline": "context",
+          "population": "both_cached",
+          "n": 2,
+          "required": null,
+          "complete": null,
+          "exploratory": true,
+          "p50_ms": null,
+          "p95_ms": null,
+          "exploratory_median_ms": 260.58416700107045,
+          "min_ms": 259.92325000697747,
+          "max_ms": 261.24508399516344
+        },
+        {
+          "config_id": "baseline",
+          "pipeline": "context",
+          "population": "neither_cached",
+          "n": 28,
+          "required": null,
+          "complete": null,
+          "exploratory": true,
+          "p50_ms": null,
+          "p95_ms": null,
+          "exploratory_median_ms": 1989.2774795298465,
+          "min_ms": 1216.4441659697331,
+          "max_ms": 2400.36233299179
+        },
+        {
+          "config_id": "baseline",
+          "pipeline": "context",
+          "population": "mixed_cache",
+          "n": 0,
+          "required": null,
+          "complete": null,
+          "exploratory": true,
+          "p50_ms": null,
+          "p95_ms": null,
+          "exploratory_median_ms": null,
+          "min_ms": null,
+          "max_ms": null
+        },
+        {
+          "config_id": "baseline",
+          "pipeline": "context",
+          "population": "empty_scope",
+          "n": 2,
+          "required": null,
+          "complete": null,
+          "exploratory": true,
+          "p50_ms": null,
+          "p95_ms": null,
+          "exploratory_median_ms": 1305.763187003322,
+          "min_ms": 1216.4441659697331,
+          "max_ms": 1395.0822080369107
+        },
+        {
+          "config_id": "baseline",
+          "pipeline": "context",
+          "population": "nonempty_scope",
+          "n": 28,
+          "required": null,
+          "complete": null,
+          "exploratory": true,
+          "p50_ms": null,
+          "p95_ms": null,
+          "exploratory_median_ms": 1989.2774795298465,
+          "min_ms": 259.92325000697747,
+          "max_ms": 2400.36233299179
+        },
+        {
+          "config_id": "baseline",
+          "pipeline": "retrieval_context",
+          "population": "all",
+          "n": 30,
+          "required": 30,
+          "complete": true,
+          "exploratory": false,
+          "p50_ms": 4791.663207986858,
+          "p95_ms": 5433.0093750031665,
+          "exploratory_median_ms": null,
+          "min_ms": 453.6530419718474,
+          "max_ms": 6367.039540957194
+        },
+        {
+          "config_id": "baseline",
+          "pipeline": "retrieval_context",
+          "population": "both_cached",
+          "n": 2,
+          "required": null,
+          "complete": null,
+          "exploratory": true,
+          "p50_ms": null,
+          "p95_ms": null,
+          "exploratory_median_ms": 455.87981297285296,
+          "min_ms": 453.6530419718474,
+          "max_ms": 458.1065839738585
+        },
+        {
+          "config_id": "baseline",
+          "pipeline": "retrieval_context",
+          "population": "neither_cached",
+          "n": 28,
+          "required": null,
+          "complete": null,
+          "exploratory": true,
+          "p50_ms": null,
+          "p95_ms": null,
+          "exploratory_median_ms": 4809.331457974622,
+          "min_ms": 2447.659333993215,
+          "max_ms": 6367.039540957194
+        },
+        {
+          "config_id": "baseline",
+          "pipeline": "retrieval_context",
+          "population": "mixed_cache",
+          "n": 0,
+          "required": null,
+          "complete": null,
+          "exploratory": true,
+          "p50_ms": null,
+          "p95_ms": null,
+          "exploratory_median_ms": null,
+          "min_ms": null,
+          "max_ms": null
+        },
+        {
+          "config_id": "baseline",
+          "pipeline": "retrieval_context",
+          "population": "empty_scope",
+          "n": 2,
+          "required": null,
+          "complete": null,
+          "exploratory": true,
+          "p50_ms": null,
+          "p95_ms": null,
+          "exploratory_median_ms": 2668.6138959776144,
+          "min_ms": 2447.659333993215,
+          "max_ms": 2889.568457962014
+        },
+        {
+          "config_id": "baseline",
+          "pipeline": "retrieval_context",
+          "population": "nonempty_scope",
+          "n": 28,
+          "required": null,
+          "complete": null,
+          "exploratory": true,
+          "p50_ms": null,
+          "p95_ms": null,
+          "exploratory_median_ms": 4809.331457974622,
+          "min_ms": 453.6530419718474,
+          "max_ms": 6367.039540957194
+        },
+        {
+          "config_id": "alternative",
+          "pipeline": "search",
+          "population": "all",
+          "n": 30,
+          "required": 30,
+          "complete": true,
+          "exploratory": false,
+          "p50_ms": 2328.1262080126908,
+          "p95_ms": 2771.436875045765,
+          "exploratory_median_ms": null,
+          "min_ms": 1160.8603329514153,
+          "max_ms": 3201.418165990617
+        },
+        {
+          "config_id": "alternative",
+          "pipeline": "search",
+          "population": "both_cached",
+          "n": 0,
+          "required": null,
+          "complete": null,
+          "exploratory": true,
+          "p50_ms": null,
+          "p95_ms": null,
+          "exploratory_median_ms": null,
+          "min_ms": null,
+          "max_ms": null
+        },
+        {
+          "config_id": "alternative",
+          "pipeline": "search",
+          "population": "neither_cached",
+          "n": 30,
+          "required": null,
+          "complete": null,
+          "exploratory": false,
+          "p50_ms": 2328.1262080126908,
+          "p95_ms": 2771.436875045765,
+          "exploratory_median_ms": null,
+          "min_ms": 1160.8603329514153,
+          "max_ms": 3201.418165990617
+        },
+        {
+          "config_id": "alternative",
+          "pipeline": "search",
+          "population": "mixed_cache",
+          "n": 0,
+          "required": null,
+          "complete": null,
+          "exploratory": true,
+          "p50_ms": null,
+          "p95_ms": null,
+          "exploratory_median_ms": null,
+          "min_ms": null,
+          "max_ms": null
+        },
+        {
+          "config_id": "alternative",
+          "pipeline": "search",
+          "population": "empty_scope",
+          "n": 2,
+          "required": null,
+          "complete": null,
+          "exploratory": true,
+          "p50_ms": null,
+          "p95_ms": null,
+          "exploratory_median_ms": 1200.889499974437,
+          "min_ms": 1160.8603329514153,
+          "max_ms": 1240.9186669974588
+        },
+        {
+          "config_id": "alternative",
+          "pipeline": "search",
+          "population": "nonempty_scope",
+          "n": 28,
+          "required": null,
+          "complete": null,
+          "exploratory": true,
+          "p50_ms": null,
+          "p95_ms": null,
+          "exploratory_median_ms": 2334.331521007698,
+          "min_ms": 2113.6196249863133,
+          "max_ms": 3201.418165990617
+        },
+        {
+          "config_id": "alternative",
+          "pipeline": "context",
+          "population": "all",
+          "n": 30,
+          "required": 30,
+          "complete": true,
+          "exploratory": false,
+          "p50_ms": 1881.1355415091384,
+          "p95_ms": 2287.6614999840967,
+          "exploratory_median_ms": null,
+          "min_ms": 1377.4173749843612,
+          "max_ms": 2508.421125006862
+        },
+        {
+          "config_id": "alternative",
+          "pipeline": "context",
+          "population": "both_cached",
+          "n": 0,
+          "required": null,
+          "complete": null,
+          "exploratory": true,
+          "p50_ms": null,
+          "p95_ms": null,
+          "exploratory_median_ms": null,
+          "min_ms": null,
+          "max_ms": null
+        },
+        {
+          "config_id": "alternative",
+          "pipeline": "context",
+          "population": "neither_cached",
+          "n": 30,
+          "required": null,
+          "complete": null,
+          "exploratory": false,
+          "p50_ms": 1881.1355415091384,
+          "p95_ms": 2287.6614999840967,
+          "exploratory_median_ms": null,
+          "min_ms": 1377.4173749843612,
+          "max_ms": 2508.421125006862
+        },
+        {
+          "config_id": "alternative",
+          "pipeline": "context",
+          "population": "mixed_cache",
+          "n": 0,
+          "required": null,
+          "complete": null,
+          "exploratory": true,
+          "p50_ms": null,
+          "p95_ms": null,
+          "exploratory_median_ms": null,
+          "min_ms": null,
+          "max_ms": null
+        },
+        {
+          "config_id": "alternative",
+          "pipeline": "context",
+          "population": "empty_scope",
+          "n": 2,
+          "required": null,
+          "complete": null,
+          "exploratory": true,
+          "p50_ms": null,
+          "p95_ms": null,
+          "exploratory_median_ms": 1401.220478990581,
+          "min_ms": 1377.4173749843612,
+          "max_ms": 1425.0235829968005
+        },
+        {
+          "config_id": "alternative",
+          "pipeline": "context",
+          "population": "nonempty_scope",
+          "n": 28,
+          "required": null,
+          "complete": null,
+          "exploratory": true,
+          "p50_ms": null,
+          "p95_ms": null,
+          "exploratory_median_ms": 1902.3444584745448,
+          "min_ms": 1655.6792909977958,
+          "max_ms": 2508.421125006862
+        },
+        {
+          "config_id": "alternative",
+          "pipeline": "retrieval_context",
+          "population": "all",
+          "n": 30,
+          "required": 30,
+          "complete": true,
+          "exploratory": false,
+          "p50_ms": 4327.122457994847,
+          "p95_ms": 5211.087915988173,
+          "exploratory_median_ms": null,
+          "min_ms": 2672.047875006683,
+          "max_ms": 5322.420791024342
+        },
+        {
+          "config_id": "alternative",
+          "pipeline": "retrieval_context",
+          "population": "both_cached",
+          "n": 0,
+          "required": null,
+          "complete": null,
+          "exploratory": true,
+          "p50_ms": null,
+          "p95_ms": null,
+          "exploratory_median_ms": null,
+          "min_ms": null,
+          "max_ms": null
+        },
+        {
+          "config_id": "alternative",
+          "pipeline": "retrieval_context",
+          "population": "neither_cached",
+          "n": 30,
+          "required": null,
+          "complete": null,
+          "exploratory": false,
+          "p50_ms": 4327.122457994847,
+          "p95_ms": 5211.087915988173,
+          "exploratory_median_ms": null,
+          "min_ms": 2672.047875006683,
+          "max_ms": 5322.420791024342
+        },
+        {
+          "config_id": "alternative",
+          "pipeline": "retrieval_context",
+          "population": "mixed_cache",
+          "n": 0,
+          "required": null,
+          "complete": null,
+          "exploratory": true,
+          "p50_ms": null,
+          "p95_ms": null,
+          "exploratory_median_ms": null,
+          "min_ms": null,
+          "max_ms": null
+        },
+        {
+          "config_id": "alternative",
+          "pipeline": "retrieval_context",
+          "population": "empty_scope",
+          "n": 2,
+          "required": null,
+          "complete": null,
+          "exploratory": true,
+          "p50_ms": null,
+          "p95_ms": null,
+          "exploratory_median_ms": 2712.00420850073,
+          "min_ms": 2672.047875006683,
+          "max_ms": 2751.9605419947766
+        },
+        {
+          "config_id": "alternative",
+          "pipeline": "retrieval_context",
+          "population": "nonempty_scope",
+          "n": 28,
+          "required": null,
+          "complete": null,
+          "exploratory": true,
+          "p50_ms": null,
+          "p95_ms": null,
+          "exploratory_median_ms": 4355.62099996605,
+          "min_ms": 3921.878958004527,
+          "max_ms": 5322.420791024342
+        },
+        {
+          "config_id": "baseline",
+          "pipeline": "workflow",
+          "population": "terminal_completed",
+          "n": 31,
+          "required": 32,
+          "complete": false,
+          "exploratory": false,
+          "p50_ms": 14327.99691701075,
+          "p95_ms": 25251.28437503008,
+          "exploratory_median_ms": null,
+          "min_ms": 5089.807166950777,
+          "max_ms": 25894.79108399246
+        },
+        {
+          "config_id": "baseline",
+          "pipeline": "workflow",
+          "population": "first_pass",
+          "n": 29,
+          "required": 30,
+          "complete": false,
+          "exploratory": true,
+          "p50_ms": null,
+          "p95_ms": null,
+          "exploratory_median_ms": 14327.99691701075,
+          "min_ms": 5089.807166950777,
+          "max_ms": 25894.79108399246
+        },
+        {
+          "config_id": "baseline",
+          "pipeline": "workflow",
+          "population": "development_repetitions",
+          "n": 2,
+          "required": 2,
+          "complete": true,
+          "exploratory": true,
+          "p50_ms": null,
+          "p95_ms": null,
+          "exploratory_median_ms": 11882.609646039782,
+          "min_ms": 8686.780583055224,
+          "max_ms": 15078.43870902434
+        },
+        {
+          "config_id": "baseline",
+          "pipeline": "workflow",
+          "population": "supported_answer",
+          "n": 8,
+          "required": null,
+          "complete": null,
+          "exploratory": true,
+          "p50_ms": null,
+          "p95_ms": null,
+          "exploratory_median_ms": 15180.918666475918,
+          "min_ms": 14220.4102089745,
+          "max_ms": 23605.36237497581
+        },
+        {
+          "config_id": "baseline",
+          "pipeline": "workflow",
+          "population": "partial_answer",
+          "n": 5,
+          "required": null,
+          "complete": null,
+          "exploratory": true,
+          "p50_ms": null,
+          "p95_ms": null,
+          "exploratory_median_ms": 22117.494750011247,
+          "min_ms": 18404.090791998897,
+          "max_ms": 25894.79108399246
+        },
+        {
+          "config_id": "baseline",
+          "pipeline": "workflow",
+          "population": "insufficient_answer",
+          "n": 18,
+          "required": null,
+          "complete": null,
+          "exploratory": true,
+          "p50_ms": null,
+          "p95_ms": null,
+          "exploratory_median_ms": 11748.537437495543,
+          "min_ms": 5089.807166950777,
+          "max_ms": 25251.28437503008
+        },
+        {
+          "config_id": "baseline",
+          "pipeline": "workflow",
+          "population": "both_retrieval_context_cached",
+          "n": 31,
+          "required": null,
+          "complete": null,
+          "exploratory": false,
+          "p50_ms": 14327.99691701075,
+          "p95_ms": 25251.28437503008,
+          "exploratory_median_ms": null,
+          "min_ms": 5089.807166950777,
+          "max_ms": 25894.79108399246
+        }
+      ],
+      "cache_note": "Cache populations refer to durable search/context-result caching. Query embeddings may be reused even when search_cached is false. Each all-case arm includes two empty scopes. The alternative neither_cached group has the same 30 observations as its all group.",
+      "warm_data_gate": "Not established: serial diagnostic retrieval p95 exceeds 3 s; conditional mixed-completion workflow percentile does not establish first-pass useful-answer gate.",
+      "workflow_note": "Terminal-completed n=31/32, p50 14.328 s and p95 25.251 s conditional on completion, includes both dev repetitions, empty scopes and mixed statuses, all retrieval/context cached. First pass n=29/30 has no percentile; H08 failure excluded only from completed-latency distributions, retained in failures. Smaller status/repeat groups exploratory."
+    },
+    "cost": {
+      "recorded_estimate_usd": 0.35416556,
+      "new_cost_usd": 0.29015248,
+      "uncertain_reserved_usd": 0.0,
+      "read_units": 54.0,
+      "write_units": 0.0,
+      "embedding_calls": 26,
+      "rerank_calls": 54,
+      "cost_status": "partial",
+      "unknown_components": [
+        "Pinecone read/write/storage dollar amounts"
+      ],
+      "scope": "All 92 recorded retrieval/workflow observations, including failed H08; unpriced infrastructure excluded and explicitly unknown.",
+      "generation_calls": 89,
+      "initial_shared_budget": {
+        "total_usd": 0.006105,
+        "active_reviews": 0,
+        "utc_day": "2026-11-04"
+      },
+      "final_shared_budget": {
+        "total_usd": 0.29625747999999996,
+        "active_reviews": 0,
+        "utc_day": "2026-11-04"
+      },
+      "retrieval_only": {
+        "recorded_estimate_usd": 0.11201136,
+        "new_cost_usd": 0.10801048,
+        "uncertain_reserved_usd": 0,
+        "read_units": 54,
+        "write_units": 0,
+        "embedding_calls": 26,
+        "rerank_calls": 54,
+        "scope": "Completed 60 retrieval/context rows only; generation and infrastructure charges excluded.",
+        "cost_status": "partial",
+        "unknown_components": [
+          "Pinecone read/write/storage dollar amounts"
+        ],
+        "units_note": "Reported read/write units do not prove absence of billable infrastructure or index operations."
+      },
+      "generation_only": {
+        "cases": 32,
+        "recorded_estimate_usd": 0.2421542,
+        "new_cost_usd": 0.182142,
+        "uncertain_reserved_usd": 0,
+        "generation_calls": 89
+      },
+      "first_pass_generation": {
+        "cases": 30,
+        "recorded_estimate_usd": 0.23073211,
+        "new_cost_usd": 0.17472075,
+        "generation_calls": 85
+      },
+      "development_repeats": {
+        "cases": 2,
+        "recorded_estimate_usd": 0.01142209,
+        "new_cost_usd": 0.00742125,
+        "generation_calls": 4
+      },
+      "units_note": "Reported units are not dollar invoices; zero reported writes or cached embedding charges do not imply free indexing/storage/graph infrastructure."
+    },
+    "deterministic_replay": {
+      "status": "passed",
+      "observed_by": "root",
+      "deterministic_replays": 2,
+      "saved_reviewed_copy_readback": "passed_same_scores",
+      "graph": {
+        "status": "verified_complete",
+        "real_required": 3,
+        "real_present": 3,
+        "synthetic_required": 4,
+        "synthetic_present": 4,
+        "measured_semantic_benefit": null,
+        "human_review_status": "pending"
+      },
+      "original_report_unchanged": true,
+      "semantic_merge": "Only exact independent review semantic fields applied to separate copy after case/run/raw/status binding; raw responses and operations unchanged.",
+      "private_prerequisites_required": true,
+      "fresh_clone_reproduction_available": false
+    }
+  },
+  "checks": {
+    "root_current_pure": {
+      "status": "passed",
+      "passed": 112,
+      "warnings": 13,
+      "seconds": 0.73,
+      "exit_code": 0,
+      "log": ".local/m13-current-pure-proof.log",
+      "observed_by": "root"
+    },
+    "independent_core_runner": {
+      "status": "passed",
+      "passed": 112,
+      "core_tests": 61,
+      "runner_tests": 51,
+      "warnings": 13,
+      "seconds": 0.58,
+      "exit_code": 0,
+      "log": ".local/m13-runner-review-final.log",
+      "observed_by": "independent reviewer"
+    },
+    "targeted_indexing_affected": {
+      "status": "passed",
+      "passed": 359,
+      "new_targeted_cases": 20,
+      "warnings": 13,
+      "seconds": 64.22,
+      "exit_code": 0,
+      "log": ".local/m13-targeted-affected.log",
+      "observed_by": "implementing agent; output inspected by independent reviewer"
+    },
+    "adversarial_affected": {
+      "status": "passed",
+      "passed": 115,
+      "named_cases": 2,
+      "warnings": 13,
+      "seconds": 369.52,
+      "exit_code": 0,
+      "log": ".local/m13-adversarial-affected.log",
+      "observed_by": "implementing agent"
+    },
+    "independent_metric_oracle": {
+      "status": "passed",
+      "synthetic_cases": 300,
+      "method": "Brute-force one-chunk/one-gold matching and integer-point interval coverage",
+      "observed_by": "independent core reviewer"
+    },
+    "first_full_backend": {
+      "status": "failed",
+      "passed": 1847,
+      "failed": 1,
+      "warnings": 13,
+      "seconds": 613.55,
+      "exit_code": 1,
+      "log": ".local/m13-backend-integrated.log",
+      "observed_by": "root",
+      "failure": "Earlier-collected settled-cost fixture omitted canonical estimated cost fields while runner fixes were underway. Current fixture preserves the zero-uncertainty expectation and passes; the original failed run remains failed evidence."
+    },
+    "final_full_backend": {
+      "status": "passed",
+      "passed": 1857,
+      "failed": 0,
+      "warnings": 13,
+      "seconds": 598.78,
+      "exit_code": 0,
+      "log": ".local/m13-backend-final.log",
+      "observed_by": "root",
+      "scope": "Full baseline before later proxy/H08/graph helper corrections; production, core evaluator and adversarial implementation unchanged. Final affected helper suite separately passed 611 checks. This is not a full run against final helper bytes."
+    },
+    "web": {
+      "status": "passed",
+      "passed": 287,
+      "failed": 0,
+      "skipped": 0,
+      "typecheck": "passed",
+      "production_build": "passed",
+      "test_log": ".local/m13-web-tests.log",
+      "typecheck_log": ".local/m13-web-typecheck.log",
+      "build_log": ".local/m13-web-build.log",
+      "observed_by": "root"
+    },
+    "http": {
+      "status": "passed",
+      "routes": {
+        "/library": 200,
+        "/question": 200,
+        "/evidence": 200,
+        "/brief": 200,
+        "/diagnostics": 200,
+        "/api/ready": 200
+      },
+      "report": ".local/m13-runtime-http.json",
+      "observed_by": "root",
+      "scope": "HTTP availability only; not native UI or fresh-user testing"
+    },
+    "counting_note": "Focused, affected and repeated test counts are overlapping evidence, not additive unique-test totals.",
+    "preparation_fix_root": {
+      "status": "passed",
+      "passed": 115,
+      "warnings": 13,
+      "seconds": 0.66,
+      "exit_code": 0,
+      "log": ".local/m13-proxy-fix-root-proof.log",
+      "observed_by": "root"
+    },
+    "preparation_fix_independent": {
+      "status": "passed",
+      "passed": 115,
+      "runner_tests": 54,
+      "core_tests": 61,
+      "warnings": 13,
+      "seconds": 0.62,
+      "exit_code": 0,
+      "log": ".local/m13-runner-proxy-review-final2.log",
+      "observed_by": "independent reviewer"
+    },
+    "h08_recorder_independent": {
+      "status": "passed",
+      "passed": 372,
+      "warnings": 13,
+      "seconds": 1.04,
+      "exit_code": 0,
+      "observed_by": "independent reviewer",
+      "review": ".superpowers/sdd/2026-11-04-m13/h08-recorder-review.md",
+      "scope": "Pure affected tests and SELECT-only in-memory replay of the saved actual H08 audit; no live retry."
+    },
+    "h08_fresh_readonly_parity": {
+      "status": "passed",
+      "report": ".local/m13-h08-runtime-proof.json",
+      "report_sha256": "76c34c22d630a0fa513464c2f804a330b30925629705f40e8f2e60ae3a04ef0b",
+      "captured_at": "2026-11-04T18:01:46.156226+00:00",
+      "mutations": 0,
+      "provider_calls": 0,
+      "observed_by": "root; report inspected"
+    },
+    "final_affected_helpers_root": {
+      "status": "passed",
+      "passed": 611,
+      "warnings": 13,
+      "seconds": 1.21,
+      "exit_code": 0,
+      "log": ".local/m13-final-affected-root.log",
+      "observed_by": "root",
+      "scope": "Final affected M13/M11/M10 pure helper checks after proxy/H08/graph corrections."
+    },
+    "graph_recorder_independent": {
+      "status": "passed",
+      "passed": 410,
+      "warnings": 13,
+      "seconds": 1.17,
+      "exit_code": 0,
+      "review": ".superpowers/sdd/2026-11-04-m13/final-review.md",
+      "observed_by": "independent reviewer",
+      "scope": "M13 runner/evaluator, M11 live and M10 smoke; implementation matches final reviewed hash, predates last test-only additions; saved actual preflight replay and forged graph rejection checked."
+    },
+    "final_source_and_unrelated_state": {
+      "status": "passed",
+      "report": ".local/m13-final-source-proof.json",
+      "sha256": "97358d2c6e13044259a4c154701ec74731b2d502ae403b2e8ee8d68ba9263d9d",
+      "source_spans": 85,
+      "original_and_parsed_artifacts_unchanged": true,
+      "unrelated_index_state_unchanged": true,
+      "freeze_and_evaluator_unchanged_from": "774619c",
+      "observed_by": "root"
+    },
+    "final_cli_replay": {
+      "status": "passed",
+      "exit_code": 0,
+      "output": ".local/m13-replay-final.json",
+      "equals_public_scores": true,
+      "observed_by": "root"
+    },
+    "final_affected_helpers_independent": {
+      "status": "passed",
+      "passed": 611,
+      "warnings": 13,
+      "seconds": 1.29,
+      "exit_code": 0,
+      "observed_by": "independent final reviewer",
+      "review": ".superpowers/sdd/2026-11-04-m13/final-review.md",
+      "scope": "Final M13 runner/core, M11 live/smoke and M10 smoke checks; supplements earlier 410-pass pre-test-addition run."
+    }
+  },
+  "historical_readonly_compatibility": {
+    "status": "passed",
+    "report": ".local/m13-readonly-wire-proof.json",
+    "report_sha256": "438f45af321bcaa19b2206d2532b41cc6dce22c51b7750b0e1163ee96388e1d0",
+    "source_spans": 85,
+    "baseline_chunks": 46,
+    "prior_run_id": "d7a442ab-8b64-4b91-ba93-fa5df6f4636f",
+    "prior_question": "D11",
+    "historical_rank_counts": {
+      "lexical": 5,
+      "dense": 40,
+      "rrf": 40,
+      "rerank": 10
+    },
+    "new_provider_actions": 0,
+    "new_benchmark_observations": 0,
+    "verification": "Root actual read-only HTTP/SQL and original-artifact proof, independently replayed offline by runner reviewer."
+  },
+  "review": {
+    "components": "closed_through_graph_recorder_rereview",
+    "whole_milestone": "closed_agent_review",
+    "reports": [
+      ".superpowers/sdd/2026-11-04-m13/core-dataset-review.md",
+      ".superpowers/sdd/2026-11-04-m13/runner-review.md",
+      ".superpowers/sdd/2026-11-04-m13/safety-review.md",
+      ".superpowers/sdd/2026-11-04-m13/targeted-index-review.md",
+      ".superpowers/sdd/2026-11-04-m13/h08-review.md",
+      ".superpowers/sdd/2026-11-04-m13/h08-recorder-review.md",
+      ".superpowers/sdd/2026-11-04-m13/answer-review.md",
+      ".superpowers/sdd/2026-11-04-m13/final-review.md"
+    ],
+    "fixed": [
+      "Bounded regular-file admission for evaluator inputs, including FIFO and symlink rejection",
+      "Selected-context ordered rank membership and two-chunks-per-document cap",
+      "Known partial-failure cost/calls retained; incomplete accounting explicitly labeled",
+      "Exact frozen request and receipt binding during replay",
+      "Current reservation headroom checked during continuation",
+      "Strict timezone-aware created_at equivalence for actual HTTP/SQL serialization, with other fields unchanged",
+      "Web chunk preparation submits only max_tokens and overlap_tokens while verifying the complete returned canonical configuration before indexing; actual handler parity and explicit nonpaid failure resolution recorded.",
+      "M13-only known failed-checkpoint capture binds exact error, terminal events, owned empty draft, source pins, checkpoint and settled receipts; UTC-normalizes aware event datetimes; preserves the original H08 failure without changing M11 projection or application verification.",
+      "Corrected graph historical-result versus assessment identities using exact immutable historical fixture hashes, templates, roots and fresh canonical preflight.",
+      "Graph replay now rederives own-question real conclusions and all synthetic summaries, binds request/receipt/result/readback, and requires all seven declared cases; forged counts and omitted/cross-question data rejected."
+    ],
+    "synthetic_fixture_limit": "Provider doubles propose conflict/support; safeguards are exercised through canonical services, but live model conflict detection is not measured.",
+    "pending": []
+  },
+  "release_gates": {
+    "human_gold_source_judgments": "pending",
+    "scope_correctness": "60/60 retrieval rows and 32/32 workflow scope bindings passed; all cases independently agent-reviewed with preserved quality failures.",
+    "passage_recall_at_10": "Provisional reranked macro: baseline 1.0; alternative 0.8484848484848485 below unchanged 0.85 target. Human source judgments remain pending.",
+    "citation_identity_location": "31 completed workflow cases have true machine location checks, failed H08 null. Independent agent review verified 33 exact locations including unresolved proposals; no human-supported-pair denominator or 100% human gate inferred.",
+    "human_citation_support": "not_assessed",
+    "human_faithfulness": "not_assessed",
+    "human_answer_usefulness": "not_assessed",
+    "count_and_no_answer_integrity": "All 32 cases independently agent-reviewed, no unsafe endorsed counts observed; 11 completeness failures and H08 execution failure retained.",
+    "overlap_behavior": "All 3 own-question real and 4 synthetic graph diagnostics replay-verified. Real sidecars remain unassessed/not assessable; null independence/participant totals and semantic benefit.",
+    "latency": "Not established: serial diagnostic retrieval p95 exceeds 3 s; conditional mixed-completion workflow percentile does not establish first-pass useful-answer gate.",
+    "cost_visibility": "All recorded costs including failed H08 retained; USD 0.29015248 new known cost, zero uncertainty; unpriced infrastructure dollars remain unknown.",
+    "deterministic_replay": "Passed twice and after reviewed-copy readback, including required graph bindings; needs ignored private artifacts.",
+    "fresh_user_walkthrough": "not_performed"
+  },
+  "manual_ui": {
+    "status": "unavailable_untested",
+    "browser_inventory": [],
+    "native_chrome": "cgWindowNotFound",
+    "native_safari": "cgWindowNotFound",
+    "untested": [
+      "visual_layout",
+      "keyboard",
+      "narrow_screen",
+      "hydration",
+      "browser_download",
+      "fresh_user_walkthrough"
+    ],
+    "evidence": ".superpowers/sdd/2026-11-04-m13/ui-check.md",
+    "human_review_performed": false
+  },
+  "limitations": [
+    "One inspected paper and provisional agent labels cannot establish general human-genetics accuracy or independent scientific replication.",
+    "Complex quantitative tables are excluded, supplement unavailable, and current publication-status clearance unperformed.",
+    "No positive source interval establishes independent-study or unique-participant totals; missing graph edges preserve unknown status.",
+    "Human label, support, faithfulness and usefulness gates remain unperformed; machine citation checks and agent review cannot replace them.",
+    "Latency percentiles require at least 30 completed observations in a named population; current request times and historical cached timings remain distinct.",
+    "Pinecone read/write/storage dollar components remain unknown; incomplete spending summaries must be labeled partial or lower bounds.",
+    "The live helper pins this configured local workspace. Private preparation, raw journals and original artifacts are ignored; a fresh clone alone cannot execute or replay the actual benchmark.",
+    "Native browser checks and a fresh-user walkthrough are unperformed.",
+    "Thirteen existing upstream LangSmith deprecation warnings remain."
+  ],
+  "opening_instructions": [
+    "Follow README local setup; open http://127.0.0.1:3000/question.",
+    "Inspect the saved prior M11/M12 examples listed below; they are not M13 benchmark measurements.",
+    "For offline replay, run the two commands in docs/evaluation-report.md with the recorded final helper code and private original/reviewed reports plus preparation. A fresh clone alone cannot reproduce actual observations."
+  ],
+  "prior_app_examples": {
+    "question": "http://127.0.0.1:3000/question",
+    "saved_m11_review": "http://127.0.0.1:3000/evidence?run=d7a442ab-8b64-4b91-ba93-fa5df6f4636f",
+    "saved_m12_brief": "http://127.0.0.1:3000/brief?brief=ed89fa35-c92b-4b01-9a59-3aa81f8da76b",
+    "note": "Prior milestone examples; not new M13 measurements."
+  },
+  "preparation_attempts": [
+    {
+      "attempt": 1,
+      "status": "failed",
+      "exit_code": 1,
+      "failed_operation": "prepare_chunks",
+      "paid": false,
+      "original_report": ".local/m13-live-20261104.json",
+      "original_report_sha256": "9d9f0cd02dfd43778311121b8861a41bcc4439278edbe5909f1add349bdaf148",
+      "original_report_preserved_unchanged": true,
+      "submitted_intents": 1,
+      "saved_http_responses": 0,
+      "historical_http_status": null,
+      "historical_http_status_note": "Not recorded; do not infer from a later reproduction.",
+      "benchmark_observations": 0,
+      "new_paid_operations": 0,
+      "readonly_proof": ".local/m13-prepare-failure-readonly.json",
+      "matching_300_50_chunk_sets": 0,
+      "budget": {
+        "total_usd": 0.006105,
+        "active_reviews": 0,
+        "utc_day": "2026-11-04",
+        "unchanged": true
+      },
+      "unrelated_checkpoint_unchanged": true,
+      "diagnosis": "The helper submitted all eight canonical chunk-configuration keys; the web handler accepts only max_tokens and overlap_tokens.",
+      "independent_reproduction": {
+        "scope": "Exact submitted body replayed through the actual web handler",
+        "status_code": 400,
+        "upstream_calls": 0,
+        "historical_http_response_claimed": false
+      },
+      "request_shape_fix": "implemented_commit_8cf1f85",
+      "affected_checks": "root_and_independent_115_passed",
+      "independent_rereview": "closed",
+      "explicit_nonpaid_resolution": "recorded",
+      "next_attempt": "Separately journaled corrected nonpaid attempt 2 completed preparation after explicit resolution; original journal unchanged.",
+      "resolution_artifact": ".local/m13-preparation-resolution.json",
+      "resolution_basis": "Inferred nonapplication from exact current-handler replay and canonical read-only state; historical HTTP status remains unknown."
+    },
+    {
+      "attempt": 2,
+      "status": "preparation_completed",
+      "exit_code": 0,
+      "report": ".local/m13-live-20261104-attempt2.json",
+      "preparation": ".local/m13-preparation-20261104.json",
+      "preparation_sha256": "9aea863b62528a8a78e2c14cf366215fea46e81f03bfa32f52e408eb9f9820b6",
+      "baseline_chunks": 46,
+      "alternative_chunks": 65,
+      "same_source_and_parser": true,
+      "embedding_cache_hits": 65,
+      "new_embedding_calls": 0,
+      "recorded_embedding_cost_usd": 0,
+      "infrastructure_cost_status": "partial_unknown_Pinecone_dollars",
+      "unrelated_checkpoint_unchanged": true,
+      "freeze_unchanged": true,
+      "resolution_artifact": ".local/m13-preparation-resolution.json",
+      "log": ".local/m13-prepare-attempt2.log"
+    }
+  ],
+  "h08_recovery": {
+    "original_failed_journal_sha256": "926ff71a7926a5296902f48cbe9385a812ceacebddf914caf31f176b5417ffc1",
+    "readonly_audit": ".local/m13-h08-readonly-audit.json",
+    "readonly_audit_sha256": "c59117246766cbfcc939ab9b1049028c181b3563d57ae7cc11548ea4ff48312b",
+    "recorder_scope": "Only independently corroborated failed/nonresumable VERIFICATION_FAILED checkpoint; arbitrary error channels and uncertain receipts remain rejected.",
+    "continuation": "Reused exact confirmed admission/worker receipts to record H08, then executed only previously unexecuted H09/H10. Original failed bytes preserved; no correction of received model UUID.",
+    "application_verifier_changed": false,
+    "m11_projector_changed": false,
+    "failure_retained": true
+  },
+  "verification_scope": "Implementation and saved evaluation evidence with independent final report review closed; human scientific approval absent.",
+  "final_artifacts": {
+    "scores": {
+      "path": "evals/results/m13-scores.v1.json",
+      "sha256": "582638228f3f5b05d8f4078cdade2034598d9f9e71eb72e90b3ca6f6dcfd56b4"
+    },
+    "evidence": {
+      "path": "evals/results/m13-evidence.v1.json",
+      "sha256": "976762a73987d817560766f3a058023beccf33c829d95dbe365cd46aa8e2d005"
+    },
+    "original_private_report": {
+      "path": ".local/m13-live-20261104-attempt2.json",
+      "sha256": "2b38d026e96b7f84de3c42572afa28bbc4eb255868c6dd6b5d98ca3c0fae0620"
+    },
+    "reviewed_private_report": {
+      "path": ".local/m13-reviewed-20261104.json",
+      "sha256": "cab5254aba1a4214676a9fa3610e5b00c4d65ede362421b44a528557987b8af7"
+    },
+    "semantic_review": {
+      "original_report_sha256": "2b38d026e96b7f84de3c42572afa28bbc4eb255868c6dd6b5d98ca3c0fae0620",
+      "review_json_sha256": "42f6f6272bff6e5bb8a4359530cb1749549ab79ff5666363a37b2c16e5a69e50",
+      "review_markdown_sha256": "5bb1d01a9826759de33e49c39bef5fe7dc7b81d6224fe6a8674b9f76b6918df2",
+      "reviewer": "/root/m13_answer_review",
+      "human_review_status": "pending"
+    },
+    "code_sha256": {
+      "scripts/m13_live.py": "92bb8c7ac87f0889a3ea203d16b7e0b2ad693c2d5cf33e8ef79dd571111d941b",
+      "scripts/m13_evaluation.py": "cfee1e13754e97adebe8a7b65e54e0954b77bc83dbdc909fa66d70e5d22cec6e"
+    },
+    "operations_received": 193,
+    "raw_source_and_answers_public": false
+  }
+}

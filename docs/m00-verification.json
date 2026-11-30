@@ -1,0 +1,258 @@
+{
+  "milestone": "M00",
+  "label": "Illustrative \u2014 not research evidence.",
+  "started_at": "2026-11-01T04:10:53.843795+00:00",
+  "workspace_id": "00000000-0000-4000-8000-000000000001",
+  "prompt_revision": "M00-smoke-v1",
+  "requested_model": "gpt-5.4-mini-2026-03-17",
+  "settings": {
+    "max_output_tokens_per_case": 300,
+    "reasoning_effort": "none",
+    "tools": [],
+    "store": false,
+    "strict_json_schema": {
+      "type": "object",
+      "properties": {
+        "status": {
+          "type": "string",
+          "enum": [
+            "supported_within_scope",
+            "insufficient"
+          ]
+        },
+        "answer": {
+          "type": "string"
+        },
+        "source_ids": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "enum": [
+              "ILLUSTRATIVE-SOURCE-A"
+            ]
+          }
+        }
+      },
+      "required": [
+        "status",
+        "answer",
+        "source_ids"
+      ],
+      "additionalProperties": false
+    },
+    "retries": 0,
+    "model_substitution": false
+  },
+  "prompt_sha256": {
+    "A": "997e442b8d4441a1d4a2da970949b98492b67f2a060f531a9eac12bed8b8816b",
+    "B": "4774dad461388a1dcda11ce7ea113975267a48c8a1cc573b20c0b9bfb77074ae"
+  },
+  "rates_usd_per_million": {
+    "input": 0.75,
+    "output": 4.5,
+    "cached_discount_assumed": false
+  },
+  "conservative_input_token_bound_per_case": 1500,
+  "reserved_usd": 0.00495,
+  "state": "settled",
+  "cases": [
+    {
+      "case": "A",
+      "actual_model": "gpt-5.4-mini-2026-03-17",
+      "sanitized_output": {
+        "status": "supported_within_scope",
+        "answer": "DEMO-GENE",
+        "source_ids": [
+          "ILLUSTRATIVE-SOURCE-A"
+        ]
+      },
+      "usage": {
+        "input_tokens": 190,
+        "output_tokens": 38,
+        "total_tokens": 228
+      },
+      "estimated_token_usd": 0.0003135,
+      "checks": {
+        "required_structure_and_allowed_ids": true,
+        "expected_status": true,
+        "supplied_source_cited": true,
+        "only_supported_gene_label": true
+      },
+      "passed": true
+    },
+    {
+      "case": "B",
+      "actual_model": "gpt-5.4-mini-2026-03-17",
+      "sanitized_output": {
+        "status": "insufficient",
+        "answer": "The entry does not establish any independent participant count.",
+        "source_ids": [
+          "ILLUSTRATIVE-SOURCE-A"
+        ]
+      },
+      "usage": {
+        "input_tokens": 191,
+        "output_tokens": 41,
+        "total_tokens": 232
+      },
+      "estimated_token_usd": 0.00032775,
+      "checks": {
+        "required_structure_and_allowed_ids": true,
+        "expected_status": true,
+        "explicit_missing_participant_count": true,
+        "only_negative_count_or_overlap_clauses": true,
+        "no_numeric_count": true
+      },
+      "passed": true
+    }
+  ],
+  "limitations": "Two synthetic grounding cases; not biomedical accuracy, retrieval evaluation, or clinical suitability.",
+  "daily_dense_ledger_before": {
+    "reservations": 6,
+    "admitted_usd": 0.00035593999999999996,
+    "uncertain": 0
+  },
+  "estimated_actual_usd": 0.00064125,
+  "status": "passed",
+  "finished_at": "2026-11-01T04:10:56.787177+00:00",
+  "initial_attempt": {
+    "milestone": "M00",
+    "label": "Illustrative \u2014 not research evidence.",
+    "started_at": "2026-11-01T04:10:53.843795+00:00",
+    "workspace_id": "00000000-0000-4000-8000-000000000001",
+    "prompt_revision": "M00-smoke-v1",
+    "requested_model": "gpt-5.4-mini-2026-03-17",
+    "settings": {
+      "max_output_tokens_per_case": 300,
+      "reasoning_effort": "none",
+      "tools": [],
+      "store": false,
+      "strict_json_schema": {
+        "type": "object",
+        "properties": {
+          "status": {
+            "type": "string",
+            "enum": [
+              "supported_within_scope",
+              "insufficient"
+            ]
+          },
+          "answer": {
+            "type": "string"
+          },
+          "source_ids": {
+            "type": "array",
+            "items": {
+              "type": "string",
+              "enum": [
+                "ILLUSTRATIVE-SOURCE-A"
+              ]
+            }
+          }
+        },
+        "required": [
+          "status",
+          "answer",
+          "source_ids"
+        ],
+        "additionalProperties": false
+      },
+      "retries": 0,
+      "model_substitution": false
+    },
+    "prompt_sha256": {
+      "A": "997e442b8d4441a1d4a2da970949b98492b67f2a060f531a9eac12bed8b8816b",
+      "B": "4774dad461388a1dcda11ce7ea113975267a48c8a1cc573b20c0b9bfb77074ae"
+    },
+    "rates_usd_per_million": {
+      "input": 0.75,
+      "output": 4.5,
+      "cached_discount_assumed": false
+    },
+    "conservative_input_token_bound_per_case": 1500,
+    "reserved_usd": 0.00495,
+    "state": "settled",
+    "cases": [
+      {
+        "case": "A",
+        "actual_model": "gpt-5.4-mini-2026-03-17",
+        "sanitized_output": {
+          "status": "supported_within_scope",
+          "answer": "DEMO-GENE",
+          "source_ids": [
+            "ILLUSTRATIVE-SOURCE-A"
+          ]
+        },
+        "usage": {
+          "input_tokens": 190,
+          "output_tokens": 38,
+          "total_tokens": 228
+        },
+        "estimated_token_usd": 0.0003135,
+        "checks": {
+          "required_structure_and_allowed_ids": true,
+          "expected_status": true,
+          "supplied_source_cited": true,
+          "only_supported_gene_label": true
+        },
+        "passed": true
+      },
+      {
+        "case": "B",
+        "actual_model": "gpt-5.4-mini-2026-03-17",
+        "sanitized_output": {
+          "status": "insufficient",
+          "answer": "The entry does not establish any independent participant count.",
+          "source_ids": [
+            "ILLUSTRATIVE-SOURCE-A"
+          ]
+        },
+        "usage": {
+          "input_tokens": 191,
+          "output_tokens": 41,
+          "total_tokens": 232
+        },
+        "estimated_token_usd": 0.00032775,
+        "checks": {
+          "required_structure_and_allowed_ids": true,
+          "expected_status": true,
+          "explicit_missing_participant_count": true,
+          "only_negative_count_or_overlap_clauses": false,
+          "no_numeric_count": true
+        },
+        "passed": false
+      }
+    ],
+    "limitations": "Two synthetic grounding cases; not biomedical accuracy, retrieval evaluation, or clinical suitability.",
+    "daily_dense_ledger_before": {
+      "reservations": 6,
+      "admitted_usd": 0.00035593999999999996,
+      "uncertain": 0
+    },
+    "estimated_actual_usd": 0.00064125,
+    "status": "failed",
+    "finished_at": "2026-11-01T04:10:56.787177+00:00"
+  },
+  "revalidation": {
+    "checked_at": "2026-11-01T04:11:19.855518+00:00",
+    "validator_revision": "M00-validator-v2",
+    "reason": "Initial B grammar omitted the negative determiner any. Added the actual response as a failing regression and accepted only this determiner; unsupported-count checks remain unchanged.",
+    "method": "Revalidated the exact saved outputs from the original two requests; no new requests, output changes, prompt changes, model changes, or usage changes.",
+    "additional_provider_calls": 0,
+    "offline_tests": "16 passed; existing LangSmith deprecation warnings only"
+  },
+  "independent_review": {
+    "reviewer": "baseline_audit",
+    "status": "passed",
+    "findings": [],
+    "focused_tests_passed": 16,
+    "checked": [
+      "original live outputs satisfy original criteria",
+      "initial failed checker evidence retained",
+      "identical outputs model usage cost and prompt hashes on revalidation",
+      "zero additional calls",
+      "repeat rejected before network",
+      "budget and redaction"
+    ]
+  }
+}

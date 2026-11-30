@@ -1,0 +1,53 @@
+{
+  "view": {
+    "dataset": {
+      "id": "18f94049-e412-46c7-bae6-543a12afd9ed",
+      "kind": "research",
+      "label": "Research registry"
+    },
+    "draft_id": "0ae00e30-6137-4794-ab24-1ab30a323ab5",
+    "context_id": "b7c1fc56-f5a3-44cd-9f92-f2c8530cc714",
+    "snapshot_id": "f7fbad90-0cd3-54f9-be50-0c1359ac9614",
+    "document_ids": [
+      "c51e1d71-0792-4b48-b98c-d37027a2dad2"
+    ],
+    "registry_revision": 0,
+    "records": [],
+    "assertions": [],
+    "reviews": [],
+    "original_assessment": null,
+    "selected_assessment": null,
+    "assessments": [],
+    "legacy_unassessed": true,
+    "source_options": [
+      {
+        "chunk_id": "2774ca04-540c-5c43-a65f-a9109af9cdf3",
+        "source_span_id": "a331b3a9-a963-4a8e-b7fb-9ab2a66a0587",
+        "source_start": 4138,
+        "source_end": 4505,
+        "text": "acy423 legacy424 legacy425 legacy426 legacy427 legacy428 legacy429 legacy430 legacy431 legacy432 legacy433 legacy434 legacy435 legacy436 legacy437 legacy438 legacy439 legacy440 legacy441 legacy442 legacy443 legacy444 legacy445 legacy446 legacy447 legacy448 legacy449 legacy450 legacy451 legacy452 legacy453 legacy454 legacy455 legacy456 legacy457 legacy458 legacy459 ",
+        "document_id": "c51e1d71-0792-4b48-b98c-d37027a2dad2",
+        "title": "Illustrative \u2014 not research evidence."
+      },
+      {
+        "chunk_id": "2774ca04-540c-5c43-a65f-a9109af9cdf3",
+        "source_span_id": "a331b3a9-a963-4a8e-b7fb-9ab2a66a0587",
+        "source_start": 4505,
+        "source_end": 4904,
+        "text": "legacy460 legacy461 legacy462 legacy463 legacy464 legacy465 legacy466 legacy467 legacy468 legacy469 legacy470 legacy471 legacy472 legacy473 legacy474 legacy475 legacy476 legacy477 legacy478 legacy479 legacy480 legacy481 legacy482 legacy483 legacy484 legacy485 legacy486 legacy487 legacy488 legacy489 legacy490 legacy491 legacy492 legacy493 legacy494 legacy495 legacy496 legacy497 legacy498 legacy499",
+        "document_id": "c51e1d71-0792-4b48-b98c-d37027a2dad2",
+        "title": "Illustrative \u2014 not research evidence."
+      },
+      {
+        "chunk_id": "bb98139d-4422-532c-8520-f3b9f8625244",
+        "source_span_id": "a331b3a9-a963-4a8e-b7fb-9ab2a66a0587",
+        "source_start": 0,
+        "source_end": 15,
+        "text": "Legacy source. ",
+        "document_id": "c51e1d71-0792-4b48-b98c-d37027a2dad2",
+        "title": "Illustrative \u2014 not research evidence."
+      }
+    ],
+    "warnings": []
+  }
+}

@@ -1,0 +1,106 @@
+{
+  "checked_at": "2026-10-31T03:37:44.630189+00:00",
+  "base_url": "http://127.0.0.1:3000",
+  "local_checks": "passed",
+  "records": [
+    {
+      "request_id": "9cbfc44f-e489-4f5e-b40f-b119cc0648e8",
+      "trace_id": "23a3ab85-a0d7-4974-9514-00c6f13efb0f",
+      "status": "succeeded",
+      "trace_delivery_status": "submitted",
+      "created_at": "2026-10-31T03:37:44.205120Z",
+      "code": null,
+      "message": "Request saved.",
+      "retryable": false
+    },
+    {
+      "request_id": "fcd5ab6d-08a0-46d5-a90c-6915ec51f73f",
+      "trace_id": "fcfa24cd-0ee3-4cf5-9743-2fde45406e1f",
+      "status": "failed",
+      "trace_delivery_status": "submitted",
+      "created_at": "2026-10-31T03:37:44.395857Z",
+      "code": "CONTROLLED_FAILURE",
+      "message": "Controlled test failure.",
+      "retryable": false
+    }
+  ],
+  "live_traces": {
+    "status": "passed",
+    "verified_root_traces": [
+      {
+        "trace_id": "23a3ab85-a0d7-4974-9514-00c6f13efb0f",
+        "request_id": "9cbfc44f-e489-4f5e-b40f-b119cc0648e8",
+        "status": "succeeded",
+        "completed": true,
+        "url": "https://smith.langchain.com/o/3a4247b8-7e6c-440f-9c4e-bea5f7565023/projects/p/7ef4b929-c449-405a-9664-63c490e4ee36/r/23a3ab85-a0d7-4974-9514-00c6f13efb0f?poll=true"
+      },
+      {
+        "trace_id": "fcfa24cd-0ee3-4cf5-9743-2fde45406e1f",
+        "request_id": "fcd5ab6d-08a0-46d5-a90c-6915ec51f73f",
+        "status": "failed",
+        "completed": true,
+        "url": "https://smith.langchain.com/o/3a4247b8-7e6c-440f-9c4e-bea5f7565023/projects/p/7ef4b929-c449-405a-9664-63c490e4ee36/r/fcfa24cd-0ee3-4cf5-9743-2fde45406e1f?poll=true"
+      }
+    ]
+  },
+  "restart_persistence": "passed",
+  "live_database_outage": "passed: health 200, readiness 503, diagnostic 503",
+  "production_build": "passed",
+  "typescript_check": "passed",
+  "automated_tests": {
+    "backend_passed": 18,
+    "web_proxy_passed": 11
+  },
+  "checked_at_local": "2026-10-30T23:37:44.630189-04:00",
+  "browser_origin_check": "passed: smoke POST requests include Origin; actual NextRequest regressions cover canonicalization and rejection",
+  "browser_interaction": {
+    "status": "passed",
+    "method": "Agent-operated native Chrome controls and visual inspection",
+    "checked_at": "2026-10-31T03:38:01.679258+00:00",
+    "success": "Succeeded; Saved and read back; Submitted",
+    "controlled_failure": "Expected failure; Saved and read back; Submitted",
+    "records": [
+      {
+        "request_id": "945ffc73-ec82-407b-8418-f433c1252e84",
+        "trace_id": "c6406aa4-2771-4ea2-a54d-87a5a4909c73",
+        "status": "succeeded",
+        "trace_delivery_status": "submitted",
+        "created_at": "2026-10-31T03:37:35.281989Z",
+        "code": null,
+        "message": "Request saved.",
+        "retryable": false
+      },
+      {
+        "request_id": "de9d5618-e77d-482c-9d20-347cb0e28338",
+        "trace_id": "276d5d09-0f57-4b38-98e1-36713005522f",
+        "status": "failed",
+        "trace_delivery_status": "submitted",
+        "created_at": "2026-10-31T03:37:37.483678Z",
+        "code": "CONTROLLED_FAILURE",
+        "message": "Controlled test failure.",
+        "retryable": false
+      }
+    ],
+    "live_traces": {
+      "status": "passed",
+      "verified_root_traces": [
+        {
+          "trace_id": "c6406aa4-2771-4ea2-a54d-87a5a4909c73",
+          "request_id": "945ffc73-ec82-407b-8418-f433c1252e84",
+          "status": "succeeded",
+          "completed": true,
+          "url": "https://smith.langchain.com/o/3a4247b8-7e6c-440f-9c4e-bea5f7565023/projects/p/7ef4b929-c449-405a-9664-63c490e4ee36/r/c6406aa4-2771-4ea2-a54d-87a5a4909c73?poll=true"
+        },
+        {
+          "trace_id": "276d5d09-0f57-4b38-98e1-36713005522f",
+          "request_id": "de9d5618-e77d-482c-9d20-347cb0e28338",
+          "status": "failed",
+          "completed": true,
+          "url": "https://smith.langchain.com/o/3a4247b8-7e6c-440f-9c4e-bea5f7565023/projects/p/7ef4b929-c449-405a-9664-63c490e4ee36/r/276d5d09-0f57-4b38-98e1-36713005522f?poll=true"
+        }
+      ]
+    },
+    "learner_access_confirmation": "pending"
+  },
+  "live_secret_check": "passed: configured LangSmith key and fake marker absent from smoke and browser-generated returned traces"
+}

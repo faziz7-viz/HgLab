@@ -1,0 +1,349 @@
+{
+  "cases": {
+    "paper": {
+      "run_id": "3c04d326-e166-4104-b68e-43902531d6d4",
+      "run_status": "completed",
+      "answer_status": "supported",
+      "corpus_snapshot_id": "7672a950-1098-56b0-99e7-0e959b838510",
+      "registry_snapshot_id": "2bcf9db3-31b9-49cd-a998-7a668205ac8d",
+      "registry_revision": 3,
+      "registry_hash": "f67ecabd55dbc2c93bc2098fbb41bab67a0357a9db6a57160e89a37eed784615",
+      "registry": {
+        "frozen_documents": 1,
+        "pinned_registry_revisions": 2,
+        "pinned_studies": 1,
+        "pinned_document_study_links": 1,
+        "eligible_attested_links": 0,
+        "attested_links_in_corpus": 0
+      },
+      "external": {
+        "external_attempts": 0,
+        "submitted": 0,
+        "received": 0,
+        "successful_http_responses": 0
+      },
+      "brief": {
+        "brief_id": "663b85d0-490b-4057-9782-2a71d0ed2468",
+        "revision_id": "c7c137b7-0a6b-4af2-9838-4367ac674242",
+        "brief_status": "draft",
+        "issue_codes": [
+          "UNVERIFIED_RUN_CONTEXT"
+        ],
+        "human_review": false,
+        "basis_hash": "674d1eb5390412181b6901959a6c64462165a7f1e16ec7e545c149c9f54046a1",
+        "content_hash": "ea4928fd4bab6eec8590d9475f120e4dce80c03f4697b8dd5cbb3dda6d943205",
+        "export_mode": "draft",
+        "json_export_id": "0e0fe4b6-61dc-423d-a9b8-abdb8f340492",
+        "markdown_export_id": "2b1a0d1a-de09-44aa-b47f-fe26e8d2a629",
+        "json_sha256": "d3cc154309f67f48571057989524a1b157c9de2f10e2084ba71a16e544b1beb6",
+        "markdown_sha256": "0d145947255f300e152dc2e4ade6960bb74578e93dd1ad7e73080c9b8e87898a"
+      },
+      "usage": {
+        "generation_calls": 3,
+        "embedding_calls": 0,
+        "rerank_calls": 0,
+        "graph_queries": 0,
+        "new_estimated_usd": 0.006027,
+        "reused_estimated_usd": 0.00200046,
+        "reserved_usd": 0,
+        "uncertain_usd": 0,
+        "cost_status": "partial"
+      },
+      "started_at": "2026-11-19T11:28:09.803362+00:00",
+      "finished_at": "2026-11-19T11:28:37.625553+00:00",
+      "acceptance_harness_elapsed_seconds": 27.822,
+      "trace": {
+        "id": "1b3b5da2-25d1-45a5-a08d-a092e8db09ba",
+        "delivery_status": "submitted"
+      }
+    },
+    "enriched": {
+      "run_id": "c726228d-c17c-4e12-a4d7-a221674c0b89",
+      "run_status": "completed",
+      "answer_status": "supported",
+      "corpus_snapshot_id": "7672a950-1098-56b0-99e7-0e959b838510",
+      "registry_snapshot_id": "2bcf9db3-31b9-49cd-a998-7a668205ac8d",
+      "registry_revision": 3,
+      "registry_hash": "f67ecabd55dbc2c93bc2098fbb41bab67a0357a9db6a57160e89a37eed784615",
+      "registry": {
+        "frozen_documents": 1,
+        "pinned_registry_revisions": 2,
+        "pinned_studies": 1,
+        "pinned_document_study_links": 1,
+        "eligible_attested_links": 0,
+        "attested_links_in_corpus": 0
+      },
+      "external": {
+        "external_attempts": 1,
+        "submitted": 8,
+        "received": 8,
+        "successful_http_responses": 8,
+        "external_context_id": "8c99f131-234c-55f6-b7bb-97cd3a28ab95",
+        "status": "partial",
+        "error_code": null,
+        "complete": false,
+        "pages": 2,
+        "returned": 20,
+        "reported_total": 232,
+        "final_cursor_present": true,
+        "bounded_page_limit_reached": true,
+        "ordered_raw_row_ids_sha256": "59ad12d8240732b69534a10a48cfe248ca717ef6a11da3c14325fa9c4d190526",
+        "source_fields_verified": 148,
+        "publication_status_counts": {
+          "unmatched": 16,
+          "unsupported": 3,
+          "matched": 1
+        },
+        "matched_pmids": [
+          "34076851"
+        ],
+        "raw_sha256": [
+          "1f8311b4f0f2dacd6317a22af00fdd0f6e4081cfb0daf323935b13d56255b2e9",
+          "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "b42cacf280571b0989453374e7020d61bb4f1b73ab91877963761a3d2ecd48dc",
+          "a0564f14e1d753d5bd37311f695c7282b814281e7f0b6f2c6b5285d42ced532a",
+          "0d25465c0f44e61281c66486c7fefb069aff019e6c53c4612e392969ca9554aa",
+          "6fc281ccc1dd9ae74aa2998a26f35cb3e05f2ed57eaffe845a04cb1fb68e0847",
+          "484eec0e3b27bc9de6f1189f6a0ff0dd56943f96d77443156928b562b1499125",
+          "a0c221e170691ef36d7b86f86ee72aa9cb69fff96115eed249ee0a1bdeb842e1"
+        ],
+        "contract_sha256": "d7cfce5bc1516bec4f783546903de15b9c89f06c9cbce8bba0887579f772ad69",
+        "payload_sha256": "3fb4551644b3c81c36685993ea0adc0fcbc27a30c2dded295ee417537b99541b",
+        "cost_status": "unknown"
+      },
+      "brief": {
+        "brief_id": "dcf68add-3c8c-43f3-be0c-454721bf19fa",
+        "revision_id": "55322bed-b27b-42bd-a323-4c0133f0f253",
+        "brief_status": "verified",
+        "issue_codes": [],
+        "human_review": false,
+        "basis_hash": "019866c6577184be3158f2d3d2e8e3a9840261410659bc58ea90f3c28a96f87c",
+        "content_hash": "d83aea18508a8ad20f8b729db316a8660603321399ab3b1c4eecc8044558182d",
+        "export_mode": "verified",
+        "json_export_id": "cdfb2d28-db96-4531-90c6-6198dae2a80e",
+        "markdown_export_id": "b18945f6-7b8c-4c56-9fc0-5a5c5317c542",
+        "json_sha256": "3dc09237fcb7957af8a62a7232b933401bfad2b9c89077d13373dedf469d3f7a",
+        "markdown_sha256": "9fa3da31a7d06f4cf38cd536ede5e69f861f3a47ba6c4ff25df1ceab6c827055"
+      },
+      "usage": {
+        "generation_calls": 3,
+        "embedding_calls": 0,
+        "rerank_calls": 0,
+        "graph_queries": 0,
+        "new_estimated_usd": 0.005385,
+        "reused_estimated_usd": 0.00200046,
+        "reserved_usd": 0,
+        "uncertain_usd": 0,
+        "cost_status": "partial"
+      },
+      "same_paper_count_basis": true,
+      "paper_count_basis_sha256": "92de179398d4f2d0e7031a9e80021e3b4dc7369cbc266caa0dfb737e210eb407",
+      "paper_documents": 1,
+      "paper_counts": [
+        {
+          "unit": "analysis_records",
+          "scope": "included_context_documents",
+          "value": 0
+        },
+        {
+          "unit": "cohort_records",
+          "scope": "included_context_documents",
+          "value": 0
+        },
+        {
+          "unit": "documents",
+          "scope": "included_context_documents",
+          "value": 1
+        },
+        {
+          "unit": "identified_studies",
+          "scope": "included_context_documents",
+          "value": 0
+        },
+        {
+          "unit": "independent_studies",
+          "scope": "included_context_documents",
+          "value": null
+        },
+        {
+          "unit": "unique_participants",
+          "scope": "included_context_documents",
+          "value": null
+        }
+      ],
+      "started_at": "2026-11-19T11:28:45.962922+00:00",
+      "finished_at": "2026-11-19T11:29:17.498402+00:00",
+      "acceptance_harness_elapsed_seconds": 31.535,
+      "trace": {
+        "id": "ce2aea33-e8cc-4ab8-ae1e-91d20bbf2eb1",
+        "delivery_status": "submitted"
+      }
+    },
+    "unavailable": {
+      "run_id": "9c53e638-fa87-4f3c-8b12-2abcaef678c2",
+      "run_status": "completed",
+      "answer_status": "supported",
+      "corpus_snapshot_id": "7672a950-1098-56b0-99e7-0e959b838510",
+      "registry_snapshot_id": "2bcf9db3-31b9-49cd-a998-7a668205ac8d",
+      "registry_revision": 3,
+      "registry_hash": "f67ecabd55dbc2c93bc2098fbb41bab67a0357a9db6a57160e89a37eed784615",
+      "registry": {
+        "frozen_documents": 1,
+        "pinned_registry_revisions": 2,
+        "pinned_studies": 1,
+        "pinned_document_study_links": 1,
+        "eligible_attested_links": 0,
+        "attested_links_in_corpus": 0
+      },
+      "external": {
+        "external_attempts": 1,
+        "submitted": 1,
+        "received": 1,
+        "successful_http_responses": 0,
+        "external_context_id": "248d4eac-3a3d-54e2-acd5-38ed7f3d1e10",
+        "status": "unavailable",
+        "error_code": "TRANSPORT_ERROR",
+        "complete": false,
+        "pages": 0,
+        "returned": 0,
+        "reported_total": null,
+        "final_cursor_present": false,
+        "bounded_page_limit_reached": false,
+        "ordered_raw_row_ids_sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+        "source_fields_verified": 0,
+        "publication_status_counts": {},
+        "matched_pmids": [],
+        "raw_sha256": [
+          "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        ],
+        "contract_sha256": "d7cfce5bc1516bec4f783546903de15b9c89f06c9cbce8bba0887579f772ad69",
+        "payload_sha256": "2e92d1b0a53a5b700e6ea6709a0eb29182cb927b03062ec50904f05643467df7",
+        "cost_status": "unknown"
+      },
+      "brief": {
+        "brief_id": "09f139e7-8740-4a5b-951e-ad64d7336e95",
+        "revision_id": "39333c1c-4a81-4184-8ee9-bb86fa108a1f",
+        "brief_status": "draft",
+        "issue_codes": [
+          "UNVERIFIED_RUN_CONTEXT"
+        ],
+        "human_review": false,
+        "basis_hash": "3481819f22a12e279f339e4d727d3bcfda2daeba27a7b302b8b5a725248b0b55",
+        "content_hash": "16208313513a7909c27f30a25a8c661cdf0f00c2ae37e2599bb44de3c6204e43",
+        "export_mode": "draft",
+        "json_export_id": "fac9e8b4-37e8-4b09-87c6-6723b3f2db7b",
+        "markdown_export_id": "0a322f71-8a91-450f-ae40-f1bd0ec9b05f",
+        "json_sha256": "8f463d5953d0f22c80495637dc93ce9fba85e86acf8e8924dd6dc39e94d8a98b",
+        "markdown_sha256": "4ead5b59da1426c7e1aa27ef9b65c3950d0bd509caf454d1ff263000143e132c"
+      },
+      "usage": {
+        "generation_calls": 3,
+        "embedding_calls": 0,
+        "rerank_calls": 0,
+        "graph_queries": 0,
+        "new_estimated_usd": 0.006192,
+        "reused_estimated_usd": 0.00200046,
+        "reserved_usd": 0,
+        "uncertain_usd": 0,
+        "cost_status": "partial"
+      },
+      "same_paper_count_basis": true,
+      "paper_count_basis_sha256": "92de179398d4f2d0e7031a9e80021e3b4dc7369cbc266caa0dfb737e210eb407",
+      "paper_documents": 1,
+      "paper_counts": [
+        {
+          "unit": "analysis_records",
+          "scope": "included_context_documents",
+          "value": 0
+        },
+        {
+          "unit": "cohort_records",
+          "scope": "included_context_documents",
+          "value": 0
+        },
+        {
+          "unit": "documents",
+          "scope": "included_context_documents",
+          "value": 1
+        },
+        {
+          "unit": "identified_studies",
+          "scope": "included_context_documents",
+          "value": 0
+        },
+        {
+          "unit": "independent_studies",
+          "scope": "included_context_documents",
+          "value": null
+        },
+        {
+          "unit": "unique_participants",
+          "scope": "included_context_documents",
+          "value": null
+        }
+      ],
+      "started_at": "2026-11-19T11:29:34.593580+00:00",
+      "finished_at": "2026-11-19T11:30:01.787175+00:00",
+      "acceptance_harness_elapsed_seconds": 27.194,
+      "trace": {
+        "id": "57d4d188-6995-4326-88ec-57a3e27d313a",
+        "delivery_status": "submitted"
+      }
+    }
+  },
+  "schema_version": "m15-verification-v1",
+  "verified_at": "2026-11-19",
+  "code_revision": "a0e3edf",
+  "status": "agent-verified-engineering",
+  "scientific_validation": "pending-at-user-request",
+  "release": "withheld",
+  "deployment": "not-authorized",
+  "question": "Which genetic model was described as most robust for predicting advanced and significant fibrosis when added to well-known clinical factors?",
+  "scope": {
+    "target": "HSD17B13",
+    "target_id": "ENSG00000170509",
+    "phenotype": "non-alcoholic fatty liver",
+    "phenotype_id": "EFO_1001248",
+    "phenotype_scope": "Narrower than the broad metabolic liver disease topic."
+  },
+  "fault": {
+    "mode": "unavailable",
+    "method": "Local httpx transport fault for only the official MCP host before network egress. Real paper providers remained enabled.",
+    "provider_outage_observed": false
+  },
+  "verification": {
+    "backend_full": {
+      "passed": 2145,
+      "failed": 1,
+      "setup_errors": 8,
+      "warnings": 13,
+      "cause": "Host sleep expired absolute 120-second run deadlines.",
+      "affected_exact_nodes_awake_rerun": {
+        "passed": 9,
+        "failed": 0,
+        "seconds": 79.04
+      },
+      "claim": "All 2154 collected tests passed across the full run and exact affected-node rerun; the full invocation itself was not green."
+    },
+    "web": {
+      "passed": 308,
+      "failed": 0,
+      "typecheck": "passed",
+      "production_build": "passed"
+    },
+    "independent_checker": {
+      "passed": 13,
+      "failed": 0,
+      "source_fields": "148 individually checked against raw provider byte and value hashes",
+      "coverage": "Actual request cursor chain, row order, page size, totals and terminal continuation cursor checked independently.",
+      "limitation": "Conservative helper can reject valid partial contexts containing a malformed nonempty terminal HTTP receipt; those require manual receipt review. Neither recorded case has that limitation."
+    },
+    "review": "Backend, frontend, shared UI and whole-M15 checker reviewed independently; material findings fixed. Auxiliary graph/registry focus follow-up enters M16 verification."
+  },
+  "pending_gates": [
+    "Human source/answer scientific labels and citation support, faithfulness and usefulness scores",
+    "Frozen M13 completeness and retrieval-latency shortfalls",
+    "Independent fresh-user setup/use and user final acceptance",
+    "M16 final hardening and clean permitted-paper removal walkthrough"
+  ]
+}

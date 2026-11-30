@@ -1,0 +1,10 @@
+import {createHash} from "node:crypto";
+import {id, other, hash, snapshot as dense, candidate as denseCandidate} from "./retrieval-fixtures.ts";
+export {id, other, hash};
+export const filters={year_min:null,year_max:null,source_types:[],full_text_only:false,human_status:null,target_ids:[],phenotype_ids:[],ancestries:[],include_unknown:false};
+export const parameters={dense_top_k:40,lexical_top_k:40,fused_top_k:80,rrf_k:60};
+export const snapshot={...dense,status:"ready",dense_snapshot_id:other,lexical_config_hash:hash};
+export const options={dense_snapshots:[{...dense,id:other}],defaults:parameters,lexical_config:{version:"m06-lexical-v1",english_config:"english",identifier_config:"simple",ranking:"ts_rank_cd+exact-identifiers"},unavailable_metadata:["human_status","target_ids","phenotype_ids","ancestries"]};
+export const question="Illustrative question?";
+export const candidate={...denseCandidate,score:2/61,dense_rank:1,lexical_rank:1,dense_score:0.8,lexical_score:0.3};
+export const result={id,snapshot_id:id,created_at:dense.created_at,query_hash:createHash("sha256").update(question).digest("hex"),configuration_hash:hash,filters,parameters,cached:false,retrieval_mode:"hybrid",branches:{dense:{status:"succeeded",hits:[{chunk_id:id,rank:1,score:0.8,exact_match_count:0}]},lexical:{status:"succeeded",hits:[{chunk_id:id,rank:1,score:0.3,exact_match_count:1}]}},results:[candidate],scope_counts:{total_documents:1,total_chunks:1,eligible_documents:1,eligible_chunks:1,excluded_unknown_documents:0,excluded_unknown_chunks:0},candidate_count:1,rejected_count:0,warnings:[],usage:dense.usage,events:[],trace_id:id,trace_delivery_status:"disabled"};

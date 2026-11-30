@@ -1,0 +1,32 @@
+import type {FilterSpec} from './hybrid';
+import type {ExternalContext,RunProfile} from './external-context';
+import type {DraftCitation} from './evidence-draft';
+import type {CountSummary} from './registry-types';
+export const BRIEF_SECTIONS=['question_scope','concise_answer','supporting_evidence','conflicting_limiting_evidence','overlap_counting_limits','unresolved_questions','references','method_provenance'] as const;
+export const BRIEF_ERRORS=['INVALID_REQUEST','REQUEST_TOO_LARGE','INVALID_ORIGIN','NOT_FOUND','IDEMPOTENCY_CONFLICT','REVISION_CONFLICT','BRIEF_LIMIT_REACHED','RUN_UNAVAILABLE','PARTIAL_ACK_REQUIRED','SOURCE_UNAVAILABLE','ILLUSTRATIVE_NOT_ALLOWED','VERIFICATION_REQUIRED','REVIEW_NOT_ALLOWED','CONTENT_UNAVAILABLE','INTEGRITY_FAILED','DATABASE_UNAVAILABLE','OPERATION_TIMEOUT','INTERNAL_ERROR','OPERATION_RETIRED'] as const;
+export type BriefAction='create'|'edit'|'verify'|'review'|'export';
+export type BriefContent={claims:{claim_id:string;text:string}[];notes:string};
+export type BriefCreate=BriefContent&{run_id:string;acknowledge_partial:boolean};
+export type BriefIssue={code:'NO_SUPPORTED_CLAIMS'|'CLAIM_TEXT_CHANGED'|'CLAIM_NOT_SUPPORTED'|'UNVERIFIED_NOTES'|'UNVERIFIED_RUN_CONTEXT'|'SOURCE_UNAVAILABLE'|'COUNT_VERIFICATION_FAILED'|'PROVENANCE_INCOMPLETE'|'ILLUSTRATIVE_NOT_ALLOWED';claim_id:string|null};
+export type BriefVerification={id:string;revision_id:string;content_hash:string;basis_hash:string;checker_version:'m12-exact-supported-v1';checked_at:string;status:'passed'|'failed';issues:BriefIssue[]};
+export type BriefReview={id:string;revision_id:string;verification_id:string;method:'human_attestation';reviewer_id:'local-human-attested';created_at:string;reason_hash:string};
+export type BriefRevision={id:string;revision:number;parent_revision_id:string|null;created_at:string;content_hash:string;recorded_status:'draft'|'verified'|'reviewed'};
+export type BriefChoice={claim_id:string;revision:number;text:string;verification_status:'supported'|'unresolved'};
+export type BriefReference={number:number;document_id:string;version_id:string;metadata_revision_id:string;title:string|null;doi:string|null;canonical_url:string|null;coverage:'full_text'|'abstract_only'|'identifier_only';citation_ids:string[]};
+export type BriefCitation=DraftCitation&{reference_number:number;chunk_text_hash:string;source_span_text_hash:string;document_version_content_hash:string};
+export type BriefConfiguration={profile_id:RunProfile;configuration_hash:string;evidence_configuration_hash:string;model:string;prompt_hash:string;schema_hash:string;evidence_checker_version:string;retrieval_configuration_hash:string;context_configuration_hash:string;embedding_model:string;embedding_dimensions:number;chunk_configuration_hashes:string[]};
+export type BriefProvenance={run_id:string;source_draft_id:string|null;source_draft_revision:number|null;corpus_snapshot_id:string;evidence_registry_snapshot_id:string;registry_revision:number;registry_hash:string;assessment_id:string|null;trace_id:string;configuration:BriefConfiguration;original_claim_revisions:{claim_id:string;revision:number}[];original_citation_ids:string[];original_evidence_ids:string[];original_count_summary_ids:string[];graph_result_ids:string[];source_dependency_count:number;verification_policy_version:'m12-exact-supported-v1'};
+export type BriefPresentation={question:string;filters:FilterSpec;corpus_date:string;selected_evidence_count:number;cited_document_count:number;sections:{id:typeof BRIEF_SECTIONS[number];title:string;paragraphs:string[]}[];references:BriefReference[];citations:BriefCitation[];count_summaries:CountSummary[];graph:{status:'ready'|'stale'|'unavailable'|'truncated'|'not_assessed';coverage:'available'|'bounded_subset'|'unavailable'|'not_assessable';result_ids:string[];warning_codes:string[];independent_studies:null;unique_participants:null;safe_to_sum:false}};
+export type BriefView={schema_version:'m12-brief-v1';id:string;run_id:string;revision_id:string;revision:number;current_revision_id:string;is_current:boolean;created_at:string;content_hash:string;basis_hash:string;availability:'available'|'source_unavailable';unavailable_reason:'SOURCE_UNAVAILABLE'|null;status:'draft'|'verified'|'reviewed';content:BriefContent|null;available_claims:BriefChoice[]|null;verification:BriefVerification|null;review:BriefReview|null;presentation:BriefPresentation|null;provenance:BriefProvenance;issues:BriefIssue[];warnings:{code:string;message:string}[];history:BriefRevision[];external_context?:ExternalContext|null};
+export type ExportFormat='markdown'|'json';
+export type ExportMode='draft'|'verified';
+export type BriefExport={schema_version:'m12-export-v1';id:string;brief_id:string;revision_id:string;revision:number;run_id:string;created_at:string;format:ExportFormat;mode:ExportMode;availability:'available'|'source_unavailable';unavailable_reason:'SOURCE_UNAVAILABLE'|null;filename:string;media_type:'text/markdown; charset=utf-8'|'application/json; charset=utf-8';content_sha256:string;markdown_sha256:string;manifest_sha256:string;content_bytes:number;content:string|null};
+export type BriefMutation={brief:BriefView;reused:boolean};
+export type ExportMutation={export:BriefExport;reused:boolean};
+
+/** Export citations intentionally omit unchecked rationale and repeated bibliography. */
+export type ManifestCitation=Omit<BriefCitation,'rationale'|'title'|'doi'|'canonical_url'|'coverage'>;
+export type BriefManifest={schema_version:'m12-evidence-manifest-v1';export:{id:string;created_at:string;format:ExportFormat;mode:ExportMode};brief:Pick<BriefView,'id'|'revision_id'|'revision'|'created_at'|'content_hash'|'basis_hash'|'status'>;content:BriefContent;presentation:Omit<BriefPresentation,'citations'>&{citations:ManifestCitation[]};provenance:BriefProvenance;verification:BriefVerification|null;review:BriefReview|null;issues:BriefIssue[];warnings:BriefView['warnings'];markdown_sha256:string;external_context?:ExternalContext};
+export type BriefResolutionInput={action:BriefAction;run_id:string;brief_id:string|null;expected_revision_id:string|null;body_sha256:string};
+export type BriefOperationReceipt={brief_id:string;revision_id:string;revision:number;parent_revision_id:string|null;verification_id:string|null;review_id:string|null;export_id:string|null};
+export type BriefResolution=BriefResolutionInput&{schema_version:'m12-operation-resolution-v1';key:string;status:'committed'|'retired';receipt:BriefOperationReceipt|null};

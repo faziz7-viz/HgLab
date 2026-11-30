@@ -1,0 +1,541 @@
+{
+  "milestone": "M06",
+  "status": "agent-verified",
+  "date": "2026-11-01",
+  "authorization": "Temporary autonomous-through-M10 user instruction",
+  "baseline_commit": "ebc9420",
+  "backend": {
+    "command": "uv run --frozen pytest -q",
+    "passed": 557,
+    "warnings": 13,
+    "seconds": 57.71
+  },
+  "web": {
+    "passed": 120,
+    "independent_reviewer_run": true
+  },
+  "typecheck": "passed",
+  "production_build": "passed",
+  "independent_review": {
+    "agent": "baseline_audit",
+    "blocking_findings": [],
+    "additional_backend_tests_passed": 74
+  },
+  "live_replay": {
+    "milestone": "M06",
+    "checked_at": "2026-11-01T04:09:47.308183+00:00",
+    "offline": {
+      "hand_computed_rrf": "passed",
+      "stable_tie_and_dedup": "passed",
+      "missing_branch_zero": "passed",
+      "unknown_filter_rules": "passed",
+      "network_calls": 0
+    },
+    "live_status": "passed",
+    "generation_calls": 0,
+    "live": {
+      "dense_snapshot_id": "75d37704-3ea5-5cb2-a054-18408c21abc1",
+      "snapshot": {
+        "id": "7672a950-1098-56b0-99e7-0e959b838510",
+        "created_at": "2026-11-01T03:57:56.781934Z",
+        "config": {
+          "model": "text-embedding-3-small",
+          "dimensions": 1536,
+          "metric": "cosine",
+          "normalization_version": "m05-input-v1",
+          "config_hash": "d3503bd6ceccfa1136b53b1e5b08174be59f8aea45edaa1c6666d13c096f0cdc"
+        },
+        "configuration_hash": "b3123252da5b628d18655e93323504a715bb5364bdec7ea7978b97dc2af1219b",
+        "members": [
+          {
+            "document_id": "2c6dc7b6-6730-45f1-aa73-c37d6bb931b3",
+            "version_id": "261b64b3-cf6d-4cac-bf0f-bb8ab717bf4b",
+            "metadata_revision_id": "19fbc50c-dea5-45a5-b27a-efe2420c7bd9",
+            "chunk_set_id": "93adb8bc-5309-5853-9aed-9cd1b48d4aa3",
+            "title": "Combined effects of PNPLA3, TM6SF2 and HSD17B13 variants on severity of biopsy-proven non-alcoholic fatty liver disease",
+            "coverage": "full_text",
+            "chunk_count": 46
+          }
+        ],
+        "chunk_count": 46,
+        "attempt": 1,
+        "max_attempts": 3,
+        "retryable": false,
+        "error_code": null,
+        "usage": {
+          "input_tokens": 0,
+          "embedding_calls": 0,
+          "cache_hits": 0,
+          "estimated_embedding_usd": 0,
+          "reserved_embedding_usd": 0,
+          "cost_status": "partial",
+          "uncertain": false,
+          "read_units": 0,
+          "write_units": 0
+        },
+        "events": [
+          {
+            "id": "828b2db3-93b0-431d-b68a-ff47e5453014",
+            "stage": "validate_scope",
+            "status": "succeeded",
+            "started_at": "2026-11-01T03:57:57.730284Z",
+            "ended_at": "2026-11-01T03:57:57.799496Z",
+            "elapsed_ms": 63.725,
+            "counts": {
+              "chunks": 46
+            }
+          },
+          {
+            "id": "54cc684a-45d7-4dfa-9d4c-2542be268c26",
+            "stage": "index_lexical",
+            "status": "succeeded",
+            "started_at": "2026-11-01T03:57:57.803081Z",
+            "ended_at": "2026-11-01T03:57:57.831297Z",
+            "elapsed_ms": 24.89,
+            "counts": {
+              "chunks": 46
+            }
+          },
+          {
+            "id": "dffb56e5-c0e1-43a9-aa7b-6c76406985c7",
+            "stage": "reconcile_dense",
+            "status": "succeeded",
+            "started_at": "2026-11-01T03:57:57.835144Z",
+            "ended_at": "2026-11-01T03:57:58.747641Z",
+            "elapsed_ms": 909.229,
+            "counts": {
+              "expected": 46
+            }
+          },
+          {
+            "id": "2ea10b00-9abe-43dd-b02e-c8ffb5a60fe3",
+            "stage": "reconcile_lexical",
+            "status": "succeeded",
+            "started_at": "2026-11-01T03:57:58.758004Z",
+            "ended_at": "2026-11-01T03:57:58.782456Z",
+            "elapsed_ms": 19.324,
+            "counts": {
+              "expected": 46
+            }
+          },
+          {
+            "id": "cd4755d4-1f20-4b6d-9d89-578138b6796b",
+            "stage": "finalize",
+            "status": "succeeded",
+            "started_at": "2026-11-01T03:57:58.786416Z",
+            "ended_at": "2026-11-01T03:57:58.809897Z",
+            "elapsed_ms": 19.672,
+            "counts": {
+              "chunks": 46
+            }
+          }
+        ],
+        "trace_id": "b9ed0506-8cbf-4f44-bc0d-94d24d7741c1",
+        "trace_delivery_status": "submitted",
+        "status": "ready",
+        "dense_snapshot_id": "75d37704-3ea5-5cb2-a054-18408c21abc1",
+        "lexical_config_hash": "d2217813d62c8f758e33d534f9d8704d10a2d7de4c2034cba080ac0c0bd4e26f"
+      },
+      "exact_topic": {
+        "search_id": "167baac7-af95-45cf-884d-9e3235f51f3d",
+        "cached": true,
+        "scope_counts": {
+          "total_documents": 1,
+          "total_chunks": 46,
+          "eligible_documents": 1,
+          "eligible_chunks": 46,
+          "excluded_unknown_documents": 0,
+          "excluded_unknown_chunks": 0
+        },
+        "filters": {
+          "year_min": null,
+          "year_max": null,
+          "source_types": [],
+          "full_text_only": false,
+          "human_status": null,
+          "target_ids": [],
+          "phenotype_ids": [],
+          "ancestries": [],
+          "include_unknown": false
+        },
+        "candidate_count": 45,
+        "result_count": 45,
+        "branch_counts": {
+          "dense": 40,
+          "lexical": 40
+        },
+        "usage": {
+          "input_tokens": 0,
+          "embedding_calls": 0,
+          "cache_hits": 1,
+          "estimated_embedding_usd": 0,
+          "reserved_embedding_usd": 0,
+          "cost_status": "partial",
+          "uncertain": false,
+          "read_units": 1,
+          "write_units": 0
+        },
+        "canonical_text_scope_and_rrf_verified": true,
+        "trace_id": "a6858199-3509-4cde-9ea6-2d54d05fbef4",
+        "top_candidates": [
+          {
+            "chunk_id": "229cc5be-0a4a-5f3c-9187-851e0ebf68c3",
+            "rank": 1,
+            "dense_rank": 1,
+            "lexical_rank": 2,
+            "score": 0.03252247488101533,
+            "section_path": [
+              "Discussion"
+            ]
+          },
+          {
+            "chunk_id": "f87fa9b7-0f9a-56c0-970d-ccb79cf1c0f9",
+            "rank": 2,
+            "dense_rank": 4,
+            "lexical_rank": 1,
+            "score": 0.03201844262295082,
+            "section_path": [
+              "Abstract",
+              "Design"
+            ]
+          },
+          {
+            "chunk_id": "19f5948a-172c-55dc-a892-515fea50e0d6",
+            "rank": 3,
+            "dense_rank": 12,
+            "lexical_rank": 4,
+            "score": 0.029513888888888888,
+            "section_path": [
+              "Abstract",
+              "kwd-group1"
+            ]
+          },
+          {
+            "chunk_id": "2375f520-5274-584d-aa5b-d6af7d1bc36b",
+            "rank": 4,
+            "dense_rank": 14,
+            "lexical_rank": 7,
+            "score": 0.02843888664784187,
+            "section_path": [
+              "Results",
+              "Combination effects of PNPLA3, TM6SF2 and HSD17B13 on disease severity"
+            ]
+          },
+          {
+            "chunk_id": "3c354bc4-1519-5926-acfb-f9f6fb2c5aec",
+            "rank": 5,
+            "dense_rank": 8,
+            "lexical_rank": 14,
+            "score": 0.02821939586645469,
+            "section_path": [
+              "Associated Data"
+            ]
+          }
+        ]
+      },
+      "paraphrase": {
+        "search_id": "9054a1fa-958d-43ae-bf2c-630c11f65f02",
+        "cached": true,
+        "scope_counts": {
+          "total_documents": 1,
+          "total_chunks": 46,
+          "eligible_documents": 1,
+          "eligible_chunks": 46,
+          "excluded_unknown_documents": 0,
+          "excluded_unknown_chunks": 0
+        },
+        "filters": {
+          "year_min": null,
+          "year_max": null,
+          "source_types": [],
+          "full_text_only": false,
+          "human_status": null,
+          "target_ids": [],
+          "phenotype_ids": [],
+          "ancestries": [],
+          "include_unknown": false
+        },
+        "candidate_count": 44,
+        "result_count": 44,
+        "branch_counts": {
+          "dense": 40,
+          "lexical": 40
+        },
+        "usage": {
+          "input_tokens": 0,
+          "embedding_calls": 0,
+          "cache_hits": 1,
+          "estimated_embedding_usd": 0,
+          "reserved_embedding_usd": 0,
+          "cost_status": "partial",
+          "uncertain": false,
+          "read_units": 1,
+          "write_units": 0
+        },
+        "canonical_text_scope_and_rrf_verified": true,
+        "trace_id": "934a51dd-5202-488b-a04c-6aebf9b27c13",
+        "top_candidates": [
+          {
+            "chunk_id": "229cc5be-0a4a-5f3c-9187-851e0ebf68c3",
+            "rank": 1,
+            "dense_rank": 1,
+            "lexical_rank": 4,
+            "score": 0.03201844262295082,
+            "section_path": [
+              "Discussion"
+            ]
+          },
+          {
+            "chunk_id": "388d931b-2f14-5131-acab-b66edad87ead",
+            "rank": 2,
+            "dense_rank": 5,
+            "lexical_rank": 12,
+            "score": 0.029273504273504274,
+            "section_path": [
+              "Results",
+              "Combination effects of PNPLA3, TM6SF2 and HSD17B13 on disease severity"
+            ]
+          },
+          {
+            "chunk_id": "231a4670-8fe0-5189-b577-a5d611200647",
+            "rank": 3,
+            "dense_rank": 13,
+            "lexical_rank": 5,
+            "score": 0.029083245521601686,
+            "section_path": [
+              "Results",
+              "TM6SF2 and severity of non-alcoholic fatty liver disease"
+            ]
+          },
+          {
+            "chunk_id": "333aeee7-fdb3-5d29-802f-3da10c47cb0a",
+            "rank": 4,
+            "dense_rank": 9,
+            "lexical_rank": 11,
+            "score": 0.028577260665441927,
+            "section_path": [
+              "Results",
+              "PNPLA3 and severity of non-alcoholic fatty liver disease"
+            ]
+          },
+          {
+            "chunk_id": "19f5948a-172c-55dc-a892-515fea50e0d6",
+            "rank": 5,
+            "dense_rank": 21,
+            "lexical_rank": 2,
+            "score": 0.028474711270410194,
+            "section_path": [
+              "Abstract",
+              "kwd-group1"
+            ]
+          }
+        ]
+      },
+      "year_full_text": {
+        "search_id": "972a115d-fe1b-41fd-a362-c0b6d0924d5a",
+        "cached": true,
+        "scope_counts": {
+          "total_documents": 1,
+          "total_chunks": 46,
+          "eligible_documents": 1,
+          "eligible_chunks": 46,
+          "excluded_unknown_documents": 0,
+          "excluded_unknown_chunks": 0
+        },
+        "filters": {
+          "year_min": 2021,
+          "year_max": 2021,
+          "source_types": [],
+          "full_text_only": true,
+          "human_status": null,
+          "target_ids": [],
+          "phenotype_ids": [],
+          "ancestries": [],
+          "include_unknown": false
+        },
+        "candidate_count": 45,
+        "result_count": 45,
+        "branch_counts": {
+          "dense": 40,
+          "lexical": 40
+        },
+        "usage": {
+          "input_tokens": 0,
+          "embedding_calls": 0,
+          "cache_hits": 1,
+          "estimated_embedding_usd": 0,
+          "reserved_embedding_usd": 0,
+          "cost_status": "partial",
+          "uncertain": false,
+          "read_units": 1,
+          "write_units": 0
+        },
+        "canonical_text_scope_and_rrf_verified": true,
+        "trace_id": "b9239613-79db-4852-8ffb-8ad577fc3d06",
+        "top_candidates": [
+          {
+            "chunk_id": "229cc5be-0a4a-5f3c-9187-851e0ebf68c3",
+            "rank": 1,
+            "dense_rank": 1,
+            "lexical_rank": 2,
+            "score": 0.03252247488101533,
+            "section_path": [
+              "Discussion"
+            ]
+          },
+          {
+            "chunk_id": "f87fa9b7-0f9a-56c0-970d-ccb79cf1c0f9",
+            "rank": 2,
+            "dense_rank": 4,
+            "lexical_rank": 1,
+            "score": 0.03201844262295082,
+            "section_path": [
+              "Abstract",
+              "Design"
+            ]
+          },
+          {
+            "chunk_id": "19f5948a-172c-55dc-a892-515fea50e0d6",
+            "rank": 3,
+            "dense_rank": 12,
+            "lexical_rank": 4,
+            "score": 0.029513888888888888,
+            "section_path": [
+              "Abstract",
+              "kwd-group1"
+            ]
+          },
+          {
+            "chunk_id": "2375f520-5274-584d-aa5b-d6af7d1bc36b",
+            "rank": 4,
+            "dense_rank": 14,
+            "lexical_rank": 7,
+            "score": 0.02843888664784187,
+            "section_path": [
+              "Results",
+              "Combination effects of PNPLA3, TM6SF2 and HSD17B13 on disease severity"
+            ]
+          },
+          {
+            "chunk_id": "3c354bc4-1519-5926-acfb-f9f6fb2c5aec",
+            "rank": 5,
+            "dense_rank": 8,
+            "lexical_rank": 14,
+            "score": 0.02821939586645469,
+            "section_path": [
+              "Associated Data"
+            ]
+          }
+        ]
+      },
+      "zero_scope": {
+        "search_id": "acb41e6d-f073-459f-b1be-b973d5318caf",
+        "cached": true,
+        "scope_counts": {
+          "total_documents": 1,
+          "total_chunks": 46,
+          "eligible_documents": 0,
+          "eligible_chunks": 0,
+          "excluded_unknown_documents": 0,
+          "excluded_unknown_chunks": 0
+        },
+        "filters": {
+          "year_min": 2022,
+          "year_max": null,
+          "source_types": [],
+          "full_text_only": true,
+          "human_status": null,
+          "target_ids": [],
+          "phenotype_ids": [],
+          "ancestries": [],
+          "include_unknown": false
+        },
+        "candidate_count": 0,
+        "result_count": 0,
+        "branch_counts": {
+          "dense": 0,
+          "lexical": 0
+        },
+        "usage": {
+          "input_tokens": 0,
+          "embedding_calls": 0,
+          "cache_hits": 0,
+          "estimated_embedding_usd": 0,
+          "reserved_embedding_usd": 0,
+          "cost_status": "partial",
+          "uncertain": false,
+          "read_units": 0,
+          "write_units": 0
+        },
+        "canonical_text_scope_and_rrf_verified": true,
+        "trace_id": "07eade87-dc25-460b-b5cb-628e5dc2417c",
+        "top_candidates": []
+      },
+      "repeat_snapshot_reused": true,
+      "repeat_query_cached": true,
+      "embedding_ledger_before": {
+        "calls": 6,
+        "tokens": 17797,
+        "estimated_embedding_usd": 0.00035593999999999996,
+        "uncertain": 0
+      },
+      "embedding_ledger_after": {
+        "calls": 6,
+        "tokens": 17797,
+        "estimated_embedding_usd": 0.00035593999999999996,
+        "uncertain": 0
+      },
+      "new_embedding_calls": 0,
+      "live_trace_readback": {
+        "status": "passed",
+        "query_batches": 1,
+        "records_checked": 35,
+        "traces": [
+          {
+            "trace_id": "b9ed0506-8cbf-4f44-bc0d-94d24d7741c1",
+            "child_count": 5,
+            "empty_inputs_outputs": true,
+            "safe_metadata_checked": true
+          },
+          {
+            "trace_id": "a6858199-3509-4cde-9ea6-2d54d05fbef4",
+            "child_count": 7,
+            "empty_inputs_outputs": true,
+            "safe_metadata_checked": true
+          },
+          {
+            "trace_id": "934a51dd-5202-488b-a04c-6aebf9b27c13",
+            "child_count": 7,
+            "empty_inputs_outputs": true,
+            "safe_metadata_checked": true
+          },
+          {
+            "trace_id": "b9239613-79db-4852-8ffb-8ad577fc3d06",
+            "child_count": 7,
+            "empty_inputs_outputs": true,
+            "safe_metadata_checked": true
+          },
+          {
+            "trace_id": "07eade87-dc25-460b-b5cb-628e5dc2417c",
+            "child_count": 4,
+            "empty_inputs_outputs": true,
+            "safe_metadata_checked": true
+          }
+        ]
+      },
+      "human_relevance_assessment": "separate manual review required; not a benchmark or scientific conclusion"
+    }
+  },
+  "manual": {
+    "browser": "native Chrome",
+    "cached_exact_query": "passed",
+    "target_results_source_excerpts_and_offsets": "passed",
+    "notes": "Fresh targeted check; original complete desktop/narrow/filter/keyboard evidence is retained in m06-verification.json.",
+    "cached_paraphrase": "passed",
+    "edit_invalidation": "passed"
+  },
+  "limitations": [
+    "Direct target Results fused ranks 11/10; no claim of improved relevance.",
+    "Original valid nondefault RRF k browser entry remained untested; automated settings coverage passed."
+  ]
+}

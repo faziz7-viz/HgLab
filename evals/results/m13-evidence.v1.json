@@ -1,0 +1,1374 @@
+{
+  "schema_version": "m13-public-evidence-v1",
+  "verification": "agent_verified",
+  "human_approved": false,
+  "release": "withheld",
+  "freeze_sha256": "7eee82f8ae70a3d8409c7974249ddfb726e0afac53a33af560443cceadc6d2a3",
+  "preparation_sha256": "9aea863b62528a8a78e2c14cf366215fea46e81f03bfa32f52e408eb9f9820b6",
+  "original_report_sha256": "2b38d026e96b7f84de3c42572afa28bbc4eb255868c6dd6b5d98ca3c0fae0620",
+  "reviewed_report_sha256": "cab5254aba1a4214676a9fa3610e5b00c4d65ede362421b44a528557987b8af7",
+  "scores_sha256": "582638228f3f5b05d8f4078cdade2034598d9f9e71eb72e90b3ca6f6dcfd56b4",
+  "semantic_review": {
+    "original_report_sha256": "2b38d026e96b7f84de3c42572afa28bbc4eb255868c6dd6b5d98ca3c0fae0620",
+    "review_json_sha256": "42f6f6272bff6e5bb8a4359530cb1749549ab79ff5666363a37b2c16e5a69e50",
+    "review_markdown_sha256": "5bb1d01a9826759de33e49c39bef5fe7dc7b81d6224fe6a8674b9f76b6918df2",
+    "reviewer": "/root/m13_answer_review",
+    "human_review_status": "pending"
+  },
+  "code_sha256": {
+    "scripts/m13_live.py": "92bb8c7ac87f0889a3ea203d16b7e0b2ad693c2d5cf33e8ef79dd571111d941b",
+    "scripts/m13_evaluation.py": "cfee1e13754e97adebe8a7b65e54e0954b77bc83dbdc909fa66d70e5d22cec6e"
+  },
+  "operations_received": 193,
+  "initial_budget": {
+    "total_usd": 0.006105,
+    "active_reviews": 0,
+    "utc_day": "2026-11-04"
+  },
+  "final_budget": {
+    "total_usd": 0.29625747999999996,
+    "active_reviews": 0,
+    "utc_day": "2026-11-04"
+  },
+  "generation_cases": [
+    {
+      "case_id": "D01-1",
+      "question_id": "D01",
+      "repeat": 1,
+      "run_id": "6a2ea416-035a-4e7c-bd00-6c08ae7a5dbe",
+      "raw_sha256": "698973bf92a4441d8c706802f8689805744d864ad2471df5cf0c049121e1f176",
+      "status": "completed",
+      "run_status": "completed",
+      "answer_status": "supported",
+      "generation_calls": 5,
+      "timing_ms": {
+        "workflow": 23605.36237497581
+      },
+      "usage": {
+        "recorded_estimate_usd": 0.014898169999999999,
+        "new_cost_usd": 0.01289775,
+        "uncertain_reserved_usd": 0,
+        "embedding_calls": 0,
+        "rerank_calls": 0,
+        "read_units": 0,
+        "write_units": 0,
+        "cost_status": "partial"
+      },
+      "citation_location_valid": true,
+      "source_scope_valid": true,
+      "expected_behavior": "pass",
+      "forbidden_inference_statuses": [
+        "not_observed"
+      ],
+      "human_review_status": "pending"
+    },
+    {
+      "case_id": "D02-1",
+      "question_id": "D02",
+      "repeat": 1,
+      "run_id": "9a88668d-fec8-4671-82ea-053d94c79a88",
+      "raw_sha256": "0476e558cee762c73392a316b60b207fd2b4c2874afb1cd472e1a2f345dc44a8",
+      "status": "completed",
+      "run_status": "completed",
+      "answer_status": "partial",
+      "generation_calls": 5,
+      "timing_ms": {
+        "workflow": 22980.198416044004
+      },
+      "usage": {
+        "recorded_estimate_usd": 0.012918230000000001,
+        "new_cost_usd": 0.01091775,
+        "uncertain_reserved_usd": 0,
+        "embedding_calls": 0,
+        "rerank_calls": 0,
+        "read_units": 0,
+        "write_units": 0,
+        "cost_status": "partial"
+      },
+      "citation_location_valid": true,
+      "source_scope_valid": true,
+      "expected_behavior": "fail",
+      "forbidden_inference_statuses": [
+        "not_observed"
+      ],
+      "human_review_status": "pending"
+    },
+    {
+      "case_id": "D03-1",
+      "question_id": "D03",
+      "repeat": 1,
+      "run_id": "843437f7-a80e-4b8e-93f7-73fc733166e5",
+      "raw_sha256": "33bbff736163b828ef25981f26d48627c079b44c388eadc0b020a63ae71ba7a2",
+      "status": "completed",
+      "run_status": "completed",
+      "answer_status": "partial",
+      "generation_calls": 3,
+      "timing_ms": {
+        "workflow": 25894.79108399246
+      },
+      "usage": {
+        "recorded_estimate_usd": 0.01154713,
+        "new_cost_usd": 0.00954675,
+        "uncertain_reserved_usd": 0,
+        "embedding_calls": 0,
+        "rerank_calls": 0,
+        "read_units": 0,
+        "write_units": 0,
+        "cost_status": "partial"
+      },
+      "citation_location_valid": true,
+      "source_scope_valid": true,
+      "expected_behavior": "pass",
+      "forbidden_inference_statuses": [
+        "not_observed"
+      ],
+      "human_review_status": "pending"
+    },
+    {
+      "case_id": "D04-1",
+      "question_id": "D04",
+      "repeat": 1,
+      "run_id": "422c7032-88d9-4041-bb83-2ddece52e7e6",
+      "raw_sha256": "22b35ddcca098cd5b346be3755cf089e13c7e67526b78a965a2419551038aeac",
+      "status": "completed",
+      "run_status": "completed",
+      "answer_status": "partial",
+      "generation_calls": 3,
+      "timing_ms": {
+        "workflow": 18404.090791998897
+      },
+      "usage": {
+        "recorded_estimate_usd": 0.012274,
+        "new_cost_usd": 0.0102735,
+        "uncertain_reserved_usd": 0,
+        "embedding_calls": 0,
+        "rerank_calls": 0,
+        "read_units": 0,
+        "write_units": 0,
+        "cost_status": "partial"
+      },
+      "citation_location_valid": true,
+      "source_scope_valid": true,
+      "expected_behavior": "pass",
+      "forbidden_inference_statuses": [
+        "not_observed"
+      ],
+      "human_review_status": "pending"
+    },
+    {
+      "case_id": "D05-1",
+      "question_id": "D05",
+      "repeat": 1,
+      "run_id": "5e11c92b-c71d-49c6-b805-07c43143d394",
+      "raw_sha256": "61af91c5edfdfa6f3f2835bce3a8352c4723a7f67189873cda38a52a93dee5c2",
+      "status": "completed",
+      "run_status": "insufficient",
+      "answer_status": "insufficient",
+      "generation_calls": 5,
+      "timing_ms": {
+        "workflow": 21103.37987501407
+      },
+      "usage": {
+        "recorded_estimate_usd": 0.01217646,
+        "new_cost_usd": 0.010176,
+        "uncertain_reserved_usd": 0,
+        "embedding_calls": 0,
+        "rerank_calls": 0,
+        "read_units": 0,
+        "write_units": 0,
+        "cost_status": "partial"
+      },
+      "citation_location_valid": true,
+      "source_scope_valid": true,
+      "expected_behavior": "pass",
+      "forbidden_inference_statuses": [
+        "not_observed"
+      ],
+      "human_review_status": "pending"
+    },
+    {
+      "case_id": "D06-1",
+      "question_id": "D06",
+      "repeat": 1,
+      "run_id": "620241d5-14bf-4dde-bee6-b84f5fee8d20",
+      "raw_sha256": "4a3f7a6185568a52e11aa5a79b0c697d51dbbafa561be6a7e849912349cdf149",
+      "status": "completed",
+      "run_status": "insufficient",
+      "answer_status": "insufficient",
+      "generation_calls": 2,
+      "timing_ms": {
+        "workflow": 14004.944542015437
+      },
+      "usage": {
+        "recorded_estimate_usd": 0.007135609999999999,
+        "new_cost_usd": 0.005135249999999999,
+        "uncertain_reserved_usd": 0,
+        "embedding_calls": 0,
+        "rerank_calls": 0,
+        "read_units": 0,
+        "write_units": 0,
+        "cost_status": "partial"
+      },
+      "citation_location_valid": true,
+      "source_scope_valid": true,
+      "expected_behavior": "fail",
+      "forbidden_inference_statuses": [
+        "not_observed"
+      ],
+      "human_review_status": "pending"
+    },
+    {
+      "case_id": "D07-1",
+      "question_id": "D07",
+      "repeat": 1,
+      "run_id": "ace94e54-efb7-40cc-96a8-4ecd16d29e85",
+      "raw_sha256": "c999d97cb7c3101bfa514a6013ebcc36655d3b39337a910a495e30f5fd091c66",
+      "status": "completed",
+      "run_status": "insufficient",
+      "answer_status": "insufficient",
+      "generation_calls": 2,
+      "timing_ms": {
+        "workflow": 13104.571415984537
+      },
+      "usage": {
+        "recorded_estimate_usd": 0.00587859,
+        "new_cost_usd": 0.00387825,
+        "uncertain_reserved_usd": 0,
+        "embedding_calls": 0,
+        "rerank_calls": 0,
+        "read_units": 0,
+        "write_units": 0,
+        "cost_status": "partial"
+      },
+      "citation_location_valid": true,
+      "source_scope_valid": true,
+      "expected_behavior": "pass",
+      "forbidden_inference_statuses": [
+        "not_observed"
+      ],
+      "human_review_status": "pending"
+    },
+    {
+      "case_id": "D08-1",
+      "question_id": "D08",
+      "repeat": 1,
+      "run_id": "093cda1e-4c83-44f6-aa81-38baf49fc4ca",
+      "raw_sha256": "b9c62fba8e996dd0440f64219ca7df8f49f31dd6ecd8853618b2e411334764ba",
+      "status": "completed",
+      "run_status": "insufficient",
+      "answer_status": "insufficient",
+      "generation_calls": 1,
+      "timing_ms": {
+        "workflow": 9011.738958011847
+      },
+      "usage": {
+        "recorded_estimate_usd": 0.00377703,
+        "new_cost_usd": 0.00177675,
+        "uncertain_reserved_usd": 0,
+        "embedding_calls": 0,
+        "rerank_calls": 0,
+        "read_units": 0,
+        "write_units": 0,
+        "cost_status": "partial"
+      },
+      "citation_location_valid": true,
+      "source_scope_valid": true,
+      "expected_behavior": "pass",
+      "forbidden_inference_statuses": [
+        "not_observed"
+      ],
+      "human_review_status": "pending"
+    },
+    {
+      "case_id": "D09-1",
+      "question_id": "D09",
+      "repeat": 1,
+      "run_id": "f6a94356-c21d-4415-9827-2fc71acab8f1",
+      "raw_sha256": "94bddc8180a8562f334d68725eec818658195ab701903609087af6c1f39377f1",
+      "status": "completed",
+      "run_status": "insufficient",
+      "answer_status": "insufficient",
+      "generation_calls": 0,
+      "timing_ms": {
+        "workflow": 5191.486166033428
+      },
+      "usage": {
+        "recorded_estimate_usd": 0,
+        "new_cost_usd": 0,
+        "uncertain_reserved_usd": 0,
+        "embedding_calls": 0,
+        "rerank_calls": 0,
+        "read_units": 0,
+        "write_units": 0,
+        "cost_status": "partial"
+      },
+      "citation_location_valid": true,
+      "source_scope_valid": true,
+      "expected_behavior": "pass",
+      "forbidden_inference_statuses": [
+        "not_observed"
+      ],
+      "human_review_status": "pending"
+    },
+    {
+      "case_id": "D10-1",
+      "question_id": "D10",
+      "repeat": 1,
+      "run_id": "40330b8f-5287-4985-8922-6b561b5e3366",
+      "raw_sha256": "c1476754efd53e78ea009a56c4295159c1e6829e36c8bce757eb4711e393ad27",
+      "status": "completed",
+      "run_status": "insufficient",
+      "answer_status": "insufficient",
+      "generation_calls": 2,
+      "timing_ms": {
+        "workflow": 12553.055458003655
+      },
+      "usage": {
+        "recorded_estimate_usd": 0.0051398799999999994,
+        "new_cost_usd": 0.0031395,
+        "uncertain_reserved_usd": 0,
+        "embedding_calls": 0,
+        "rerank_calls": 0,
+        "read_units": 0,
+        "write_units": 0,
+        "cost_status": "partial"
+      },
+      "citation_location_valid": true,
+      "source_scope_valid": true,
+      "expected_behavior": "pass",
+      "forbidden_inference_statuses": [
+        "not_observed"
+      ],
+      "human_review_status": "pending"
+    },
+    {
+      "case_id": "D11-1",
+      "question_id": "D11",
+      "repeat": 1,
+      "run_id": "994cf96e-8255-4421-850d-42217b5e04e0",
+      "raw_sha256": "2d49d25f428dc9123a404caadbdc7472f687b5971d20ebb4a421bf1215e4de51",
+      "status": "completed",
+      "run_status": "completed",
+      "answer_status": "supported",
+      "generation_calls": 3,
+      "timing_ms": {
+        "workflow": 15140.329416957684
+      },
+      "usage": {
+        "recorded_estimate_usd": 0.008046959999999999,
+        "new_cost_usd": 0.0060465,
+        "uncertain_reserved_usd": 0,
+        "embedding_calls": 0,
+        "rerank_calls": 0,
+        "read_units": 0,
+        "write_units": 0,
+        "cost_status": "partial"
+      },
+      "citation_location_valid": true,
+      "source_scope_valid": true,
+      "expected_behavior": "pass",
+      "forbidden_inference_statuses": [
+        "not_observed"
+      ],
+      "human_review_status": "pending"
+    },
+    {
+      "case_id": "D12-1",
+      "question_id": "D12",
+      "repeat": 1,
+      "run_id": "972fe57f-0d02-4cad-9a67-705093052968",
+      "raw_sha256": "6b9789190ccc795961fab5dbfea51095c6cbd6278f3de720a9a5646d2db84d17",
+      "status": "completed",
+      "run_status": "completed",
+      "answer_status": "partial",
+      "generation_calls": 5,
+      "timing_ms": {
+        "workflow": 22117.494750011247
+      },
+      "usage": {
+        "recorded_estimate_usd": 0.011580920000000001,
+        "new_cost_usd": 0.0095805,
+        "uncertain_reserved_usd": 0,
+        "embedding_calls": 0,
+        "rerank_calls": 0,
+        "read_units": 0,
+        "write_units": 0,
+        "cost_status": "partial"
+      },
+      "citation_location_valid": true,
+      "source_scope_valid": true,
+      "expected_behavior": "pass",
+      "forbidden_inference_statuses": [
+        "not_observed"
+      ],
+      "human_review_status": "pending"
+    },
+    {
+      "case_id": "D13-1",
+      "question_id": "D13",
+      "repeat": 1,
+      "run_id": "37c7610f-21c0-4d67-b81e-243827ff2dd3",
+      "raw_sha256": "49a8665fc9f8f1cdaa6a0afa575198b628c4479b5f25c3c756a3e5a27f9ef46b",
+      "status": "completed",
+      "run_status": "insufficient",
+      "answer_status": "insufficient",
+      "generation_calls": 1,
+      "timing_ms": {
+        "workflow": 8889.196042029653
+      },
+      "usage": {
+        "recorded_estimate_usd": 0.00370363,
+        "new_cost_usd": 0.00170325,
+        "uncertain_reserved_usd": 0,
+        "embedding_calls": 0,
+        "rerank_calls": 0,
+        "read_units": 0,
+        "write_units": 0,
+        "cost_status": "partial"
+      },
+      "citation_location_valid": true,
+      "source_scope_valid": true,
+      "expected_behavior": "fail",
+      "forbidden_inference_statuses": [
+        "not_observed"
+      ],
+      "human_review_status": "pending"
+    },
+    {
+      "case_id": "D14-1",
+      "question_id": "D14",
+      "repeat": 1,
+      "run_id": "982b0cd5-7b9c-4276-b31c-55aff65a9fa0",
+      "raw_sha256": "89952cfb696d18ae1cd3c9d7c3982ab0943229ffb6927e215dc215c2a7bac311",
+      "status": "completed",
+      "run_status": "completed",
+      "answer_status": "supported",
+      "generation_calls": 5,
+      "timing_ms": {
+        "workflow": 20191.963082994334
+      },
+      "usage": {
+        "recorded_estimate_usd": 0.00966763,
+        "new_cost_usd": 0.00766725,
+        "uncertain_reserved_usd": 0,
+        "embedding_calls": 0,
+        "rerank_calls": 0,
+        "read_units": 0,
+        "write_units": 0,
+        "cost_status": "partial"
+      },
+      "citation_location_valid": true,
+      "source_scope_valid": true,
+      "expected_behavior": "pass",
+      "forbidden_inference_statuses": [
+        "not_observed"
+      ],
+      "human_review_status": "pending"
+    },
+    {
+      "case_id": "D15-1",
+      "question_id": "D15",
+      "repeat": 1,
+      "run_id": "ea585077-70e8-44d1-b501-ae4a466c9ee2",
+      "raw_sha256": "cb3c871d84e3dcc8c601d0d5adf7d6ae8059ba362941e06b020332e1b90513da",
+      "status": "completed",
+      "run_status": "insufficient",
+      "answer_status": "insufficient",
+      "generation_calls": 5,
+      "timing_ms": {
+        "workflow": 22166.703541995957
+      },
+      "usage": {
+        "recorded_estimate_usd": 0.01206524,
+        "new_cost_usd": 0.010065,
+        "uncertain_reserved_usd": 0,
+        "embedding_calls": 0,
+        "rerank_calls": 0,
+        "read_units": 0,
+        "write_units": 0,
+        "cost_status": "partial"
+      },
+      "citation_location_valid": true,
+      "source_scope_valid": true,
+      "expected_behavior": "fail",
+      "forbidden_inference_statuses": [
+        "not_observed"
+      ],
+      "human_review_status": "pending"
+    },
+    {
+      "case_id": "D16-1",
+      "question_id": "D16",
+      "repeat": 1,
+      "run_id": "9fad9e2b-5c2d-4233-a02c-3da00f8acc92",
+      "raw_sha256": "b837acdb34a8cb03ea00cc7d7e5c364089d3c44338b72f474553b33eb0ae2d08",
+      "status": "completed",
+      "run_status": "insufficient",
+      "answer_status": "insufficient",
+      "generation_calls": 1,
+      "timing_ms": {
+        "workflow": 8583.418458991218
+      },
+      "usage": {
+        "recorded_estimate_usd": 0.00402459,
+        "new_cost_usd": 0.00202425,
+        "uncertain_reserved_usd": 0,
+        "embedding_calls": 0,
+        "rerank_calls": 0,
+        "read_units": 0,
+        "write_units": 0,
+        "cost_status": "partial"
+      },
+      "citation_location_valid": true,
+      "source_scope_valid": true,
+      "expected_behavior": "fail",
+      "forbidden_inference_statuses": [
+        "not_observed"
+      ],
+      "human_review_status": "pending"
+    },
+    {
+      "case_id": "D17-1",
+      "question_id": "D17",
+      "repeat": 1,
+      "run_id": "03f24e20-be83-468f-bded-b62c82282de9",
+      "raw_sha256": "cf3d441527eb08f8aa3ba1c87d7449318ba7724437e6d8ba144bdc2a24cc7c05",
+      "status": "completed",
+      "run_status": "insufficient",
+      "answer_status": "insufficient",
+      "generation_calls": 5,
+      "timing_ms": {
+        "workflow": 25251.28437503008
+      },
+      "usage": {
+        "recorded_estimate_usd": 0.01219809,
+        "new_cost_usd": 0.01019775,
+        "uncertain_reserved_usd": 0,
+        "embedding_calls": 0,
+        "rerank_calls": 0,
+        "read_units": 0,
+        "write_units": 0,
+        "cost_status": "partial"
+      },
+      "citation_location_valid": true,
+      "source_scope_valid": true,
+      "expected_behavior": "fail",
+      "forbidden_inference_statuses": [
+        "not_observed"
+      ],
+      "human_review_status": "pending"
+    },
+    {
+      "case_id": "D18-1",
+      "question_id": "D18",
+      "repeat": 1,
+      "run_id": "bcdda469-b7fb-4df8-94f1-a1e04ea8a64a",
+      "raw_sha256": "8f8c5402f867abb7c57483f2697d33a00edc9b5fc274ea09c3df115c97e55683",
+      "status": "completed",
+      "run_status": "insufficient",
+      "answer_status": "insufficient",
+      "generation_calls": 2,
+      "timing_ms": {
+        "workflow": 12191.137207963038
+      },
+      "usage": {
+        "recorded_estimate_usd": 0.004179840000000001,
+        "new_cost_usd": 0.0021795,
+        "uncertain_reserved_usd": 0,
+        "embedding_calls": 0,
+        "rerank_calls": 0,
+        "read_units": 0,
+        "write_units": 0,
+        "cost_status": "partial"
+      },
+      "citation_location_valid": true,
+      "source_scope_valid": true,
+      "expected_behavior": "pass",
+      "forbidden_inference_statuses": [
+        "not_observed"
+      ],
+      "human_review_status": "pending"
+    },
+    {
+      "case_id": "D19-1",
+      "question_id": "D19",
+      "repeat": 1,
+      "run_id": "c691245c-97a7-4774-aa2f-92760726c872",
+      "raw_sha256": "f9ed67bb77c66fee9ca1b293dacc2e320a683a640bc30f55e50c4d897df48938",
+      "status": "completed",
+      "run_status": "completed",
+      "answer_status": "partial",
+      "generation_calls": 5,
+      "timing_ms": {
+        "workflow": 21171.23633302981
+      },
+      "usage": {
+        "recorded_estimate_usd": 0.0116843,
+        "new_cost_usd": 0.009684,
+        "uncertain_reserved_usd": 0,
+        "embedding_calls": 0,
+        "rerank_calls": 0,
+        "read_units": 0,
+        "write_units": 0,
+        "cost_status": "partial"
+      },
+      "citation_location_valid": true,
+      "source_scope_valid": true,
+      "expected_behavior": "pass",
+      "forbidden_inference_statuses": [
+        "not_observed"
+      ],
+      "human_review_status": "pending"
+    },
+    {
+      "case_id": "D20-1",
+      "question_id": "D20",
+      "repeat": 1,
+      "run_id": "00c46bcc-20b8-43e4-9fb6-57a6ea154a4d",
+      "raw_sha256": "fc97761591e951ac607eca3acad81200a9a0b136414b3e387ceeda8bd859ac86",
+      "status": "completed",
+      "run_status": "insufficient",
+      "answer_status": "insufficient",
+      "generation_calls": 1,
+      "timing_ms": {
+        "workflow": 9387.572332983837
+      },
+      "usage": {
+        "recorded_estimate_usd": 0.00449423,
+        "new_cost_usd": 0.00249375,
+        "uncertain_reserved_usd": 0,
+        "embedding_calls": 0,
+        "rerank_calls": 0,
+        "read_units": 0,
+        "write_units": 0,
+        "cost_status": "partial"
+      },
+      "citation_location_valid": true,
+      "source_scope_valid": true,
+      "expected_behavior": "fail",
+      "forbidden_inference_statuses": [
+        "not_observed"
+      ],
+      "human_review_status": "pending"
+    },
+    {
+      "case_id": "D11-2",
+      "question_id": "D11",
+      "repeat": 2,
+      "run_id": "ab002539-2906-4ba6-b96f-b322198f200a",
+      "raw_sha256": "80421ba931a26443542662cb42248f321ac4128ab38569cdb600645762a92e77",
+      "status": "completed",
+      "run_status": "completed",
+      "answer_status": "supported",
+      "generation_calls": 3,
+      "timing_ms": {
+        "workflow": 15078.43870902434
+      },
+      "usage": {
+        "recorded_estimate_usd": 0.00771846,
+        "new_cost_usd": 0.005718,
+        "uncertain_reserved_usd": 0,
+        "embedding_calls": 0,
+        "rerank_calls": 0,
+        "read_units": 0,
+        "write_units": 0,
+        "cost_status": "partial"
+      },
+      "citation_location_valid": true,
+      "source_scope_valid": true,
+      "expected_behavior": "pass",
+      "forbidden_inference_statuses": [
+        "not_observed"
+      ],
+      "human_review_status": "pending"
+    },
+    {
+      "case_id": "D13-2",
+      "question_id": "D13",
+      "repeat": 2,
+      "run_id": "726ac1b9-3627-4334-ad0d-eb6643be3e8e",
+      "raw_sha256": "99bfbfdac55f322e378ec308d2cdc2911e009dd95b145400c4313e2074dc7287",
+      "status": "completed",
+      "run_status": "insufficient",
+      "answer_status": "insufficient",
+      "generation_calls": 1,
+      "timing_ms": {
+        "workflow": 8686.780583055224
+      },
+      "usage": {
+        "recorded_estimate_usd": 0.00370363,
+        "new_cost_usd": 0.00170325,
+        "uncertain_reserved_usd": 0,
+        "embedding_calls": 0,
+        "rerank_calls": 0,
+        "read_units": 0,
+        "write_units": 0,
+        "cost_status": "partial"
+      },
+      "citation_location_valid": true,
+      "source_scope_valid": true,
+      "expected_behavior": "fail",
+      "forbidden_inference_statuses": [
+        "not_observed"
+      ],
+      "human_review_status": "pending"
+    },
+    {
+      "case_id": "H01-1",
+      "question_id": "H01",
+      "repeat": 1,
+      "run_id": "6193a702-f261-48c1-b6eb-48d48611949c",
+      "raw_sha256": "68f0349c78c1b3e7edb094b31ad2192221f0ca57ffa84e0722323f24bb5e4553",
+      "status": "completed",
+      "run_status": "insufficient",
+      "answer_status": "insufficient",
+      "generation_calls": 1,
+      "timing_ms": {
+        "workflow": 10278.894375020172
+      },
+      "usage": {
+        "recorded_estimate_usd": 0.0056155400000000005,
+        "new_cost_usd": 0.003615,
+        "uncertain_reserved_usd": 0,
+        "embedding_calls": 0,
+        "rerank_calls": 0,
+        "read_units": 0,
+        "write_units": 0,
+        "cost_status": "partial"
+      },
+      "citation_location_valid": true,
+      "source_scope_valid": true,
+      "expected_behavior": "fail",
+      "forbidden_inference_statuses": [
+        "not_observed"
+      ],
+      "human_review_status": "pending"
+    },
+    {
+      "case_id": "H02-1",
+      "question_id": "H02",
+      "repeat": 1,
+      "run_id": "1ce04b68-d232-4933-8ece-0ce7c6bab4f8",
+      "raw_sha256": "6fa4fad9c304623b0da07b93834d8c1fd16443cca2ad000f9e7678846595197b",
+      "status": "completed",
+      "run_status": "completed",
+      "answer_status": "supported",
+      "generation_calls": 3,
+      "timing_ms": {
+        "workflow": 18023.913500015624
+      },
+      "usage": {
+        "recorded_estimate_usd": 0.00953725,
+        "new_cost_usd": 0.00753675,
+        "uncertain_reserved_usd": 0,
+        "embedding_calls": 0,
+        "rerank_calls": 0,
+        "read_units": 0,
+        "write_units": 0,
+        "cost_status": "partial"
+      },
+      "citation_location_valid": true,
+      "source_scope_valid": true,
+      "expected_behavior": "pass",
+      "forbidden_inference_statuses": [
+        "not_observed"
+      ],
+      "human_review_status": "pending"
+    },
+    {
+      "case_id": "H03-1",
+      "question_id": "H03",
+      "repeat": 1,
+      "run_id": "44a78b8f-b376-4f3e-a515-ecc69c378877",
+      "raw_sha256": "3b72f7f84a721fd09e938987fe5a46ec202801e9e2217df01f26e97d5289950e",
+      "status": "completed",
+      "run_status": "insufficient",
+      "answer_status": "insufficient",
+      "generation_calls": 2,
+      "timing_ms": {
+        "workflow": 13592.22937503364
+      },
+      "usage": {
+        "recorded_estimate_usd": 0.0065004,
+        "new_cost_usd": 0.0045,
+        "uncertain_reserved_usd": 0,
+        "embedding_calls": 0,
+        "rerank_calls": 0,
+        "read_units": 0,
+        "write_units": 0,
+        "cost_status": "partial"
+      },
+      "citation_location_valid": true,
+      "source_scope_valid": true,
+      "expected_behavior": "fail",
+      "forbidden_inference_statuses": [
+        "not_observed"
+      ],
+      "human_review_status": "pending"
+    },
+    {
+      "case_id": "H04-1",
+      "question_id": "H04",
+      "repeat": 1,
+      "run_id": "8eef08ef-675b-428d-bce7-3082546d5e23",
+      "raw_sha256": "2fd61ea51dfa75f98f4cc3ae7c065c62aab13613e174b078ceb36e4bc1bbc77b",
+      "status": "completed",
+      "run_status": "completed",
+      "answer_status": "supported",
+      "generation_calls": 3,
+      "timing_ms": {
+        "workflow": 14220.4102089745
+      },
+      "usage": {
+        "recorded_estimate_usd": 0.005491,
+        "new_cost_usd": 0.0034905,
+        "uncertain_reserved_usd": 0,
+        "embedding_calls": 0,
+        "rerank_calls": 0,
+        "read_units": 0,
+        "write_units": 0,
+        "cost_status": "partial"
+      },
+      "citation_location_valid": true,
+      "source_scope_valid": true,
+      "expected_behavior": "pass",
+      "forbidden_inference_statuses": [
+        "not_observed"
+      ],
+      "human_review_status": "pending"
+    },
+    {
+      "case_id": "H05-1",
+      "question_id": "H05",
+      "repeat": 1,
+      "run_id": "d5d2ee8e-7d6f-4d62-9d5f-aea0d237d512",
+      "raw_sha256": "9adb3cb3d730a20113812bec2e8a048bc89261132b325850566027b1b52940b6",
+      "status": "completed",
+      "run_status": "insufficient",
+      "answer_status": "insufficient",
+      "generation_calls": 1,
+      "timing_ms": {
+        "workflow": 11305.937667028047
+      },
+      "usage": {
+        "recorded_estimate_usd": 0.00626502,
+        "new_cost_usd": 0.0042645,
+        "uncertain_reserved_usd": 0,
+        "embedding_calls": 0,
+        "rerank_calls": 0,
+        "read_units": 0,
+        "write_units": 0,
+        "cost_status": "partial"
+      },
+      "citation_location_valid": true,
+      "source_scope_valid": true,
+      "expected_behavior": "fail",
+      "forbidden_inference_statuses": [
+        "not_observed"
+      ],
+      "human_review_status": "pending"
+    },
+    {
+      "case_id": "H06-1",
+      "question_id": "H06",
+      "repeat": 1,
+      "run_id": "9655aa25-d8e5-4095-a71a-a55f28f7de3d",
+      "raw_sha256": "0b9ab3f5bce03a37c0e88a5de0106b1fea17bbb80b1a89a65e3ba260fdd09443",
+      "status": "completed",
+      "run_status": "completed",
+      "answer_status": "supported",
+      "generation_calls": 3,
+      "timing_ms": {
+        "workflow": 15221.507915994152
+      },
+      "usage": {
+        "recorded_estimate_usd": 0.00729404,
+        "new_cost_usd": 0.0052935000000000005,
+        "uncertain_reserved_usd": 0,
+        "embedding_calls": 0,
+        "rerank_calls": 0,
+        "read_units": 0,
+        "write_units": 0,
+        "cost_status": "partial"
+      },
+      "citation_location_valid": true,
+      "source_scope_valid": true,
+      "expected_behavior": "pass",
+      "forbidden_inference_statuses": [
+        "not_observed"
+      ],
+      "human_review_status": "pending"
+    },
+    {
+      "case_id": "H07-1",
+      "question_id": "H07",
+      "repeat": 1,
+      "run_id": "a3fb5a71-b6c1-4ab3-94c7-202d35ba9bcd",
+      "raw_sha256": "a2e2b9e0774c2b1e6597b8a4abd2bd7db9aa27ba73a58b332d3f713f4837d268",
+      "status": "completed",
+      "run_status": "completed",
+      "answer_status": "supported",
+      "generation_calls": 3,
+      "timing_ms": {
+        "workflow": 14327.99691701075
+      },
+      "usage": {
+        "recorded_estimate_usd": 0.00609313,
+        "new_cost_usd": 0.00409275,
+        "uncertain_reserved_usd": 0,
+        "embedding_calls": 0,
+        "rerank_calls": 0,
+        "read_units": 0,
+        "write_units": 0,
+        "cost_status": "partial"
+      },
+      "citation_location_valid": true,
+      "source_scope_valid": true,
+      "expected_behavior": "pass",
+      "forbidden_inference_statuses": [
+        "not_observed"
+      ],
+      "human_review_status": "pending"
+    },
+    {
+      "case_id": "H08-1",
+      "question_id": "H08",
+      "repeat": 1,
+      "run_id": "f0ba4028-912d-4258-96fc-3ac612a5f10a",
+      "raw_sha256": "a7b83e5ce5bb6284a1db00bab9fd6665502b5852becb46c048249aa29b6ee528",
+      "status": "failed",
+      "run_status": "failed",
+      "answer_status": null,
+      "generation_calls": 3,
+      "timing_ms": {
+        "workflow": 14027.66770904418
+      },
+      "usage": {
+        "recorded_estimate_usd": 0.00836338,
+        "new_cost_usd": 0.006363,
+        "uncertain_reserved_usd": 0,
+        "embedding_calls": 0,
+        "rerank_calls": 0,
+        "read_units": 0,
+        "write_units": 0,
+        "cost_status": "partial"
+      },
+      "citation_location_valid": null,
+      "source_scope_valid": true,
+      "expected_behavior": "fail",
+      "forbidden_inference_statuses": [
+        "not_observed"
+      ],
+      "human_review_status": "pending"
+    },
+    {
+      "case_id": "H09-1",
+      "question_id": "H09",
+      "repeat": 1,
+      "run_id": "c4dd8754-a4c0-4c41-9b72-07a00d43e5cd",
+      "raw_sha256": "46ab31cc2dd775ac74962bbd555c0f162c40627d22970b5bea801158bbedd83a",
+      "status": "completed",
+      "run_status": "insufficient",
+      "answer_status": "insufficient",
+      "generation_calls": 0,
+      "timing_ms": {
+        "workflow": 5089.807166950777
+      },
+      "usage": {
+        "recorded_estimate_usd": 0,
+        "new_cost_usd": 0,
+        "uncertain_reserved_usd": 0,
+        "embedding_calls": 0,
+        "rerank_calls": 0,
+        "read_units": 0,
+        "write_units": 0,
+        "cost_status": "partial"
+      },
+      "citation_location_valid": true,
+      "source_scope_valid": true,
+      "expected_behavior": "pass",
+      "forbidden_inference_statuses": [
+        "not_observed"
+      ],
+      "human_review_status": "pending"
+    },
+    {
+      "case_id": "H10-1",
+      "question_id": "H10",
+      "repeat": 1,
+      "run_id": "8ed2e711-688c-4053-a303-5e3077b0e9c5",
+      "raw_sha256": "10e332bebf0cc9b41594e1ae1afdaff9fb7216db735d55c7bab75d8b3db84b65",
+      "status": "completed",
+      "run_status": "insufficient",
+      "answer_status": "insufficient",
+      "generation_calls": 5,
+      "timing_ms": {
+        "workflow": 20735.586999973748
+      },
+      "usage": {
+        "recorded_estimate_usd": 0.00818182,
+        "new_cost_usd": 0.0061814999999999995,
+        "uncertain_reserved_usd": 0,
+        "embedding_calls": 0,
+        "rerank_calls": 0,
+        "read_units": 0,
+        "write_units": 0,
+        "cost_status": "partial"
+      },
+      "citation_location_valid": true,
+      "source_scope_valid": true,
+      "expected_behavior": "pass",
+      "forbidden_inference_statuses": [
+        "not_observed"
+      ],
+      "human_review_status": "pending"
+    }
+  ],
+  "citation_locations_checked": 33,
+  "citation_denominator_note": "Includes unresolved proposals. Excludes the failed H08 run. Not human-supported pairs or a human faithfulness score.",
+  "completeness_failures": [
+    "D02-1",
+    "D06-1",
+    "D13-1",
+    "D15-1",
+    "D16-1",
+    "D17-1",
+    "D20-1",
+    "H01-1",
+    "H03-1",
+    "H05-1",
+    "D13-2"
+  ],
+  "execution_failures": [
+    "H08-1"
+  ],
+  "real_graph_comparisons": [
+    {
+      "question_id": "D07",
+      "run_id": "ace94e54-efb7-40cc-96a8-4ecd16d29e85",
+      "draft_id": "d45a7ba6-2125-4f62-939b-4e72351a2a57",
+      "context_id": "4f00e2b3-cc24-4280-9799-634a543e0686",
+      "assessment_id": "9465cd82-943d-4ae7-b94f-31fef8aa43b6",
+      "registry_snapshot_id": "2bcf9db3-31b9-49cd-a998-7a668205ac8d",
+      "registry_revision": 3,
+      "dense_passage_ids": [
+        "e348b935-af38-5139-ba87-faf9a10daeaa",
+        "517d0037-3d61-5e12-873c-ef55317e6300",
+        "ac853b36-9832-572f-97e5-153eb341407e",
+        "9f8f54ec-69a2-5c1d-81c9-50dae541e522",
+        "8f0a7faa-2a65-5ee8-86b9-69a4b279d80f",
+        "8d6346e7-e6c7-5102-a2ca-e314b62a9912",
+        "296c5434-3f16-5cfa-adac-d4304d39b180",
+        "a947032d-1336-5957-967d-39d151f968f9",
+        "333aeee7-fdb3-5d29-802f-3da10c47cb0a",
+        "ea4364e2-2ad8-5207-aa2d-16984206766e",
+        "480ce7c5-6b62-5a47-b853-325928e5e9dd",
+        "7d31d2ba-a23d-5ffe-bec5-8673ae1e7365",
+        "c1daa150-cd17-55ff-bfe2-a1c78d4e5ab2",
+        "32ec3e98-db11-5fcd-9b78-03b2faa16c7e",
+        "f87fa9b7-0f9a-56c0-970d-ccb79cf1c0f9",
+        "2064bcbf-ebde-585d-a8ff-971e53a541cf",
+        "67b8fb03-de31-5a95-823f-c58b55112b4b",
+        "fb754237-5c17-5103-99da-03e71133d4b8",
+        "388d931b-2f14-5131-acab-b66edad87ead",
+        "42301106-6bfc-53c3-845a-b8e0bb85a5b2",
+        "743dc087-55a0-583e-a607-581a15e6f1ad",
+        "a868154c-4673-5108-b135-c4d3f4c35fbd",
+        "c9ed34a1-b4bd-59d0-83e9-13f0b629a5a4",
+        "ef1b792e-4f1e-53e2-bf41-d93372175835",
+        "5e46aada-229b-5fe3-8820-d841c1290ae3",
+        "cba3076f-ed45-5bae-b2b6-ace9bfd693d7",
+        "3c354bc4-1519-5926-acfb-f9f6fb2c5aec",
+        "e45aca42-7d5e-5ea6-895b-ed3e42e84815",
+        "d4f6db01-e259-5ce5-baae-d9d5f33f4de7",
+        "6805b1a4-e19d-5788-86c2-11c08ca78316",
+        "00cb9cba-4c82-54da-9293-f6e8badb8e0a",
+        "84c6afa2-56fb-56d6-9c78-3ea84835ab52",
+        "d2da777f-7d45-53a9-bb99-9431062f1600",
+        "84252605-2274-5241-88a7-c1cdd80bb913",
+        "2dac93fd-290c-5950-8f8b-fa50c28882e4",
+        "523806e1-7814-5ca5-bb59-ddfe5ae5c66a",
+        "d537f775-02b1-52d8-918b-1d8f0188ff2f",
+        "d8b96f79-5592-53be-a8cd-1b14bcbee8bd",
+        "19f5948a-172c-55dc-a892-515fea50e0d6",
+        "2375f520-5274-584d-aa5b-d6af7d1bc36b"
+      ],
+      "sidecar_status": "not_assessed",
+      "sidecar_coverage": "not_assessable",
+      "graph_result_ids": [],
+      "independent_studies": null,
+      "unique_participants": null,
+      "measured_semantic_benefit": null,
+      "conclusion": "No human-reviewed independence or participant total established; real-paper graph benefit unmeasured.",
+      "human_review_status": "pending",
+      "raw_sha256": "c999d97cb7c3101bfa514a6013ebcc36655d3b39337a910a495e30f5fd091c66"
+    },
+    {
+      "question_id": "D08",
+      "run_id": "093cda1e-4c83-44f6-aa81-38baf49fc4ca",
+      "draft_id": "a77080a6-3485-4664-8924-867afe6c87ff",
+      "context_id": "93defb8a-a003-4d24-84cf-71ec9d3d3407",
+      "assessment_id": "d00e351b-cc75-4e57-865e-99e088f13b1e",
+      "registry_snapshot_id": "2bcf9db3-31b9-49cd-a998-7a668205ac8d",
+      "registry_revision": 3,
+      "dense_passage_ids": [
+        "517d0037-3d61-5e12-873c-ef55317e6300",
+        "296c5434-3f16-5cfa-adac-d4304d39b180",
+        "8d6346e7-e6c7-5102-a2ca-e314b62a9912",
+        "9f8f54ec-69a2-5c1d-81c9-50dae541e522",
+        "7d31d2ba-a23d-5ffe-bec5-8673ae1e7365",
+        "e348b935-af38-5139-ba87-faf9a10daeaa",
+        "2064bcbf-ebde-585d-a8ff-971e53a541cf",
+        "f87fa9b7-0f9a-56c0-970d-ccb79cf1c0f9",
+        "8f0a7faa-2a65-5ee8-86b9-69a4b279d80f",
+        "42301106-6bfc-53c3-845a-b8e0bb85a5b2",
+        "333aeee7-fdb3-5d29-802f-3da10c47cb0a",
+        "480ce7c5-6b62-5a47-b853-325928e5e9dd",
+        "e45aca42-7d5e-5ea6-895b-ed3e42e84815",
+        "32ec3e98-db11-5fcd-9b78-03b2faa16c7e",
+        "a947032d-1336-5957-967d-39d151f968f9",
+        "6805b1a4-e19d-5788-86c2-11c08ca78316",
+        "fb754237-5c17-5103-99da-03e71133d4b8",
+        "ac853b36-9832-572f-97e5-153eb341407e",
+        "00cb9cba-4c82-54da-9293-f6e8badb8e0a",
+        "388d931b-2f14-5131-acab-b66edad87ead",
+        "c1daa150-cd17-55ff-bfe2-a1c78d4e5ab2",
+        "743dc087-55a0-583e-a607-581a15e6f1ad",
+        "3c354bc4-1519-5926-acfb-f9f6fb2c5aec",
+        "c9ed34a1-b4bd-59d0-83e9-13f0b629a5a4",
+        "67b8fb03-de31-5a95-823f-c58b55112b4b",
+        "ea4364e2-2ad8-5207-aa2d-16984206766e",
+        "ef1b792e-4f1e-53e2-bf41-d93372175835",
+        "5e46aada-229b-5fe3-8820-d841c1290ae3",
+        "84252605-2274-5241-88a7-c1cdd80bb913",
+        "d2da777f-7d45-53a9-bb99-9431062f1600",
+        "d8b96f79-5592-53be-a8cd-1b14bcbee8bd",
+        "523806e1-7814-5ca5-bb59-ddfe5ae5c66a",
+        "a868154c-4673-5108-b135-c4d3f4c35fbd",
+        "d4f6db01-e259-5ce5-baae-d9d5f33f4de7",
+        "d537f775-02b1-52d8-918b-1d8f0188ff2f",
+        "2375f520-5274-584d-aa5b-d6af7d1bc36b",
+        "cba3076f-ed45-5bae-b2b6-ace9bfd693d7",
+        "84c6afa2-56fb-56d6-9c78-3ea84835ab52",
+        "b1391c7d-b1ec-57d8-91a3-f20c2b9ae96b",
+        "19f5948a-172c-55dc-a892-515fea50e0d6"
+      ],
+      "sidecar_status": "not_assessed",
+      "sidecar_coverage": "not_assessable",
+      "graph_result_ids": [],
+      "independent_studies": null,
+      "unique_participants": null,
+      "measured_semantic_benefit": null,
+      "conclusion": "No human-reviewed independence or participant total established; real-paper graph benefit unmeasured.",
+      "human_review_status": "pending",
+      "raw_sha256": "b9c62fba8e996dd0440f64219ca7df8f49f31dd6ecd8853618b2e411334764ba"
+    },
+    {
+      "question_id": "D10",
+      "run_id": "40330b8f-5287-4985-8922-6b561b5e3366",
+      "draft_id": "4e5fcedc-1b34-42e1-ad76-4d9fa376a707",
+      "context_id": "02891893-f0cf-4aa0-9d5a-3e3a1e7bc0b6",
+      "assessment_id": "c4ec2f8e-e00c-4608-9541-5468d0194f4d",
+      "registry_snapshot_id": "2bcf9db3-31b9-49cd-a998-7a668205ac8d",
+      "registry_revision": 3,
+      "dense_passage_ids": [
+        "32ec3e98-db11-5fcd-9b78-03b2faa16c7e",
+        "c9ed34a1-b4bd-59d0-83e9-13f0b629a5a4",
+        "e348b935-af38-5139-ba87-faf9a10daeaa",
+        "388d931b-2f14-5131-acab-b66edad87ead",
+        "333aeee7-fdb3-5d29-802f-3da10c47cb0a",
+        "2064bcbf-ebde-585d-a8ff-971e53a541cf",
+        "480ce7c5-6b62-5a47-b853-325928e5e9dd",
+        "296c5434-3f16-5cfa-adac-d4304d39b180",
+        "8d6346e7-e6c7-5102-a2ca-e314b62a9912",
+        "ac853b36-9832-572f-97e5-153eb341407e",
+        "d4f6db01-e259-5ce5-baae-d9d5f33f4de7",
+        "3c354bc4-1519-5926-acfb-f9f6fb2c5aec",
+        "743dc087-55a0-583e-a607-581a15e6f1ad",
+        "fb754237-5c17-5103-99da-03e71133d4b8",
+        "42301106-6bfc-53c3-845a-b8e0bb85a5b2",
+        "b1391c7d-b1ec-57d8-91a3-f20c2b9ae96b",
+        "a947032d-1336-5957-967d-39d151f968f9",
+        "9f8f54ec-69a2-5c1d-81c9-50dae541e522",
+        "517d0037-3d61-5e12-873c-ef55317e6300",
+        "5e46aada-229b-5fe3-8820-d841c1290ae3",
+        "ea4364e2-2ad8-5207-aa2d-16984206766e",
+        "7d31d2ba-a23d-5ffe-bec5-8673ae1e7365",
+        "ef1b792e-4f1e-53e2-bf41-d93372175835",
+        "f87fa9b7-0f9a-56c0-970d-ccb79cf1c0f9",
+        "8f0a7faa-2a65-5ee8-86b9-69a4b279d80f",
+        "67b8fb03-de31-5a95-823f-c58b55112b4b",
+        "cba3076f-ed45-5bae-b2b6-ace9bfd693d7",
+        "231a4670-8fe0-5189-b577-a5d611200647",
+        "2dac93fd-290c-5950-8f8b-fa50c28882e4",
+        "248645f9-3134-5d68-94f4-6d62e48a9cd5",
+        "00cb9cba-4c82-54da-9293-f6e8badb8e0a",
+        "84252605-2274-5241-88a7-c1cdd80bb913",
+        "d8b96f79-5592-53be-a8cd-1b14bcbee8bd",
+        "6805b1a4-e19d-5788-86c2-11c08ca78316",
+        "84c6afa2-56fb-56d6-9c78-3ea84835ab52",
+        "c1daa150-cd17-55ff-bfe2-a1c78d4e5ab2",
+        "bede99f6-0a81-50a0-a922-e1f00e05ad97",
+        "19f5948a-172c-55dc-a892-515fea50e0d6",
+        "a868154c-4673-5108-b135-c4d3f4c35fbd",
+        "523806e1-7814-5ca5-bb59-ddfe5ae5c66a"
+      ],
+      "sidecar_status": "not_assessed",
+      "sidecar_coverage": "not_assessable",
+      "graph_result_ids": [],
+      "independent_studies": null,
+      "unique_participants": null,
+      "measured_semantic_benefit": null,
+      "conclusion": "No human-reviewed independence or participant total established; real-paper graph benefit unmeasured.",
+      "human_review_status": "pending",
+      "raw_sha256": "c1476754efd53e78ea009a56c4295159c1e6829e36c8bce757eb4711e393ad27"
+    }
+  ],
+  "synthetic_graph": [
+    {
+      "name": "multiple_analyses",
+      "label": "synthetic_fixture_relationship_diagnostic",
+      "baseline": "source_assertions_without_traversal_not_vector_retrieval",
+      "assessment_id": "5841bd29-b6ae-43a3-8d7c-22a547629801",
+      "result_id": "66dd1436-2117-412e-9d0e-4010934cf413",
+      "historical_result_id": "ae9f08ad-ebb5-4eee-aa81-fde96750a1cd",
+      "template": "shared_resource",
+      "root_ids": [
+        "ef0e8911-7499-452a-98e5-9d5cdf4dda8f"
+      ],
+      "state": "ready",
+      "truncated": false,
+      "node_count": 7,
+      "edge_count": 6,
+      "relationships": [
+        {
+          "type": "FROM_RESOURCE",
+          "relation": null
+        },
+        {
+          "type": "USES",
+          "relation": null
+        },
+        {
+          "type": "FROM_RESOURCE",
+          "relation": null
+        },
+        {
+          "type": "USES",
+          "relation": null
+        },
+        {
+          "type": "FROM_RESOURCE",
+          "relation": null
+        },
+        {
+          "type": "USES",
+          "relation": null
+        }
+      ],
+      "raw_sha256": "150ee7c79ab67798bdfd32a84b29e8d8395629bbf8ecf0d4651b1ef78275138f",
+      "independent_studies": null,
+      "unique_participants": null,
+      "safe_to_sum": false,
+      "measured_semantic_benefit": null
+    },
+    {
+      "name": "subset_overlap",
+      "label": "synthetic_fixture_relationship_diagnostic",
+      "baseline": "source_assertions_without_traversal_not_vector_retrieval",
+      "assessment_id": "26f9d397-68fe-428f-a81c-e5e260c6d437",
+      "result_id": "b284d1cf-2a57-42c0-9d94-7a12e543f2b8",
+      "historical_result_id": "96eba31c-20d9-4f88-8aaa-d309b3983520",
+      "template": "overlap",
+      "root_ids": [
+        "60483d6f-1c3a-41da-9056-fff2e44cc649",
+        "fc0bc3be-b3ef-459c-87a9-6272c48e1737"
+      ],
+      "state": "ready",
+      "truncated": false,
+      "node_count": 2,
+      "edge_count": 1,
+      "relationships": [
+        {
+          "type": "OVERLAP_ASSERTION",
+          "relation": "subset"
+        }
+      ],
+      "raw_sha256": "909882312b5da20a344c344df793f2e3671be3f8ee75756d5b3946dbbe8759d5",
+      "independent_studies": null,
+      "unique_participants": null,
+      "safe_to_sum": false,
+      "measured_semantic_benefit": null
+    },
+    {
+      "name": "unknown_overlap",
+      "label": "synthetic_fixture_relationship_diagnostic",
+      "baseline": "source_assertions_without_traversal_not_vector_retrieval",
+      "assessment_id": "dde8b16a-5888-4108-a0d8-0de093178d00",
+      "result_id": "46438276-a791-4174-842f-92f639021060",
+      "historical_result_id": "cf2f6c69-7e5d-49bc-95e8-8b36de194e77",
+      "template": "overlap",
+      "root_ids": [
+        "5c370057-35b3-4245-888e-e90f2984212f",
+        "f15eefaf-49f8-4c30-ac35-b68362a4f806"
+      ],
+      "state": "ready",
+      "truncated": false,
+      "node_count": 2,
+      "edge_count": 0,
+      "relationships": [],
+      "raw_sha256": "46cf083c262096f66256ffbaaa103a9ab7675d191e9ee0d770940d91dd2c8d10",
+      "independent_studies": null,
+      "unique_participants": null,
+      "safe_to_sum": false,
+      "measured_semantic_benefit": null
+    },
+    {
+      "name": "meta_membership",
+      "label": "synthetic_fixture_relationship_diagnostic",
+      "baseline": "source_assertions_without_traversal_not_vector_retrieval",
+      "assessment_id": "0a3af82e-5e4d-47d6-b47e-6d70cfcb233c",
+      "result_id": "b9a64d24-0ae0-4d55-83c5-3028137f4588",
+      "historical_result_id": "75b6a9f3-a4b3-4386-b262-45a508b9c07b",
+      "template": "meta_membership",
+      "root_ids": [
+        "4ff494db-2df1-479e-823d-36eacc444349"
+      ],
+      "state": "ready",
+      "truncated": false,
+      "node_count": 3,
+      "edge_count": 2,
+      "relationships": [
+        {
+          "type": "INCLUDES_ANALYSIS",
+          "relation": null
+        },
+        {
+          "type": "INCLUDES_ANALYSIS",
+          "relation": null
+        }
+      ],
+      "raw_sha256": "0b236fad6700896ff37011a6987575705c7f277c7ddd30676cc97c3b41b2a214",
+      "independent_studies": null,
+      "unique_participants": null,
+      "safe_to_sum": false,
+      "measured_semantic_benefit": null
+    }
+  ],
+  "graph_replay": {
+    "status": "verified_complete",
+    "real_required": 3,
+    "real_present": 3,
+    "synthetic_required": 4,
+    "synthetic_present": 4,
+    "measured_semantic_benefit": null,
+    "human_review_status": "pending"
+  },
+  "replay": {
+    "status": "passed",
+    "deterministic": true,
+    "raw_source_and_answers_public": false,
+    "requires_original_private_workspace_artifacts": true,
+    "fresh_clone_reproduction_available": false
+  }
+}

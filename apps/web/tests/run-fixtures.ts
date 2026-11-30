@@ -1,0 +1,15 @@
+// Hand-authored M11 provider-double wires. No real research output or provider calls.
+import {draft,id,other} from './draft-fixtures.ts';
+import {assessment} from './registry-fixtures.ts';
+import {defaultFilters} from '../src/lib/hybrid.ts';
+export {id,other};
+export const input={question:'Illustrative question?',corpus_snapshot_id:id,filters:defaultFilters(),include_open_targets:false,profile_id:'papers-m11-v1'};
+export const usage={generation_calls:0,repair_count:0,embedding_calls:0,rerank_calls:0,graph_queries:0,new_estimated_usd:0,reused_estimated_usd:0,reserved_usd:.25,uncertain_usd:0,cost_status:'partial',uncertain:false};
+export const run={run_id:id,schema_version:'m11-run-v1',status:'queued',answer_status:'pending',created_at:'2026-11-03T12:00:00Z',execution_started_at:null,finished_at:null,deadline_at:null,execution_ms:0,remaining_ms:120000,queued_ms:0,cancel_requested_at:null,profile_id:'papers-m11-v1',configuration_hash:'a'.repeat(64),query_hash:draft.query_hash,corpus_snapshot_id:id,evidence_registry_snapshot_id:assessment.evidence_registry_snapshot_id,registry_revision:assessment.registry_revision,filter_hash:'59f8f4eef52e2b22949521e976292c9455b73253deda5e8c8a211ffbc597a6cb',search_id:null,context_id:null,draft_id:null,assessment_id:null,graph_result_ids:[],draft_url:null,evidence_url:`/api/v1/runs/${id}/evidence`,overlap_url:`/api/v1/runs/${id}/overlap`,progress:{current_stages:[],completed_stages:[],stage_count:17,last_event_seq:0},warnings:[],limitations:[],usage,resume_allowed:false,resume_count:0,error:null,trace:{id,delivery_status:'disabled'}};
+export const envelope={run_id:id,status:'queued',reused:false,status_url:`/api/v1/runs/${id}`,events_url:`/api/v1/runs/${id}/events`,evidence_url:run.evidence_url,overlap_url:run.overlap_url};
+export const finalRun={...run,status:'completed',answer_status:'supported',execution_started_at:run.created_at,deadline_at:'2026-11-03T12:02:00Z',finished_at:'2026-11-03T12:00:20Z',execution_ms:20000,remaining_ms:100000,search_id:draft.search_id,context_id:draft.context_id,draft_id:draft.id,assessment_id:assessment.id,draft_url:`/api/v1/evidence-drafts/${draft.id}`};
+export const original={...assessment,basis:'original_draft',draft_id:draft.id,context_id:draft.context_id,snapshot_id:draft.snapshot_id,summaries:assessment.summaries.map(s=>({...s,snapshot_id:draft.snapshot_id}))};
+export const evidence={run_id:id,status:'completed',answer_status:'supported',input:{question:input.question,normalized_question:input.question,filters:input.filters,corpus_snapshot_id:id},draft,assessment:original,availability:'available',unavailable_reason:null};
+export const pending={...evidence,status:'queued',answer_status:'pending',draft:null,assessment:null,availability:'pending'};
+export const overlap={run_id:id,assessment_id:assessment.id,evidence_registry_snapshot_id:run.evidence_registry_snapshot_id,coverage:'not_assessable',status:'not_assessed',results:[],warnings:[]};
+export const event={run_id:id,seq:1,type:'stage_started',occurred_at:run.created_at,status:'running',stage:'validate_scope',stage_status:'running',code:null,summary:'Validating source scope.',usage:null};

@@ -1,0 +1,410 @@
+{
+  "milestone": "M14",
+  "date": "2026-11-04",
+  "status": "complete_agent_verified",
+  "agent_verified": true,
+  "human_approved": false,
+  "authorization": "Autonomous sequential work through M14; stop before M15. No deployment, external publication or deferred enrichment.",
+  "scope": {
+    "interface": "local_operator_cli",
+    "production_adapter": "services/api/app/integrations/open_targets",
+    "entry_point": "scripts/m14_smoke.py",
+    "endpoint": "https://mcp.platform.opentargets.org/mcp",
+    "answer_enrichment_enabled": false,
+    "paper_workflow_include_open_targets": false,
+    "api_ui_database_changes": false,
+    "cloud_trace": "not_applicable_standalone_local_audit",
+    "new_dependencies": false,
+    "m15_started": false
+  },
+  "release": {
+    "status": "withheld",
+    "basis": "M13 quality, human-evaluation and manual walkthrough limitations remain. M14 contract verification does not release the paper or enriched product."
+  },
+  "commits": {
+    "m13_completion": "ad9ce3e",
+    "m14_design_and_discovered_contract": "9634437"
+  },
+  "limits": {
+    "tool_calls": 6,
+    "http_requests": 9,
+    "evidence_pages": 2,
+    "rows_per_page": 10,
+    "evidence_rows_total": 20,
+    "response_bytes": 1048576,
+    "aggregate_response_bytes": 4194304,
+    "automatic_retries": 0,
+    "aggregate_admission_network_finalization_seconds": 90,
+    "hard_whole_process_runtime_bound": false,
+    "deadline_notes": "Signal timer covers admission, including submitted audit persistence, network and decode. It is disarmed for received-receipt persistence and projection between requests; persistence and cleanup may outlast the aggregate budget. Admission and finalization check remaining aggregate time; expiry cannot publish a complete result."
+  },
+  "contract": {
+    "file": "services/api/app/integrations/open_targets/contract.v1.json",
+    "sha256": "d7cfce5bc1516bec4f783546903de15b9c89f06c9cbce8bba0887579f772ad69",
+    "protocol": "2025-06-18",
+    "graphql_schema_sha256": "373934bd5fd15ff86c2d8b2378ac882fd7cddc64269ce8efae6ea30d1e167692",
+    "schema_categories": [
+      "disease-associations",
+      "entity-search",
+      "platform-metadata"
+    ],
+    "tool_schema_hashes": {
+      "get_open_targets_graphql_schema": "1c75ad54fe048d98e6643d2cb328b860386686d5a0ddc1ffbd046073960feab7",
+      "search_entities": "71dca2e4b9f86fbb242aea2465fad51032923e434eccc7bce41f2c38473ae59c",
+      "query_open_targets_graphql": "5456a02d3c36615ffe61799d02b815334f0e8a247e232935d9c9018f6c5989ae"
+    },
+    "allowed_tools": [
+      "get_open_targets_graphql_schema",
+      "search_entities",
+      "query_open_targets_graphql"
+    ],
+    "other_discovered_tools_not_allowed": [
+      "get_type_dependencies",
+      "batch_query_open_targets_graphql"
+    ],
+    "official_documentation": "https://platform-docs.opentargets.org/data-access/model-context-protocol",
+    "documentation_mcp_used_as_data": false
+  },
+  "discovery_preparation": {
+    "status": "recorded_actual_preparation_not_final_adapter_acceptance",
+    "observed_by": "root; artifacts inspected by independent design reviewer",
+    "tool_calls": 4,
+    "http_requests": 7,
+    "anonymous_access": "observed_during_discovery_only",
+    "protocol": "2025-06-18",
+    "server_version": "2026.7.1",
+    "server_version_is_data_release": false,
+    "target": {
+      "query": "HSD17B13",
+      "id": "ENSG00000170509",
+      "label": "HSD17B13"
+    },
+    "phenotype": {
+      "query": "non-alcoholic fatty liver disease",
+      "id": "EFO_1001248",
+      "label": "non-alcoholic fatty liver",
+      "mapping_note": "Exact provider label differs from the initial search string. Explicit operator selection of this narrower diagnostic scope is not a synonym or human-review claim."
+    },
+    "supplied_data_release": {
+      "year": "26",
+      "month": "09",
+      "iteration": null
+    },
+    "first_page": {
+      "retrieved_at": "2026-11-04T18:15:37.767479+00:00",
+      "reported_record_count": 232,
+      "rows": 10,
+      "next_cursor_present": true,
+      "complete": false
+    },
+    "artifact_sha256": {
+      ".local/m14-discovery/discovery.json": "ff0572a3cfe0021efdde984aad28ce623dab815ecc69cba73cdacfa3efc4533c",
+      ".local/m14-discovery/entities.json": "40cea932f522cab60a437ef16fae3d74c31f1b45fed8f728e40f658bec156819",
+      ".local/m14-discovery/schema.json": "b61058de0afa37c98ce0e4780871a3898e0a84e36400a659cf74192c37adbf6b",
+      ".local/m14-discovery/labels.json": "98164935855ae00ae9734c326ed6c2285e7fb95c72e2e4887eeda7673379c154",
+      ".local/m14-discovery/evidence.json": "c4d8ddcd946dce561f3b84f65000f989787926109d0e1efb7d0f351ee96d6940"
+    }
+  },
+  "implemented_adapter_live": {
+    "status": "passed_bounded_live_diagnostic_partial_coverage",
+    "output_directory": ".local/m14-live-20261104",
+    "root_observed_exit_code": 0,
+    "result_status": "partial",
+    "complete": false,
+    "tool_calls": 5,
+    "http_requests": 8,
+    "pages": 2,
+    "rows": 20,
+    "reported_record_count": 232,
+    "replay": "passed_separate_offline_cli_exit_0",
+    "manual_field_trace": "passed_reparsed_raw_sse",
+    "code_hashes": {
+      "services/api/app/integrations/open_targets/contracts.py": "4746698bbbb5f4382abc75c53fb436878f0fe0d960aefa784b83d033827783b4",
+      "services/api/app/integrations/open_targets/client.py": "efbd86807f6e5951f5dcfd5020b7752bcadfa167bca1f9549143d0ffe6f25f84",
+      "services/api/app/integrations/open_targets/service.py": "b76b4940e0de86465e3db00fa32e1f18461b2ced0a7f11c2835c73d23b61777a",
+      "scripts/m14_smoke.py": "e661021be823dca547afcb0e9d1de96acd0d94b26291597547c27d9d26fca25e"
+    },
+    "elapsed_seconds": 1.983113,
+    "elapsed_scope": "Saved audit start-to-finish interval, not a hard whole-process guarantee.",
+    "started_at": "2026-11-05T03:41:25.980212+00:00",
+    "finished_at": "2026-11-05T03:41:27.963325+00:00",
+    "observed_local_date": "2026-11-04_America_New_York",
+    "warnings": [
+      "PAGE_LIMIT"
+    ],
+    "pagination": {
+      "complete": false,
+      "max_pages": 2,
+      "next_cursor_present": true,
+      "page_size": 10,
+      "pages": 2,
+      "reason": "PAGE_LIMIT",
+      "reported_total": 232,
+      "returned": 20
+    },
+    "target": {
+      "id": "ENSG00000170509",
+      "label": "HSD17B13",
+      "selection": "unique_exact_label"
+    },
+    "phenotype": {
+      "id": "EFO_1001248",
+      "label": "non-alcoholic fatty liver",
+      "selection": "explicit_operator"
+    },
+    "release_if_supplied": {
+      "iteration": null,
+      "month": "09",
+      "year": "26"
+    },
+    "protocol": "2025-06-18",
+    "server": {
+      "name": "Model Context Protocol server for Open Targets Platform version 2026.7.1",
+      "version": "2026.7.1"
+    },
+    "templates": [
+      {
+        "exchange_index": 6,
+        "id": "m14-candidate-labels",
+        "raw_sha256": "6fc281ccc1dd9ae74aa2998a26f35cb3e05f2ed57eaffe845a04cb1fb68e0847",
+        "retrieved_at": "2026-11-05T03:41:27.564985+00:00",
+        "sha256": "8501923179dbae3f799033dfee00a0d12a6486709dac316bf507db77fca6da43",
+        "variables": {
+          "diseases": [
+            "EFO_1001248"
+          ],
+          "targets": [
+            "ENSG00000170509"
+          ]
+        },
+        "version": "v1",
+        "cursor_present": false
+      },
+      {
+        "exchange_index": 7,
+        "id": "m14-target-phenotype-evidence",
+        "raw_sha256": "484eec0e3b27bc9de6f1189f6a0ff0dd56943f96d77443156928b562b1499125",
+        "retrieved_at": "2026-11-05T03:41:27.781969+00:00",
+        "sha256": "42ec2aa72a24fbe3ad3d0d25b27ca2754d9057d7effcae150ea31b78e9749024",
+        "variables": {
+          "disease": "EFO_1001248",
+          "size": 10,
+          "target": "ENSG00000170509"
+        },
+        "version": "v1",
+        "cursor_present": false
+      },
+      {
+        "exchange_index": 8,
+        "id": "m14-target-phenotype-evidence",
+        "raw_sha256": "a0c221e170691ef36d7b86f86ee72aa9cb69fff96115eed249ee0a1bdeb842e1",
+        "retrieved_at": "2026-11-05T03:41:27.958365+00:00",
+        "sha256": "42ec2aa72a24fbe3ad3d0d25b27ca2754d9057d7effcae150ea31b78e9749024",
+        "variables": {
+          "disease": "EFO_1001248",
+          "size": 10,
+          "target": "ENSG00000170509"
+        },
+        "version": "v1",
+        "cursor_present": true
+      }
+    ],
+    "field_trace": {
+      "exchange_index": 7,
+      "field": "score",
+      "pointer": "/result/structuredContent/data/target/evidences/rows/0/score",
+      "raw_sha256": "484eec0e3b27bc9de6f1189f6a0ff0dd56943f96d77443156928b562b1499125",
+      "value_sha256": "6b86b273ff34fce19d6b804eff5a3f5747ada4eaa22f1d49c01e52ddb7875b4b",
+      "value": 1,
+      "raw_artifact": "response-07.raw",
+      "exchange_artifact": "exchange-07.json",
+      "content_type": "text/event-stream",
+      "reparsed_from_raw": true
+    },
+    "release_provenance": {
+      "exchange_index": 8,
+      "field": "release_if_supplied",
+      "pointer": "/result/structuredContent/data/meta/dataVersion",
+      "raw_sha256": "a0c221e170691ef36d7b86f86ee72aa9cb69fff96115eed249ee0a1bdeb842e1",
+      "value_sha256": "965b222f77bd9a39e68b9ba643050cf84d9b71d9af85f88ebdd937d74dffe8b5"
+    },
+    "result_sha256": "7544f86be7b7e991a1f09949e6860dba914dc45985c3d2d2091171d1345e9ebe",
+    "terminal_rejection": null,
+    "live_log": ".local/m14-live-20261104.log",
+    "replay_log": ".local/m14-replay-20261104.log",
+    "source_inspection": ".local/m14-source-inspection.json",
+    "field_checked_at": "2026-11-05T03:41:42.456293+00:00"
+  },
+  "checks": {
+    "final_affected_suite": {
+      "status": "passed",
+      "passed": 188,
+      "warnings": 13,
+      "seconds": 0.73,
+      "exit_code": 0,
+      "log": ".local/m14-affected-final.log",
+      "observed_by": "root; log inspected by documentation agent",
+      "includes": [
+        "test_open_targets_client.py",
+        "test_open_targets_service.py",
+        "test_m14_smoke.py",
+        "test_workflow_contracts.py"
+      ]
+    },
+    "workflow_enrichment_gate_regression": {
+      "status": "passed_in_final_affected_suite",
+      "evidence": ".local/m14-affected-final.log"
+    },
+    "synthetic_truncation": {
+      "status": "passed_in_final_affected_suite",
+      "label": "synthetic_fixture_not_live_response"
+    },
+    "transport_checkpoint": {
+      "status": "passed_checkpoint_not_final_acceptance",
+      "passed": 55,
+      "warnings": 13,
+      "seconds": 0.11,
+      "log": ".local/m14-transport-final.log",
+      "observed_by": "author; log inspected by documentation agent"
+    },
+    "cli_checkpoint": {
+      "status": "passed_checkpoint_not_final_acceptance",
+      "passed": 14,
+      "warnings": 13,
+      "seconds": 0.08,
+      "log": ".local/m14-cli-green.log",
+      "observed_by": "root; log inspected by documentation agent"
+    },
+    "web_baseline": {
+      "status": "unchanged_prior_m13_baseline",
+      "passed": 287,
+      "typecheck": "passed_in_m13",
+      "production_build": "passed_in_m13",
+      "evidence": "docs/m13-verification.json",
+      "new_m14_web_build_claimed": false
+    },
+    "counting_note": "Focused and repeated test counts are overlapping evidence, not additive unique-test totals.",
+    "deadline_and_local_rejection_regressions": {
+      "status": "passed_in_final_affected_suite",
+      "required_cases": [
+        "expiry after submitted intent before egress does not increment HTTP/tool counters",
+        "expiry during receipt persistence preserves received response and ends partial/unavailable at finalization",
+        "replay validates exact local rejection state, counters, request binding and finalization proof"
+      ]
+    },
+    "offline_workspace_binding": {
+      "status": "passed_in_final_affected_suite",
+      "requirement": "Replay rejects a saved workspace differing from local workspace configuration, without requiring unrelated provider credentials."
+    },
+    "local_runtime_availability": {
+      "status": "passed_read_only_http",
+      "api_health": 200,
+      "api_ready": 200,
+      "web_question": 200,
+      "web_evidence": 200,
+      "web_brief": 200,
+      "web_root": 307,
+      "web_root_redirect_followed": false,
+      "native_browser_test": false,
+      "evidence": ".local/m14-runtime-check.json"
+    },
+    "unrelated_pending_index_preservation": {
+      "status": "unchanged_read_only_exact_row_comparison",
+      "state_sha256": "82b361f2cde06555f211b0501d6c62d78aa0301e9bc77ea60f06f7db2fedae97",
+      "worker_started": false,
+      "evidence": ".local/m14-unrelated-state-final.json",
+      "phase": "after_backend_and_live_adapter"
+    },
+    "broad_backend_checkpoint": {
+      "status": "passed_checkpoint_before_last_isolated_corrections",
+      "log": ".local/m14-backend-final.log",
+      "timing_note": "Started before the final admission and exact JSON identity regressions/corrections. Final current M14/workflow code is covered by the 188-test affected suite; this broader run is not a final-code full-suite claim.",
+      "passed": 2092,
+      "warnings": 13,
+      "seconds": 619.1,
+      "exit_code": 0
+    },
+    "audit_request_identity_red_green": {
+      "status": "passed_in_final_affected_suite",
+      "red_log": ".local/m14-cli-request-identity-red.log",
+      "regressions": 2,
+      "scope": "submitted and received audit request canonical identity"
+    },
+    "parsed_raw_type_identity_red_green": {
+      "status": "passed_in_final_affected_suite",
+      "red_log": ".local/m14-replay-types-red.log",
+      "green_log": ".local/m14-replay-types-green.log",
+      "red_cases": 4,
+      "scope": "Reject bool/float parsed RPC ID substitutions for raw integer IDs in normal and timeout receipts."
+    }
+  },
+  "review": {
+    "design": "closed_no_blocking_decisions",
+    "design_evidence": ".superpowers/sdd/2026-11-04-m14/contract-audit.md",
+    "implementation": "passed_spec_and_quality",
+    "whole_milestone": "passed",
+    "evidence": ".superpowers/sdd/2026-11-04-m14/resumed-review.md",
+    "independent_test_checkpoint": {
+      "passed": 182,
+      "warnings": 13,
+      "seconds": 0.68,
+      "exit_code": 0
+    },
+    "closed_findings": [
+      "Validate saved audit status before default console inspection.",
+      "Fsync parent directory before egress after creating run directory.",
+      "Validate wire/error consistency when parsed response is absent.",
+      "Bind offline replay to the local workspace without unrelated provider configuration.",
+      "Scope timeout to guarded admission/network/decode, preserve local rejection counters, and replay finalization proofs.",
+      "Verify each audit operation request against its own canonical hash; do not rely on Python bool/int equality."
+    ],
+    "latest_scoped_recheck": "passed_including_exact_audit_request_and_parsed_envelope_type_identity",
+    "final_spec": "passed",
+    "final_quality": "passed",
+    "final_saved_evidence_acceptance": "passed",
+    "unresolved_material_findings": 0,
+    "independent_saved_evidence_checks": {
+      "offline_replay": "passed_with_httpx_Client_construction_forbidden",
+      "current_code_hashes_verified": 4,
+      "raw_exchanges_reparsed": 8,
+      "field_locators_verified": 150,
+      "aggregate_raw_bytes": 206675,
+      "maximum_raw_response_bytes": 176465,
+      "private_regular_files": 18,
+      "run_directory_mode": "0700"
+    }
+  },
+  "manual_checks": {
+    "browser": "not_applicable_no_m14_browser_component",
+    "implemented_adapter_entity_scope": "passed_explicit_EFO_1001248_source_label_preserved",
+    "raw_field_locator_and_hash": "passed_score_1_reparsed_from_raw_sse",
+    "partial_completeness_warning": "passed_live_PAGE_LIMIT_20_of_232_with_remaining_cursor",
+    "human_scientific_review": "not_performed"
+  },
+  "privacy_and_cost": {
+    "raw_artifacts": "owner_only_ignored_local_files",
+    "session_headers": "memory_only_not_artifacts_or_console",
+    "model_calls": 0,
+    "mcp_cost_usd": null,
+    "mcp_cost_status": "unknown",
+    "no_zero_price_inferred": true,
+    "cloud_trace_or_readback_claimed": false
+  },
+  "limitations": [
+    "Official service is experimental; changed required schema or SDL stops queries for review.",
+    "At most twenty external evidence records are retained; this is not exhaustive literature retrieval.",
+    "Provider record counts and scores do not establish independent studies, unique participants, causality or drug success.",
+    "External literature identifiers do not establish that their source publications were read.",
+    "The explicit diagnostic phenotype is narrower than the application default disease label.",
+    "No M15 external-answer enrichment, local publication reconciliation or additional study count is implemented.",
+    "The aggregate deadline is not a hard whole-process runtime bound; persistence and cleanup may outlast it.",
+    "Replay establishes saved transcript consistency and local workspace binding, not scientific correctness or human approval.",
+    "Fresh live coverage is deliberately partial: twenty of 232 provider evidence records over two pages, with a remaining cursor and PAGE_LIMIT warning."
+  ],
+  "opening_instructions": {
+    "walkthrough": "docs/m14-walkthrough.md",
+    "inspect": "uv run --project services/api python scripts/m14_smoke.py --output .local/m14-live-20261104",
+    "replay": "uv run --project services/api python scripts/m14_smoke.py --replay --output .local/m14-live-20261104",
+    "prerequisites": "Inspection/replay require the original private completed run directory. Live execution requires existing local configuration and explicit --live on a new output directory."
+  }
+}

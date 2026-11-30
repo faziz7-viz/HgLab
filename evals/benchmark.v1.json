@@ -1,0 +1,228 @@
+{
+  "attribution": {
+    "doi": "10.1007/s12072-021-10200-y",
+    "license": "CC BY 4.0",
+    "license_url": "https://creativecommons.org/licenses/by/4.0/",
+    "title": "Combined effects of PNPLA3, TM6SF2 and HSD17B13 variants on severity of biopsy-proven non-alcoholic fatty liver disease"
+  },
+  "benchmark_id": "hgel-p06-provisional-m13-v1",
+  "config_files": [
+    "configs/baseline.v1.json",
+    "configs/alternative.v1.json"
+  ],
+  "execution_policy": {
+    "batch_stop_usd": 2,
+    "concurrency": 1,
+    "daily_usd": 5,
+    "minimum_percentile_n": 30,
+    "per_run_usd": 0.25
+  },
+  "generation_cases": [
+    {
+      "case_id": "D01-1",
+      "config_id": "baseline",
+      "question_id": "D01",
+      "repeat": 1
+    },
+    {
+      "case_id": "D02-1",
+      "config_id": "baseline",
+      "question_id": "D02",
+      "repeat": 1
+    },
+    {
+      "case_id": "D03-1",
+      "config_id": "baseline",
+      "question_id": "D03",
+      "repeat": 1
+    },
+    {
+      "case_id": "D04-1",
+      "config_id": "baseline",
+      "question_id": "D04",
+      "repeat": 1
+    },
+    {
+      "case_id": "D05-1",
+      "config_id": "baseline",
+      "question_id": "D05",
+      "repeat": 1
+    },
+    {
+      "case_id": "D06-1",
+      "config_id": "baseline",
+      "question_id": "D06",
+      "repeat": 1
+    },
+    {
+      "case_id": "D07-1",
+      "config_id": "baseline",
+      "question_id": "D07",
+      "repeat": 1
+    },
+    {
+      "case_id": "D08-1",
+      "config_id": "baseline",
+      "question_id": "D08",
+      "repeat": 1
+    },
+    {
+      "case_id": "D09-1",
+      "config_id": "baseline",
+      "question_id": "D09",
+      "repeat": 1
+    },
+    {
+      "case_id": "D10-1",
+      "config_id": "baseline",
+      "question_id": "D10",
+      "repeat": 1
+    },
+    {
+      "case_id": "D11-1",
+      "config_id": "baseline",
+      "question_id": "D11",
+      "repeat": 1
+    },
+    {
+      "case_id": "D12-1",
+      "config_id": "baseline",
+      "question_id": "D12",
+      "repeat": 1
+    },
+    {
+      "case_id": "D13-1",
+      "config_id": "baseline",
+      "question_id": "D13",
+      "repeat": 1
+    },
+    {
+      "case_id": "D14-1",
+      "config_id": "baseline",
+      "question_id": "D14",
+      "repeat": 1
+    },
+    {
+      "case_id": "D15-1",
+      "config_id": "baseline",
+      "question_id": "D15",
+      "repeat": 1
+    },
+    {
+      "case_id": "D16-1",
+      "config_id": "baseline",
+      "question_id": "D16",
+      "repeat": 1
+    },
+    {
+      "case_id": "D17-1",
+      "config_id": "baseline",
+      "question_id": "D17",
+      "repeat": 1
+    },
+    {
+      "case_id": "D18-1",
+      "config_id": "baseline",
+      "question_id": "D18",
+      "repeat": 1
+    },
+    {
+      "case_id": "D19-1",
+      "config_id": "baseline",
+      "question_id": "D19",
+      "repeat": 1
+    },
+    {
+      "case_id": "D20-1",
+      "config_id": "baseline",
+      "question_id": "D20",
+      "repeat": 1
+    },
+    {
+      "case_id": "H01-1",
+      "config_id": "baseline",
+      "question_id": "H01",
+      "repeat": 1
+    },
+    {
+      "case_id": "H02-1",
+      "config_id": "baseline",
+      "question_id": "H02",
+      "repeat": 1
+    },
+    {
+      "case_id": "H03-1",
+      "config_id": "baseline",
+      "question_id": "H03",
+      "repeat": 1
+    },
+    {
+      "case_id": "H04-1",
+      "config_id": "baseline",
+      "question_id": "H04",
+      "repeat": 1
+    },
+    {
+      "case_id": "H05-1",
+      "config_id": "baseline",
+      "question_id": "H05",
+      "repeat": 1
+    },
+    {
+      "case_id": "H06-1",
+      "config_id": "baseline",
+      "question_id": "H06",
+      "repeat": 1
+    },
+    {
+      "case_id": "H07-1",
+      "config_id": "baseline",
+      "question_id": "H07",
+      "repeat": 1
+    },
+    {
+      "case_id": "H08-1",
+      "config_id": "baseline",
+      "question_id": "H08",
+      "repeat": 1
+    },
+    {
+      "case_id": "H09-1",
+      "config_id": "baseline",
+      "question_id": "H09",
+      "repeat": 1
+    },
+    {
+      "case_id": "H10-1",
+      "config_id": "baseline",
+      "question_id": "H10",
+      "repeat": 1
+    },
+    {
+      "case_id": "D11-2",
+      "config_id": "baseline",
+      "question_id": "D11",
+      "repeat": 2
+    },
+    {
+      "case_id": "D13-2",
+      "config_id": "baseline",
+      "question_id": "D13",
+      "repeat": 2
+    }
+  ],
+  "graph_question_ids": [
+    "D07",
+    "D08",
+    "D10"
+  ],
+  "judgments_file": "judgments.jsonl",
+  "label_policy": "agent_provisional_human_pending",
+  "metric_policy": "union-full-span_matching-binary-ndcg_single-hit-mrr_at10-v1",
+  "question_files": {
+    "dev": "questions.dev.jsonl",
+    "heldout": "questions.heldout.jsonl"
+  },
+  "schema_version": "m13-benchmark-v1",
+  "source_file": "configs/sources.v1.json"
+}

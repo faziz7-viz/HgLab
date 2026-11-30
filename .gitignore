@@ -1,0 +1,17 @@
+.DS_Store
+.env
+.env.*
+!.env.example
+.local/
+.venv/
+__pycache__/
+.pytest_cache/
+*.pyc
+node_modules/
+.next/
+*.tsbuildinfo
+.superpowers/
+data/
+exports/
+!apps/web/src/app/api/exports/
+!apps/web/src/app/api/exports/**

@@ -1,0 +1,31 @@
+import type {FilterSpec} from './hybrid';
+import type {DraftResult} from './evidence-draft';
+import type {Assessment} from './registry-types';
+import type {GraphResult} from './graph-types';
+import {ENRICHED_PROFILE} from './external-context.ts';
+import type {ExternalContext,ExternalScope,RunProfile} from './external-context';
+export const RUN_STATUSES=['queued','running','interrupted','completed','insufficient','degraded','failed','cancelled'] as const;
+export type RunStatus=typeof RUN_STATUSES[number];
+export const RUN_STAGES=['validate_scope','normalize_query','prepare_retrieval','retrieve_dense','retrieve_lexical','fuse','rerank','select_context','bind_draft','extract_evidence','check_overlap','reconcile_evidence','draft_answer','verify_citations','repair','recheck','finalize'] as const;
+export const ENRICHED_RUN_STAGES=['validate_scope','query_open_targets',...RUN_STAGES.slice(1)] as const;
+export type RunStage=typeof ENRICHED_RUN_STAGES[number];
+export const runStages=(profile:RunProfile)=>profile===ENRICHED_PROFILE?ENRICHED_RUN_STAGES:RUN_STAGES;
+export const RUN_ERRORS=['INVALID_REQUEST','REQUEST_TOO_LARGE','NOT_FOUND','ENRICHMENT_NOT_ENABLED','PROFILE_UNAVAILABLE','CONFIGURATION_MISMATCH','IDEMPOTENCY_CONFLICT','SNAPSHOT_NOT_READY','SNAPSHOT_REVOKED','FILTER_SCOPE_MISMATCH','SOURCE_UNAVAILABLE','REGISTRY_SOURCE_UNAVAILABLE','CHECKPOINT_UNAVAILABLE','RUN_CONCURRENCY_LIMIT','RUN_BUDGET_EXCEEDED','DAILY_BUDGET_EXCEEDED','RUN_NOT_RESUMABLE','RUN_DEADLINE_EXCEEDED','PROVIDER_OUTCOME_UNKNOWN','PROVIDER_UNAVAILABLE','PROVIDER_RESPONSE_INVALID','RETRIEVAL_FAILED','VERIFICATION_FAILED','WORKER_OWNERSHIP_LOST','EVENT_CURSOR_INVALID','INTERNAL_ERROR'] as const;
+export const RUN_WARNINGS=['EMPTY_SCOPE','NO_RETRIEVAL_RESULTS','NO_SELECTED_CONTEXT','NO_ACCEPTED_EVIDENCE','NO_SUPPORTED_CLAIMS','PARTIAL_SUPPORT','RERANK_FALLBACK','GRAPH_NOT_ASSESSABLE','GRAPH_UNAVAILABLE','GRAPH_STALE','GRAPH_TRUNCATED','GRAPH_BOUNDED_SUBSET','IDENTITY_REVIEW_REQUIRED','OVERLAP_UNKNOWN','REPAIR_BUDGET_UNAVAILABLE','PROVIDER_COST_UNCERTAIN','PRICE_INCOMPLETE','CANDIDATES_REJECTED','EVIDENCE_REJECTED','CLAIMS_REJECTED','CONFLICT_PROPOSAL_REJECTED','WORKER_INTERRUPTED','TRACE_DELIVERY_FAILED','CACHED_RESULT_REUSED','SOURCE_VERIFICATION_UNAVAILABLE','SCOPE_BREADTH_LIMITATION','MACHINE_REVIEW_ONLY'] as const;
+export const RUN_LIMITATIONS=['GRAPH_NOT_ASSESSABLE','GRAPH_UNAVAILABLE','GRAPH_STALE','GRAPH_TRUNCATED','GRAPH_BOUNDED_SUBSET','IDENTITY_REVIEW_REQUIRED','OVERLAP_UNKNOWN','REPAIR_BUDGET_UNAVAILABLE','PROVIDER_COST_UNCERTAIN','PRICE_INCOMPLETE','SCOPE_BREADTH_LIMITATION','MACHINE_REVIEW_ONLY'] as const;
+export const RUN_SKIPS=['EMPTY_SCOPE','NO_RETRIEVAL_RESULTS','NO_SELECTED_CONTEXT','NO_ACCEPTED_EVIDENCE','NO_SUPPORTED_CLAIMS','GRAPH_NOT_ASSESSABLE','REPAIR_NOT_NEEDED','REPAIR_BUDGET_UNAVAILABLE','CANCEL_REQUESTED'] as const;
+export type RunErrorCode=typeof RUN_ERRORS[number];
+export const runSourceWithdrawn=(code:RunErrorCode|null)=>code==='SOURCE_UNAVAILABLE'||code==='REGISTRY_SOURCE_UNAVAILABLE'||code==='SNAPSHOT_REVOKED';
+export type RunWarning={code:typeof RUN_WARNINGS[number];message:string;stage:RunStage|null};
+export type RunUsage={generation_calls:number;repair_count:number;embedding_calls:number;rerank_calls:number;graph_queries:number;new_estimated_usd:number;reused_estimated_usd:number;reserved_usd:number;uncertain_usd:number;cost_status:'partial'|'unknown';uncertain:boolean};
+export type RunRequest={question:string;corpus_snapshot_id:string;filters:FilterSpec}&(
+ {include_open_targets:false;profile_id:'papers-m11-v1';external_scope?:null}|
+ {include_open_targets:true;profile_id:'papers-opentargets-m15-v1';external_scope:ExternalScope}
+);
+export type RunEnvelope={run_id:string;status:RunStatus;reused:boolean;status_url:string;events_url:string;evidence_url:string;overlap_url:string};
+export type RunView={run_id:string;schema_version:'m11-run-v1';status:RunStatus;answer_status:'pending'|'supported'|'partial'|'insufficient';created_at:string;execution_started_at:string|null;finished_at:string|null;deadline_at:string|null;execution_ms:number;remaining_ms:number;queued_ms:number;cancel_requested_at:string|null;profile_id:RunProfile;configuration_hash:string;query_hash:string;corpus_snapshot_id:string;evidence_registry_snapshot_id:string;registry_revision:number;filter_hash:string;search_id:string|null;context_id:string|null;draft_id:string|null;assessment_id:string|null;graph_result_ids:string[];draft_url:string|null;evidence_url:string;overlap_url:string;progress:{current_stages:RunStage[];completed_stages:RunStage[];stage_count:17|18;last_event_seq:number};warnings:RunWarning[];limitations:typeof RUN_LIMITATIONS[number][];usage:RunUsage;resume_allowed:boolean;resume_count:number;error:{code:RunErrorCode;retryable:boolean}|null;trace:{id:string;delivery_status:'disabled'|'pending'|'submitted'|'failed'};external_context?:ExternalContext|null};
+export type RunEvidence={run_id:string;status:RunStatus;answer_status:RunView['answer_status'];input:{question:string;normalized_question:string;filters:FilterSpec;corpus_snapshot_id:string};draft:DraftResult|null;assessment:Assessment|null;availability:'pending'|'available'|'empty'|'unavailable';unavailable_reason:RunErrorCode|null;external_context?:ExternalContext|null};
+export type RunOverlap={run_id:string;assessment_id:string|null;evidence_registry_snapshot_id:string;coverage:'pending'|'not_assessable'|'bounded_subset'|'available'|'unavailable';status:'pending'|'ready'|'stale'|'unavailable'|'truncated'|'not_assessed';results:GraphResult[];warnings:RunWarning[]};
+export const RUN_EVENT_TYPES=['stage_started','stage_completed','warning','budget_update','completed','failed','cancelled'] as const;
+export type RunEvent={run_id:string;seq:number;type:typeof RUN_EVENT_TYPES[number];occurred_at:string;status:RunStatus;stage:RunStage|null;stage_status:'pending'|'running'|'succeeded'|'skipped'|'failed'|'cancelled'|null;code:typeof RUN_ERRORS[number]|typeof RUN_WARNINGS[number]|typeof RUN_SKIPS[number]|null;summary:string;usage:RunUsage|null};
+export const terminalRun=(status:RunStatus)=>['completed','insufficient','degraded','failed','cancelled'].includes(status);

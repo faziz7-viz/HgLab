@@ -1,0 +1,48 @@
+{
+  "chunk_config": {
+    "boundary_policy": "paragraph-sentence-word-character-v1",
+    "context_policy": "title-section-v1",
+    "max_tokens": 500,
+    "overlap_tokens": 75,
+    "splitter_version": "m04-recursive-v1",
+    "table_policy": "header-row-groups-v1",
+    "tokenizer": "cl100k_base",
+    "tokenizer_version": "0.14.0"
+  },
+  "config_id": "baseline",
+  "context_config": {
+    "api_version": "2026-07",
+    "candidates": 30,
+    "chunks": 8,
+    "model": "bge-reranker-v2-m3",
+    "per_document": 2,
+    "price_usd": 0.002,
+    "tokens": 6000,
+    "top_n": 10,
+    "truncate": "NONE",
+    "version": "m07-context-v1"
+  },
+  "embedding_config": {
+    "config_hash": "d3503bd6ceccfa1136b53b1e5b08174be59f8aea45edaa1c6666d13c096f0cdc",
+    "dimensions": 1536,
+    "metric": "cosine",
+    "model": "text-embedding-3-small",
+    "normalization_version": "m05-input-v1"
+  },
+  "retrieval_parameters": {
+    "dense_top_k": 40,
+    "fused_top_k": 80,
+    "lexical_top_k": 40,
+    "rrf_k": 60
+  },
+  "schema_version": "m13-config-v1",
+  "source_ids": [
+    {
+      "document_id": "2c6dc7b6-6730-45f1-aa73-c37d6bb931b3",
+      "metadata_revision_id": "19fbc50c-dea5-45a5-b27a-efe2420c7bd9",
+      "version_id": "261b64b3-cf6d-4cac-bf0f-bb8ab717bf4b"
+    }
+  ],
+  "workflow_profile_id": "papers-m11-v1",
+  "workflow_profile_sha256": "3a7f263544e3e02543b7c942a654c807748eb2834f8858c504bc4f334fac1746"
+}

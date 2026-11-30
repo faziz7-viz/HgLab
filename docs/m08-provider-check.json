@@ -1,0 +1,24 @@
+{
+  "milestone": "M08",
+  "checked_on": "2026-11-01",
+  "provider": "OpenAI Responses API",
+  "model": "gpt-5.4-mini-2026-03-17",
+  "structured_outputs": "documented supported; actual selected-model schema calls passed M00",
+  "rate_usd_per_million_tokens": {
+    "input": 0.75,
+    "output": 4.5
+  },
+  "configuration": {
+    "tools": [],
+    "store": false,
+    "reasoning": "none",
+    "max_output_tokens": 2000,
+    "max_calls_per_draft": 5
+  },
+  "sources": [
+    "https://developers.openai.com/api/docs/models/gpt-5.4-mini",
+    "https://developers.openai.com/api/docs/guides/structured-outputs",
+    "https://developers.openai.com/api/docs/pricing"
+  ],
+  "limitations": "Admission estimates exclude fixed infrastructure and do not guarantee invoice caps. Actual M08 structured generation/support passed with the pinned model; see m08-verification.json for all failures, usage and conservative wording restriction."
+}

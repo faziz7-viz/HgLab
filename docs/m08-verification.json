@@ -1,0 +1,360 @@
+{
+  "milestone": "M08",
+  "status": "agent-verified",
+  "checked_at": "2026-11-01T05:04:26.138508+00:00",
+  "base_commit": "eed70e0",
+  "prior_live_attempts": [
+    {
+      "evaluation_revision": "m08-live-v1",
+      "status": "failed",
+      "cases": [
+        {
+          "name": "source_grounded",
+          "draft_id": "aacad1a9-fc4d-4b15-bbef-7337fe4124b0",
+          "context_id": "8c642375-9345-4d41-944b-15a7381c476d",
+          "configuration_hash": "07e01e9039148e44074f3aa65f6a301703129bb830e6ba8a2c09e69cb6826b61",
+          "status": "completed",
+          "answer_status": "insufficient",
+          "claims": 0,
+          "citations": 0,
+          "usage": {
+            "generation_calls": 1,
+            "input_tokens": 1340,
+            "output_tokens": 579,
+            "estimated_generation_usd": 0.0036105,
+            "reserved_generation_usd": 0.195,
+            "uncertain": false,
+            "cost_status": "partial"
+          },
+          "trace_id": "5bab74c7-f7a0-465b-ae72-bad3caf20cc7"
+        }
+      ]
+    },
+    {
+      "evaluation_revision": "m08-live-v2",
+      "status": "failed",
+      "cases": [
+        {
+          "name": "source_grounded",
+          "draft_id": "13c99236-50cd-4be6-87f5-18c71e2df7fa",
+          "context_id": "8c642375-9345-4d41-944b-15a7381c476d",
+          "configuration_hash": "d44221e1ac92980f7e9ab86a7d767ee951b8bf2774f07792016fa7f9ec09d59a",
+          "status": "completed",
+          "answer_status": "partial",
+          "claims": 3,
+          "citations": 3,
+          "usage": {
+            "generation_calls": 5,
+            "input_tokens": 4731,
+            "output_tokens": 1977,
+            "estimated_generation_usd": 0.012444750000000001,
+            "reserved_generation_usd": 0.195,
+            "uncertain": false,
+            "cost_status": "partial"
+          },
+          "trace_id": "dc1496ac-38ab-49ce-925d-07670bb904e6"
+        }
+      ]
+    },
+    {
+      "evaluation_revision": "m08-live-v3",
+      "status": "failed",
+      "cases": [
+        {
+          "name": "source_grounded",
+          "draft_id": "bb0e36f8-54f0-4f3a-9400-6bfc92e72f52",
+          "context_id": "8c642375-9345-4d41-944b-15a7381c476d",
+          "configuration_hash": "d1e55420f629e7680f657ae91de667296d8ec673c933962eb14b19b5a929e404",
+          "status": "completed",
+          "answer_status": "supported",
+          "claims": 1,
+          "citations": 1,
+          "usage": {
+            "generation_calls": 3,
+            "input_tokens": 2370,
+            "output_tokens": 920,
+            "estimated_generation_usd": 0.0059175,
+            "reserved_generation_usd": 0.195,
+            "uncertain": false,
+            "cost_status": "partial"
+          },
+          "trace_id": "c535c3da-f1be-47c1-8eb6-6c3de7eb6045"
+        },
+        {
+          "name": "unanswerable",
+          "draft_id": "67bec017-3cec-4ba3-a38c-5e3ce99f2f01",
+          "context_id": "392da06a-3897-47b1-8ff8-4eae7fdb1f7b",
+          "configuration_hash": "d1e55420f629e7680f657ae91de667296d8ec673c933962eb14b19b5a929e404",
+          "status": "completed",
+          "answer_status": "insufficient",
+          "claims": 0,
+          "citations": 0,
+          "usage": {
+            "generation_calls": 2,
+            "input_tokens": 2491,
+            "output_tokens": 709,
+            "estimated_generation_usd": 0.00505875,
+            "reserved_generation_usd": 0.195,
+            "uncertain": false,
+            "cost_status": "partial"
+          },
+          "trace_id": "3536acbb-a03f-457f-9c39-5ce3c4edec5c"
+        }
+      ]
+    },
+    {
+      "evaluation_revision": "m08-live-v4",
+      "status": "failed",
+      "cases": [
+        {
+          "name": "source_grounded",
+          "draft_id": "034dcff4-25e8-465b-ab2a-2a8dd4ede2f0",
+          "context_id": "8c642375-9345-4d41-944b-15a7381c476d",
+          "configuration_hash": "c0e7c6376d09782719de4662c9350e7828e1b2b50bcbec062ad50bae8d078671",
+          "status": "completed",
+          "answer_status": "insufficient",
+          "claims": 2,
+          "citations": 2,
+          "usage": {
+            "generation_calls": 5,
+            "input_tokens": 3903,
+            "output_tokens": 1262,
+            "estimated_generation_usd": 0.008606250000000001,
+            "reserved_generation_usd": 0.195,
+            "uncertain": false,
+            "cost_status": "partial"
+          },
+          "trace_id": "1c57c3d6-eec3-4c6b-8ce2-4e54012f48e1"
+        }
+      ]
+    }
+  ],
+  "failure_findings": [
+    {
+      "attempt": "v1",
+      "finding": "Every extraction rejected; exact reason unknown because original proposal was not retained.",
+      "fix": "Preserve immutable extraction proposals and fixed diagnostics; clarify existing exact-field prompt."
+    },
+    {
+      "attempt": "v2",
+      "finding": "Web proxy wrongly equated content-version original metadata with independently pinned bibliography revision.",
+      "fix": "Check exact selected version and exact snapshot-pinned metadata independently within same canonical document."
+    },
+    {
+      "attempt": "v2",
+      "finding": "Model accepted unsupported another-study relationship.",
+      "fix": "M08 study/cohort/analysis/trial identity wording requires unavailable curated basis; fail closed."
+    },
+    {
+      "attempt": "v3",
+      "finding": "Model accepted a variant identifier absent from its quotation.",
+      "fix": "Every supported claim must occur verbatim within each canonical quotation; retain independent semantic checks; disclose unresolved paraphrases."
+    },
+    {
+      "attempt": "v3 trace read",
+      "finding": "Original failure cause not retained. Separate probe observed a ReadTimeout at inherited1.5-second timeout.",
+      "fix": "Acceptance-only20-second read timeout, no retry; actual v3 trace readbacks passed5+4children."
+    },
+    {
+      "attempt": "v4",
+      "finding": "Safe insufficient answer for variant-specific question not answered by selected context; checker also lacked surrounding selected text.",
+      "fix": "Preserve failure; pass selected mapping region to semantic checker; declare a narrower genuinely answerable development case without weakening gates."
+    }
+  ],
+  "tests": {
+    "backend_full": {
+      "passed": 698,
+      "warnings": 13,
+      "seconds": 96.65
+    },
+    "focused_backend": 70,
+    "web": 158,
+    "typecheck": "passed",
+    "production_build": "passed",
+    "smoke_checker_after_final_reporting_change": 23,
+    "diff_check": "passed"
+  },
+  "manual_checks": {
+    "removed_passage_fixture": "passed; actual deterministic verifier plus actual presentation component, explicitly illustrative, no provider call",
+    "abstract_only_fixture": "passed; explicitly illustrative actual presentation component, not live ingestion",
+    "historical_unsafe_source_rejection": "passed in native Chrome; actual v2/v3 API and proxy409, old result no longer displayed",
+    "actual_unanswerable": "passed in native Chrome; zero supported claims and explicit abstention",
+    "final_every_citation": "passed in native Chrome: one citation in actual final answer, full surrounding paragraph and highlighted exact source chars327\u2013456, pinned version/metadata/DOI/checker displayed",
+    "final_keyboard_and_narrow": "passed after explicit focus-wrap fix:390\u00d7844CSS iframe, wrapping, citation drawer, Tab/ShiftTab loop, Escape returns exact opener; not physical-device testing",
+    "question_entry": "passed: saved hybrid\u2192same narrow question\u2192cached context\u2192Create source-grounded draft navigates to identical final draft UUID",
+    "cancel_reload": "passed: local cancel removes claims; reload restores same saved draft without generation"
+  },
+  "reviews": {
+    "backend_and_verbatim_fix": "passed; includes final selected-context review32pure checks and checker-version review11pure checks",
+    "web": "independent metadata/storage/source-revocation reviews passed",
+    "actual_v5_content": "independent canonical review passed exact quote, offsets, source version, selected chunk, question hash and scope; no invented variant/count/identity",
+    "final_web": "focus fix independently passed; native recheck passed"
+  },
+  "limitations": [
+    "Machine checks are not expert review.",
+    "Supported scientific wording is restricted to exact source excerpts; paraphrases remain unresolved.",
+    "Proposed notes/conflicts and extracted descriptive fields are not independently validated scientific conclusions.",
+    "No study independence, unique participant totals, human review or verified export is established by M08.",
+    "Small development evaluation only; no benchmark or held-out performance claim.",
+    "Per-stage total deadline can overrun by one bounded read; costs exclude infrastructure and remain partial.",
+    "Background processing records interruption but has no LangGraph resume/cancellation orchestration until M11."
+  ],
+  "checker_version": "m08-v4",
+  "final_live": {
+    "status": "passed",
+    "source_question": "Which genetic model was described as most robust for predicting advanced and significant fibrosis when added to well-known clinical factors?",
+    "cases": [
+      {
+        "name": "unanswerable",
+        "draft_id": "67bec017-3cec-4ba3-a38c-5e3ce99f2f01",
+        "context_id": "392da06a-3897-47b1-8ff8-4eae7fdb1f7b",
+        "summary": {
+          "status": "passed",
+          "claims": 0,
+          "supported_claims": 0,
+          "citations": 0,
+          "evidence_records": 2,
+          "answer_status": "insufficient",
+          "usage": {
+            "generation_calls": 2,
+            "input_tokens": 2491,
+            "output_tokens": 709,
+            "estimated_generation_usd": 0.00505875,
+            "reserved_generation_usd": 0.195,
+            "uncertain": false,
+            "cost_status": "partial"
+          }
+        },
+        "cache_reused": false,
+        "historical_read_reused": true,
+        "source_mappings_verified": true
+      },
+      {
+        "name": "source_grounded",
+        "draft_id": "f54ae132-7365-4978-97ff-e2b4414dbf45",
+        "context_id": "6712f9f7-c312-404a-8314-cd767bbd1734",
+        "summary": {
+          "status": "passed",
+          "claims": 1,
+          "supported_claims": 1,
+          "citations": 1,
+          "evidence_records": 3,
+          "answer_status": "supported",
+          "usage": {
+            "generation_calls": 3,
+            "input_tokens": 3579,
+            "output_tokens": 803,
+            "estimated_generation_usd": 0.00629775,
+            "reserved_generation_usd": 0.195,
+            "uncertain": false,
+            "cost_status": "partial"
+          }
+        },
+        "cache_reused": true,
+        "historical_read_reused": false,
+        "source_mappings_verified": true
+      }
+    ],
+    "trace_readback": [
+      {
+        "status": "passed",
+        "trace_id": "00b47a4c-c285-424d-890c-42172e820c35",
+        "children": 5,
+        "sanitized": true
+      },
+      {
+        "status": "passed",
+        "trace_id": "3536acbb-a03f-457f-9c39-5ce3c4edec5c",
+        "children": 4,
+        "sanitized": true
+      }
+    ],
+    "initial_trace_check": "Stopped; exact initial reason was not retained. Original report preserved. Separate source trace readback and complete cached replay later passed without generation."
+  },
+  "usage": {
+    "actual_drafts": 6,
+    "actual_generation_calls": 19,
+    "input_tokens": 18414,
+    "output_tokens": 6250,
+    "estimated_generation_usd": 0.0419355,
+    "unsettled_reservations": 0,
+    "additional_rerank_requests": 2,
+    "estimated_additional_rerank_usd": 0.004,
+    "additional_query_embedding_calls": 2,
+    "additional_query_embedding_tokens": 44,
+    "estimated_additional_embedding_usd": 8.8e-07,
+    "cost_status": "partial; excludes Pinecone retrieval/storage and fixed infrastructure",
+    "ui_and_final_smoke_replay": "reused saved IDs, no additional generation"
+  },
+  "parents": [
+    {
+      "name": "unanswerable",
+      "context_id": "392da06a-3897-47b1-8ff8-4eae7fdb1f7b",
+      "context_tokens": 754,
+      "context_chunk_ids": [
+        "cba3076f-ed45-5bae-b2b6-ace9bfd693d7",
+        "9f8f54ec-69a2-5c1d-81c9-50dae541e522"
+      ],
+      "context_usage": {
+        "rerank_calls": 1,
+        "rerank_units": 1,
+        "estimated_rerank_usd": 0.002,
+        "reserved_rerank_usd": 0.002,
+        "uncertain": false,
+        "cost_status": "partial"
+      },
+      "search_usage": {
+        "input_tokens": 21,
+        "embedding_calls": 1,
+        "cache_hits": 0,
+        "estimated_embedding_usd": 4.2e-07,
+        "reserved_embedding_usd": 4.2e-07,
+        "cost_status": "partial",
+        "uncertain": false,
+        "read_units": 1.0,
+        "write_units": 0.0
+      }
+    },
+    {
+      "name": "source_grounded",
+      "context_id": "6712f9f7-c312-404a-8314-cd767bbd1734",
+      "context_tokens": 740,
+      "context_chunk_ids": [
+        "a947032d-1336-5957-967d-39d151f968f9",
+        "67b8fb03-de31-5a95-823f-c58b55112b4b"
+      ],
+      "context_usage": {
+        "rerank_calls": 1,
+        "rerank_units": 1,
+        "estimated_rerank_usd": 0.002,
+        "reserved_rerank_usd": 0.002,
+        "uncertain": false,
+        "cost_status": "partial"
+      },
+      "search_usage": {
+        "input_tokens": 23,
+        "embedding_calls": 1,
+        "cache_hits": 0,
+        "estimated_embedding_usd": 4.6000000000000004e-07,
+        "reserved_embedding_usd": 4.6000000000000004e-07,
+        "cost_status": "partial",
+        "uncertain": false,
+        "read_units": 1.0,
+        "write_units": 0.0
+      }
+    }
+  ],
+  "acceptance": {
+    "structured_bounded_evidence": "passed",
+    "every_assertion_evidenced_or_unresolved": "passed under conservative wording+semantic rules; model notes/extracted descriptions explicitly unreviewed",
+    "invented_references_fail": "passed automated negative fixtures",
+    "valid_doi_unsupported_claim_fails": "passed automated negative fixtures",
+    "abstract_only_visible": "passed synthetic actual-component visual fixture",
+    "one_bounded_repair": "passed tests and actual5-call attempts",
+    "remove_support_not_verified": "passed actual verifier+illustrative UI",
+    "actual_unanswerable_abstains": "passed",
+    "actual_source_grounded_draft": "passed for declared narrow development question",
+    "source_scope_and_metadata_filters": "inherited canonical checks retained and revalidated",
+    "history_preserved": "passed hashes and fail-closed read tests"
+  }
+}

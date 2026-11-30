@@ -1,0 +1,261 @@
+{
+  "milestone": "M16",
+  "status": "implementation_complete_live_acceptance_blocked",
+  "release": "withheld",
+  "human_scientific_review": "pending_by_user_request",
+  "frontend": {
+    "revision": "fcc1e594bf66ee07c6329deb7fe7e476999c40bf",
+    "tests": 349,
+    "failures": 0,
+    "typecheck": "passed",
+    "production_build": "passed",
+    "logs": [
+      ".local/m16-web-20261122.log",
+      ".local/m16-typecheck-20261122.log",
+      ".local/m16-build-20261122.log"
+    ],
+    "http_routes": {
+      "library": 200,
+      "question": 200,
+      "evidence": 200,
+      "brief": 200,
+      "api_ready": 200
+    }
+  },
+  "backend": {
+    "revision": "fcc1e594bf66ee07c6329deb7fe7e476999c40bf",
+    "final_full_suite": "passed",
+    "log": ".local/m16-backend-20261122.log",
+    "independent_code_review": "passed",
+    "focused_library_and_ingestion_tests": 88,
+    "prior_metadata_ingestion_tests": 72,
+    "acceptance_helper_tests": 18,
+    "focused_counts_overlap": true,
+    "interrupted_attempts": {
+      "reason": "Pre-final runs stopped before completion to incorporate independently reviewed fixes; not counted as passing. SIGINT triggered a pytest temporary-directory teardown KeyError.",
+      "logs": [
+        ".local/m16-backend-20261122-interrupted.log",
+        ".local/m16-backend-20261122-interrupted-2.log",
+        ".local/m16-backend-20261122-pre-library-interrupted.log"
+      ]
+    },
+    "tests": 2250,
+    "failures": 0,
+    "warnings": 13,
+    "elapsed_seconds": 914.74,
+    "warning_summary": "Existing LangSmith deprecation warning for asyncio.iscoroutinefunction under future Python 3.16",
+    "followup_helper_verification": {
+      "revision": "111426309c70acb6caad22b0611ee94bb861a8b9",
+      "tests": 18,
+      "failures": 0,
+      "application_sources_unchanged_from_full_suite": true,
+      "independent_review": "passed; real inherited-pipe and file-lock handoff tested with synthetic local data"
+    }
+  },
+  "cloud_trace_readback": {
+    "status": "passed",
+    "checked_at": "2026-11-19T11:54:48.443826+00:00",
+    "trace_id": "ce2aea33-e8cc-4ab8-ae1e-91d20bbf2eb1",
+    "run_id": "c726228d-c17c-4e12-a4d7-a221674c0b89",
+    "cloud_records": 22,
+    "completed_stage_names": [
+      "bind_draft",
+      "check_overlap",
+      "draft",
+      "draft_answer",
+      "evidence_review",
+      "extract",
+      "extract_evidence",
+      "finalize",
+      "fuse",
+      "normalize_query",
+      "prepare_retrieval",
+      "query_open_targets",
+      "recheck",
+      "reconcile_evidence",
+      "repair",
+      "rerank",
+      "retrieve_dense",
+      "retrieve_lexical",
+      "select_context",
+      "support",
+      "validate_scope",
+      "verify_citations"
+    ],
+    "empty_inputs_outputs": true,
+    "application_metadata_allowlist": true,
+    "server_added_metadata": {
+      "ls_run_depth": "integer 0..2"
+    },
+    "original_question_quote_and_configured_keys_absent": true,
+    "mode": "read_only_existing_trace",
+    "new_research_calls": 0
+  },
+  "clean_install": {
+    "revision": "111426309c70acb6caad22b0611ee94bb861a8b9",
+    "install_typecheck_build": "passed",
+    "environment": "fresh git archive; offline locked npm/uv caches; no local configuration, prior source data or build output",
+    "evidence_directory": ".local/m16-clean/1114263-diiyvwvt",
+    "lockfiles_unchanged": true,
+    "artifact_scan": {
+      "committed_files": 524,
+      "browser_assets": 22,
+      "local_configuration_values_checked_in_memory": 6,
+      "unresolved_findings": 0,
+      "classified_signatures": "one configuration placeholder and two deterministic rejection canaries",
+      "scope": "named commit and generated browser assets; not Git history or arbitrary credential formats"
+    },
+    "prior_application_check_revision": "fcc1e594bf66ee07c6329deb7fe7e476999c40bf",
+    "application_sources_unchanged_since_full_suite": true
+  },
+  "clean_live_walkthrough": {
+    "status": "blocked_at_source_acquisition",
+    "implementation_revision": "fcc1e594bf66ee07c6329deb7fe7e476999c40bf",
+    "method": "fresh archived runtime and isolated workspace; actual in-process HTTP API routes and real permitted public acquisition",
+    "private_report": ".local/m16-clean-live.json",
+    "private_launch": ".local/m16-clean-launch.json",
+    "private_log": ".local/m16-clean-live.log",
+    "workspace_id": "1b1abe25-a5d5-43a8-b30d-abc88ba917a7",
+    "job_id": "bd0d332c-b6cf-4e2f-ba1b-fe4a27834a4a",
+    "http_import_admission": 202,
+    "job_status": "failed",
+    "error_code": "FETCH_FAILED",
+    "retryable": true,
+    "job_attempt": 1,
+    "published_versions": 0,
+    "paid_provider_calls": 0,
+    "prior_project_known_usd": 0.0,
+    "network_diagnostic": ".local/m16-network-summary.json",
+    "network_conclusion": "Intermittent upstream response failure; not evidence of an application-specific socket, DNS or TLS defect. Fresh live acceptance remains blocked before paid calls.",
+    "not_exercised": [
+      "fresh index preparation",
+      "paper-only and enriched reviews",
+      "nonzero citations in both modes",
+      "eligible export checksums",
+      "disposable-source withdrawal and storage cleanup"
+    ],
+    "continuation": "prepared and independently reviewed; not executed while acquisition is unavailable; fixed sibling journal, same original job/workspace, current budget and empty downstream checks, one explicit retry only",
+    "original_journal_preserved": true,
+    "continuation_files_created": false,
+    "latest_acquisition_preflight": {
+      "date": "2026-11-24",
+      "private_report": ".local/m16-acquisition-preflight-20261124.json",
+      "method": "One read-only call through unchanged application acquisition path; existing TLS, DNS and deadline enforcement",
+      "status": "FETCH_FAILED",
+      "bytes": null,
+      "sha256": null,
+      "saved_import_retried": false,
+      "paid_provider_calls": 0,
+      "continuation_executed": false
+    }
+  },
+  "native_ui": {
+    "four_primary_screens": "observed_in_Safari_at_390x844_CSS_pixels",
+    "revision": "a0e3edf",
+    "exact_citation_keyboard_focus": "passed_for_Evidence_and_Brief",
+    "invalid_year_error_focus": "passed",
+    "m16_removal_controls": "passed_at_0e27c73: Cancel initial focus; Tab and Shift-Tab wrap; Escape cancels; focus returns to original control; no source deleted",
+    "human_review_packet_rendering": "passed_at_0e27c73: six cases, blank human worksheet, worksheet anchor",
+    "fresh_human_usability": "not_performed",
+    "final_library_and_metadata_controls": "passed_on_2026-11-24: desktop and 390x844 visual checks, combined Library filters, required-field validation, cancel/reset, keyboard focus and drawer containment; no metadata save submitted",
+    "additional_evidence": ".local/m16-native-20261122.json",
+    "historical_tool_errors_20261122": [
+      "Safari cgWindowNotFound",
+      "Chrome timeoutReached",
+      "native launch unavailable",
+      "in-app browser access host unavailable"
+    ],
+    "final_controls_verification": {
+      "checked_at": "2026-11-24T02:19:59.718733+00:00",
+      "checkout_revision": "437aa8435323f21d0ab56ddd7ecd76ebe799254b",
+      "application_revision": "fcc1e594bf66ee07c6329deb7fe7e476999c40bf",
+      "application_sources_unchanged_since_full_suite": true,
+      "browser": "native Safari",
+      "narrow_viewport_css_pixels": [
+        390,
+        844
+      ],
+      "checks": {
+        "library_filters": [
+          "Publication year 2023 returned only the structural HSD17B13 paper",
+          "2023 plus Review returned No matching documents",
+          "Population menu exposed Any population, Human, Nonhuman and Unknown",
+          "2021 plus Review plus Unknown returned only the Macrophage paper",
+          "Invalid year 1500 showed 1600-through-2200 validation, cleared prior results and disabled Refresh",
+          "Reset restored the four original Library records"
+        ],
+        "metadata_editor": [
+          "Source drawer opened with Close focused",
+          "Correction editor opened with heading focused; Tab moved to Title",
+          "Save with empty reason triggered native required validation and focused Correction reason",
+          "Save with only an unsaved reason triggered native validation and focused the unchecked source-check checkbox",
+          "Cancel closed the editor and returned focus to Correct current metadata; reopening showed blank reason and unchecked confirmation",
+          "Immutable version 3 selection remained unchanged",
+          "Current Index synchronization pending and historical last indexed version were separately visible"
+        ],
+        "narrow_visuals": [
+          "Library filters and source cards fit the 390 x 844 viewport without observed overlap",
+          "Metadata editor title, annotation fields, reason, source-check checkbox, cancel/save footer and fixed Close control remained readable and accessible",
+          "Question advanced target, phenotype, ancestry, variant and study-type inputs fit the narrow viewport"
+        ],
+        "drawer_keyboard": [
+          "Tab from last focusable Load more passages wrapped to Close",
+          "Shift-Tab from Close wrapped to Load more passages",
+          "Escape closed the drawer and returned focus to the exact parsed P06 Inspect button"
+        ],
+        "final_browser_state": "Normal desktop Library view; responsive mode exited, filters reset, four original records visible"
+      },
+      "source_metadata_revision_unchanged": true,
+      "metadata_corrections_submitted": 0,
+      "sources_removed": 0,
+      "human_attestations": 0,
+      "new_research_runs": 0,
+      "scope_limits": [
+        "No successful metadata-save/reload mutation was exercised in the native browser; automated save/conflict/idempotency coverage remains separate",
+        "No fresh native export/download or destructive withdrawal was performed",
+        "Earlier Evidence/Brief citation focus and removal-cancel/review-packet observations retain their original revisions",
+        "No fresh-user or scientific acceptance is implied",
+        "Screenshots were visually inspected in the CUA session, not exported as artifact files"
+      ],
+      "private_evidence": ".local/m16-native-20261124.json"
+    }
+  },
+  "review_packet": {
+    "private_html": ".local/m16-review-pack/index.html",
+    "private_json": ".local/m16-review-pack/packet.json",
+    "fixed_cases": 6,
+    "exact_citations": 5,
+    "human_judgments": "blank"
+  },
+  "remaining_release_gates": [
+    "Fresh end-to-end acquisition/review/export/withdrawal acceptance; blocked at EuropePMC download",
+    "Human source/gold/answerability labels, citation support, faithfulness and usefulness",
+    "Fresh-user walkthrough and final human acceptance",
+    "Frozen M13 completeness and latency shortfalls; insufficient first-pass workflow percentile sample",
+    "External deployment authentication, authorization and isolation gates"
+  ],
+  "preserved_evaluation": "docs/evaluation-report.md; no held-out rerun or tuning in M15-M16",
+  "publication_or_deployment": false,
+  "implementation_revision": "fcc1e594bf66ee07c6329deb7fe7e476999c40bf",
+  "independent_review": {
+    "implementation_revision": "fcc1e594bf66ee07c6329deb7fe7e476999c40bf",
+    "backend": "passed: metadata correction, notice precedence across ingestion branches, history retention and withdrawal",
+    "frontend": "passed: strict scope, response races, uncertain operation identity, focus and filters",
+    "library": "passed: full snapshot membership/configuration readiness and preserved historical version",
+    "acceptance_helpers": "passed: 18 pure regressions and synthetic real process handoff; one-time continuation prepared only",
+    "prd_reconciliation": "approved M11/M12/M15 refinements recorded; scientific gates unchanged",
+    "final_evidence": "passed; suite logs, clean archive/audit, failed acquisition journal, runtime receipt and explicit remaining gates reviewed"
+  },
+  "updated_at": "2026-11-24T02:19:59.718733+00:00",
+  "runtime": {
+    "log": ".local/m16-runtime-20261122.json",
+    "api_health": 200,
+    "api_ready": 200,
+    "web_ready": 200,
+    "original_library_documents": 4,
+    "combined_library_filter_matches": 2,
+    "saved_M15_paper_enriched_unavailable_cases": "all evidence remains available",
+    "background_workers": "stopped; targeted acceptance only"
+  },
+  "acceptance_helper_revision": "111426309c70acb6caad22b0611ee94bb861a8b9"
+}

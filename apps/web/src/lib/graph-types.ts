@@ -1,0 +1,12 @@
+import type {Assertion,RegistryRecord,Review} from './registry-types';
+export const GRAPH_TEMPLATES=['shared_resource','overlap','meta_membership'] as const;
+export type GraphTemplate=typeof GRAPH_TEMPLATES[number];
+export type GraphState='unprepared'|'pending'|'ready'|'stale'|'unavailable'|'failed';
+export type GraphEvent={id:string;dataset_id:string;evidence_registry_snapshot_id:string;target_revision:number;projection_version:'m10-v1';status:'pending'|'processing'|'completed'|'failed';attempt:number;max_attempts:3;next_attempt_at:string|null;last_error:string|null;created_at:string;started_at:string|null;finished_at:string|null};
+export type GraphRoots=Record<GraphTemplate,{id:string;label:string}[]>;
+export type SavedGraphSummary={id:string;template:GraphTemplate;root_ids:string[];created_at:string};
+export type GraphStatus={saved_results:SavedGraphSummary[];assessment_id:string;dataset:{id:string;kind:'research'|'illustrative';label:string};evidence_registry_snapshot_id:string;registry_revision:number;current_registry_revision:number;projection_revision:number|null;state:GraphState;reason:string|null;event:GraphEvent|null;roots:GraphRoots;warnings:string[]};
+export type GraphNode={id:string;type:'Document'|'Study'|'Analysis'|'Cohort'|'CohortUse';label:string;record_revision_id:string|null;review_status:RegistryRecord['status']|'source_eligible';missingness:string[]};
+export type GraphEdge={id:string;type:'REPORTS'|'HAS_ANALYSIS'|'USES'|'FROM_RESOURCE'|'OVERLAP_ASSERTION'|'INCLUDES_ANALYSIS';source:string;target:string;record_id:string;record_revision_id:string;source_assertion_ids:string[];relation:null|'same_sample'|'subset'|'known_overlap'|'possible_overlap'|'explicitly_disjoint'|'unknown'};
+export type GraphQuery={assessment_id:string;template:GraphTemplate;root_ids:string[];max_nodes:number};
+export type GraphResult={id:string;created_at:string;assessment_id:string;dataset_id:string;evidence_registry_snapshot_id:string;registry_revision:number;current_registry_revision:number;projection_revision:number|null;template:GraphTemplate;root_ids:string[];max_hops:2;max_nodes:number;returned_node_count:number;nodes:GraphNode[];edges:GraphEdge[];records:RegistryRecord[];assertions:Assertion[];reviews:Review[];state:GraphState|'truncated';truncated:boolean;overlap_assessment:'unassessed';independent_studies:null;unique_participants:null;safe_to_sum:false;explanation:string;warnings:string[]};

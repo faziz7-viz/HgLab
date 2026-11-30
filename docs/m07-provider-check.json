@@ -1,0 +1,17 @@
+{
+  "checked_date": "2026-11-01",
+  "model": "bge-reranker-v2-m3",
+  "api_version": "2026-07",
+  "authenticated_describe_status": 200,
+  "max_sequence_length": 1024,
+  "max_batch_size": 100,
+  "truncate": "NONE",
+  "price_source": "https://www.pinecone.io/pricing/",
+  "price_row": "bge-reranker-v2-m3 500 requests/mo included 1,000 requests/mo included Unlimited $2/1k requests Unlimited $2/1k requests",
+  "usd_per_request": 0.002,
+  "price_status": "public list rate; fixed infrastructure and credits excluded",
+  "documentation": [
+    "https://docs.pinecone.io/guides/search/rerank-results",
+    "https://docs.pinecone.io/reference/api/2026-07/inference/rerank-results"
+  ]
+}

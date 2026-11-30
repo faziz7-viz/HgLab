@@ -1,0 +1,245 @@
+{
+  "milestone": "M09",
+  "status": "agent-verified",
+  "human_approved": false,
+  "base_commit": "953cbde",
+  "authorization": "Temporary autonomous sequential batch through M10; no M11",
+  "backend": {
+    "full": {
+      "passed": 757,
+      "warnings": 13,
+      "seconds": 105.74
+    },
+    "focused": {
+      "passed": 91,
+      "seconds": 40.15
+    },
+    "later_test_only_capacity": {
+      "passed": 1,
+      "seconds": 1.77
+    },
+    "later_acceptance_checker": {
+      "passed": 24
+    },
+    "initial_full_failure": "735 passed,1 failed: legacy-style hash in new pinned-draft configuration test. Corrected pin-aware test; separate legacy coverage retained."
+  },
+  "web": {
+    "full_passed": 184,
+    "registry_wire_passed": 26,
+    "typecheck": "passed",
+    "production_build": "passed"
+  },
+  "live_local": {
+    "status": "passed",
+    "completed_at": "2026-11-01T05:22:27.156111+00:00",
+    "fixtures": {
+      "duplicate-reports": {
+        "summary": {
+          "status": "passed",
+          "counts": {
+            "documents": 2,
+            "identified_studies": 1,
+            "analysis_records": 1,
+            "cohort_records": 1
+          },
+          "unique_participants": null,
+          "independent_studies": null,
+          "assessment_id": "39f4e30a-84d0-4a81-abd0-4ac549fda2b2",
+          "registry_snapshot_id": "d0f4f831-c844-4a54-a5a5-319a8aff1931",
+          "registry_revision": 12
+        },
+        "historical": [],
+        "rejection": {
+          "status": "passed",
+          "http_status": 200
+        }
+      },
+      "multiple-analyses": {
+        "summary": {
+          "status": "passed",
+          "counts": {
+            "documents": 1,
+            "identified_studies": 1,
+            "analysis_records": 3,
+            "cohort_records": 1
+          },
+          "unique_participants": null,
+          "independent_studies": null,
+          "assessment_id": "5841bd29-b6ae-43a3-8d7c-22a547629801",
+          "registry_snapshot_id": "117d3b20-c951-4a67-9342-3e1df2e77227",
+          "registry_revision": 18
+        },
+        "historical": [],
+        "rejection": {
+          "status": "passed",
+          "http_status": 200
+        }
+      },
+      "meta-analysis": {
+        "summary": {
+          "status": "passed",
+          "counts": {
+            "documents": 3,
+            "identified_studies": 3,
+            "analysis_records": 3,
+            "cohort_records": 1
+          },
+          "unique_participants": null,
+          "independent_studies": null,
+          "assessment_id": "0a3af82e-5e4d-47d6-b47e-6d70cfcb233c",
+          "registry_snapshot_id": "8b48c9ee-0f98-4b8a-b361-9f0d5da39cd6",
+          "registry_revision": 30
+        },
+        "historical": [],
+        "rejection": {
+          "status": "passed",
+          "http_status": 200
+        }
+      },
+      "unknown-overlap": {
+        "summary": {
+          "status": "passed",
+          "counts": {
+            "documents": 2,
+            "identified_studies": 2,
+            "analysis_records": 2,
+            "cohort_records": 2
+          },
+          "unique_participants": null,
+          "independent_studies": null,
+          "assessment_id": "dde8b16a-5888-4108-a0d8-0de093178d00",
+          "registry_snapshot_id": "37e48654-b8d2-4838-94ca-bcd66cdb2cae",
+          "registry_revision": 20
+        },
+        "historical": [],
+        "rejection": {
+          "status": "passed",
+          "http_status": 200
+        }
+      },
+      "historical-revision": {
+        "summary": {
+          "status": "passed",
+          "counts": {
+            "documents": 2,
+            "identified_studies": 2,
+            "analysis_records": 2,
+            "cohort_records": 1
+          },
+          "unique_participants": null,
+          "independent_studies": null,
+          "assessment_id": "55a53b4c-cc87-4426-acb5-aec3aaa99137",
+          "registry_snapshot_id": "b503e722-ddb7-4be3-9cc1-c8b48c8775e3",
+          "registry_revision": 22
+        },
+        "historical": [
+          {
+            "status": "passed",
+            "counts": {
+              "documents": 2,
+              "identified_studies": 1,
+              "analysis_records": 2,
+              "cohort_records": 1
+            },
+            "unique_participants": null,
+            "independent_studies": null,
+            "assessment_id": "6d0e79fd-69ef-4dad-8614-c7689b0e74df",
+            "registry_snapshot_id": "5c551057-7204-40b3-a60c-1438bf7b1968",
+            "registry_revision": 16
+          }
+        ],
+        "rejection": {
+          "status": "passed",
+          "http_status": 200
+        }
+      }
+    },
+    "research": {
+      "draft_id": "f54ae132-7365-4978-97ff-e2b4414dbf45",
+      "initial_assessment_id": "4d1edc09-8618-4e29-bf63-33104c9c0a01",
+      "new_assessment": {
+        "status": "passed",
+        "counts": {
+          "documents": 1,
+          "identified_studies": 0,
+          "analysis_records": 0,
+          "cohort_records": 0
+        },
+        "unique_participants": null,
+        "independent_studies": null,
+        "assessment_id": "43746466-9d1d-4b6c-bcf2-39120b156051",
+        "registry_snapshot_id": "2bcf9db3-31b9-49cd-a998-7a668205ac8d",
+        "registry_revision": 3
+      },
+      "original_history_unchanged": true,
+      "human_attestation_performed": false,
+      "fixture_research_isolation": "passed"
+    },
+    "provider_calls": 0,
+    "replay": "passed with same persisted IDs and strict HTTP200 plus literal false semantic rejection",
+    "errors_and_regression": {
+      "ui_route": "HTTP200 loading shell only; no hydration/browser claim",
+      "superseded_probe_assumptions": [
+        "Server HTML heading assertion failed: client registry is behind Suspense.",
+        "Unknown scenario expected404 but closed web allowlist returns400.",
+        "Oversize expected400 but web streamed-body boundary returns413. No product change; expectations corrected after inspecting web boundary."
+      ],
+      "foreign_origin": {
+        "http_status": 403,
+        "safe_code": "INVALID_ORIGIN"
+      },
+      "unknown_scenario": {
+        "http_status": 400,
+        "safe_code": "INVALID_REQUEST"
+      },
+      "oversize": {
+        "http_status": 413,
+        "safe_code": "INVALID_REQUEST"
+      },
+      "existing_m08_draft": "HTTP200; supported claim and one citation retained"
+    }
+  },
+  "review": {
+    "independent_backend": "passed after six corrections",
+    "independent_web": "passed after count-result binding and provenance corrections",
+    "fixes": [
+      "Prevent count result being displayed beside different input text or IDs.",
+      "Distinct corpus and registry snapshot IDs; pinned historical assertions/reviews.",
+      "Exclude unresolved duplicate flags even if ambiguity boolean is false.",
+      "Protect append-only registry rows against direct DELETE as well as UPDATE.",
+      "Reject assertion/review writes at aggregate capacity before making the view unreadable.",
+      "Add race, rollback, cross-workspace/dataset, source-withdrawal, sidecar-corruption and count-statement negatives.",
+      "Include registry requests in middleware body limits.",
+      "Seed proposed revisions before valid fixture-curated review revisions.",
+      "Require actual successful count validation before accepting a semantic rejection in live checker."
+    ]
+  },
+  "native_ui": {
+    "status": "unavailable_not_tested",
+    "attempts": [
+      "Chrome existing and new native bindings: cgWindowNotFound",
+      "Safari: cgWindowNotFound",
+      "Inventory: no browser surfaces",
+      "Fresh Chrome browser tab: Browser is not available"
+    ],
+    "ruling": "User asks manual/UI checks where tools allow. Actual HTTP data/scenario checks and automated UI contracts passed; no manual browser, visual, keyboard, responsive or hydration pass claimed for M09."
+  },
+  "acceptance": {
+    "stored_scoped_counts": "passed",
+    "pinned_history_unchanged": "passed",
+    "unresolved_identities_disclosed": "passed",
+    "never_sum_participants_or_infer_independence": "passed: both null with reasons",
+    "separate_generated_count_validator": "passed: exact summary ID and statement only; scientific model count claims still unresolved",
+    "required_scenarios": "all five actual local PostgreSQL/HTTP scenarios passed"
+  },
+  "limitations": [
+    "Real identity counts require explicit local human attestation; none performed by agents. Agent-only study/link proposals remain unresolved, real identified-study count0.",
+    "Human attestation is unauthenticated and is not expert approval.",
+    "Dataset capacity200 current records/assertions/reviews;8 assertions per record.",
+    "Form input clears during requests/errors; historical basis remains separate.",
+    "Unique participant and independent-study totals remain unassessed.",
+    "Native M09 UI unavailable; HTTP and offline controller tests do not replace visual/keyboard verification.",
+    "Existing13 upstream LangSmith deprecation warnings.",
+    "No graph, orchestration, export, deployment or publication in M09."
+  ]
+}

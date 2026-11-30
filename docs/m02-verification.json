@@ -1,0 +1,80 @@
+{
+  "checked_at": "2026-10-31T00:21:41-04:00",
+  "milestone": "M02",
+  "status": "approved",
+  "revision": "M02-r2",
+  "automated_tests": {
+    "state_model_passed": 8,
+    "existing_proxy_passed": 11,
+    "total_passed": 19
+  },
+  "typescript": "passed",
+  "production_build": "passed after final source-drawer focus change; includes TypeScript check",
+  "http_routes": {
+    "/library": "HTTP 200",
+    "/question": "HTTP 200",
+    "/evidence": "HTTP 200",
+    "/brief": "HTTP 200",
+    "/diagnostics": "HTTP 200",
+    "/api/health": "HTTP 200",
+    "/api/ready": "HTTP 200"
+  },
+  "primary_navigation": "exactly four expected destinations on all four research pages",
+  "illustrative_labels": "present in all four server-rendered research pages; fixture/drawer/brief code reviewed",
+  "secret_check": "passed: configured LangSmith key and database password absent from repository files and browser bundles",
+  "contrast_ratios": {
+    "primary": 7.63,
+    "body": 14.43,
+    "secondary": 5.85,
+    "fixture_label": 7.68,
+    "focus": 6.47
+  },
+  "independent_review": "long-token wrapping finding fixed and visually verified at 390 px; final focus handler independently reviewed with no actionable findings",
+  "browser_checks": {
+    "status": "passed",
+    "method": "Native computer-use controls only. Script-free local QA iframes supplied 1440x1000 and 390x844 CSS-pixel content viewports. Screenshots and accessibility state inspected in the session.",
+    "desktop": {
+      "browser": "Chrome",
+      "viewport_css_pixels": [
+        1440,
+        1000
+      ],
+      "result": "Full Library -> Question -> Evidence -> Brief flow passed. Edited PNPLA3 / liver fibrosis scope persisted; 3 selected documents, 2 included items and corresponding references. Edited draft remained illustrative with export disabled."
+    },
+    "narrow": {
+      "browser": "Safari",
+      "viewport_css_pixels": [
+        390,
+        844
+      ],
+      "result": "Full four-screen flow passed. Two selected example documents and one included evidence item carried into an editable illustrative draft. Cards, controls and drawer remained usable with no observed horizontal clipping."
+    },
+    "long_input": "HSD17B13_ followed by 100 X characters (108 total) visibly wrapped in Question, Evidence and Brief at 390 px.",
+    "keyboard": "Selection, scope editing, preview/create/edit actions, source inspection, state controls, learning disclosure and reset exercised with keyboard input. Focus outline visible. Safari uses Option+Tab for ordinary links/buttons under its default preference.",
+    "final_drawer_regression": {
+      "browser": "Safari",
+      "result": "Close initially focused; Tab -> Return to workspace -> Close; Shift+Tab -> Return to workspace; Escape removes dialog and restores exact Inspect Example document A opener. Lower action and passage inspected at narrow width."
+    },
+    "empty_selection": "Clear all documents -> Question explains at least one source is required and disables Preview example evidence.",
+    "stale_results": "After creating/editing a draft, changing the question removed both earlier evidence preview and brief. Source-selection invalidation separately covered by reducer tests.",
+    "state_previews": "Shared controls exercised in Evidence Workspace: Empty / Show example content; Loading / Cancel preview; Error / Try the example again. Simulation labels present; recovery restored the prior underlying state.",
+    "reset": "Reset examples reached and activated by keyboard; Library confirmed all 3 documents selected afterward.",
+    "fixture_export": "Draft/illustrative labels persisted after edits; Export unavailable disabled; no real export handler exists.",
+    "limits": "Desktop flow and initial boundary-only focus correction were verified in Chrome before its automation connection returned stale observations. Final explicit Tab cycling was verified in Safari; no final Chrome retest is claimed. Fixed-width browser viewports are not physical-phone testing or a programmatic overflow measurement.",
+    "handoff": "Direct Library page opened in Safari with default three-document selection. Temporary port-3001 QA server stopped; main local app remains running."
+  },
+  "backend_changes": "none; no new provider calls from the shell",
+  "learner_understanding": "confirmed by explicit user message",
+  "m03_authorization": "i understand M02 - continue to M03",
+  "automated_test_command": "npm run test:web (19 passed after final focus change)",
+  "issues_resolved": [
+    "Long unbroken user input could overflow a narrow layout; CSS now permits shrinking and wrapping.",
+    "Native dialog allowed Tab to leave its controls. Boundary-only wrapping worked in Chrome but Safari could skip buttons; every Tab now explicitly cycles the two drawer buttons."
+  ],
+  "document_checks": {
+    "local_links_resolved": 39,
+    "prd_sha256_unchanged": true,
+    "git_diff_check": "passed"
+  },
+  "approval_observed_at": "2026-10-31T00:25:23-04:00"
+}

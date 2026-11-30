@@ -1,0 +1,57 @@
+{
+  "milestone": "M11",
+  "checked_date": "2026-11-03",
+  "status": "installed_postgres_checkpoint_foundations_verified_end_to_end_pending",
+  "packages": [
+    {
+      "name": "langgraph",
+      "version": "1.2.19",
+      "released": "2026-10-30",
+      "source": "https://pypi.org/pypi/langgraph/1.2.19/json"
+    },
+    {
+      "name": "langgraph-checkpoint-postgres",
+      "version": "3.2.0",
+      "released": "2026-10-14",
+      "source": "https://pypi.org/pypi/langgraph-checkpoint-postgres/3.2.0/json"
+    },
+    {
+      "name": "langgraph-checkpoint",
+      "version": "4.3.1",
+      "released": "2026-10-26",
+      "source": "https://pypi.org/pypi/langgraph-checkpoint/4.3.1/json"
+    }
+  ],
+  "compatibility": "Exact selected pins installed alongside unchanged existing direct pins. Actual PostgreSQL checkpoint persistence tests passed on project Python 3.14. End-to-end worker/provider verification remains required.",
+  "official_references": [
+    "https://docs.langchain.com/oss/python/langgraph/graph-api",
+    "https://docs.langchain.com/oss/python/langgraph/checkpointers",
+    "https://docs.langchain.com/oss/python/langgraph/fault-tolerance",
+    "https://github.com/langchain-ai/langgraph/blob/main/libs/checkpoint-postgres/README.md"
+  ],
+  "controls": [
+    "PostgreSQL saver setup with autocommit/dict-row connection",
+    "Sync checkpoint durability; stable workspace/run thread identity",
+    "No historical checkpoint replay exposed in normal resume",
+    "Strict msgpack or equivalently safe JSON serializer; reference-only state",
+    "Durable component results and egress journal required; checkpoint alone is not exactly-once provider execution"
+  ],
+  "paid_provider_changes": false,
+  "research_report": ".local/m11-langgraph-research.md",
+  "dependency_resolution": {
+    "status": "passed",
+    "command": "uv pip compile .local/m11-dependency-candidate.in --python services/api/.venv/bin/python --output-file .local/m11-dependency-candidate.txt --quiet",
+    "scope": "All existing exact direct dependencies plus the three proposed LangGraph/checkpoint pins; no project lockfile or runtime installation changed."
+  },
+  "runtime": {
+    "python": "3.14",
+    "status": "foundation_checks_passed",
+    "tests": [
+      "real StateGraph dense/lexical parallel join",
+      "actual isolated PostgreSQL saver setup and cross-connection checkpoint readback",
+      "strict reference-only checkpoint state"
+    ],
+    "evidence": ".local/m11-foundations.log",
+    "limitation": "Worker process termination/resume, configured paid generation/support, and cloud trace inspection have not run for M11."
+  }
+}

@@ -1,0 +1,26 @@
+"use client";
+import { useState } from "react";
+import Link from "next/link";
+import { useResearch } from "./research-context";
+import { SourceDrawer } from "./source-drawer";
+import { ScreenTools, StateNotice, type PreviewState } from "./screen-tools";
+import { DEMO_LABEL, demoEvidence, demoSources } from "../lib/demo";
+export function IllustrativeBrief() {
+  const {state,dispatch}=useResearch();
+  const [preview,setPreview]=useState<PreviewState>("ready");
+  const [source,setSource]=useState<{id:string;opener:HTMLButtonElement}|null>(null);
+  const brief=state.brief;
+  return <><div className="section-title"><h2>Illustrative brief walkthrough</h2><span className="pill draft-pill">Draft · illustrative</span></div>
+    {preview!=="ready"?<StateNotice state={preview} onReset={()=>setPreview("ready")}/>:!brief?<section className="empty-state"><p className="eyebrow">No current draft</p><h2>Choose the evidence first.</h2><p>A draft needs at least one included example. Earlier drafts are cleared when their question, source selection, or evidence changes.</p><Link className="button primary" href="/evidence">Go to Evidence Workspace →</Link></section>:<div className="two-column brief-layout"><article className="surface brief-document"><p className="fixture-label">{DEMO_LABEL}</p><div className="brief-title"><p className="eyebrow">Example evidence brief / demo-v1</p><h2>{brief.question}</h2><p className="muted">{brief.gene} · {brief.disease}</p><p className="small">{brief.sourceIds.length} selected example documents · {brief.evidenceIds.length} included example items</p></div>
+      <section><h3>01 / Question and scope</h3><p>This draft is bounded to the selected example IDs and the scope above. No real corpus has been acquired; corpus date and real run ID are not applicable.</p></section>
+      <section><label className="section-label" htmlFor="brief-narrative">02 / Concise answer — editable example</label><textarea id="brief-narrative" rows={5} maxLength={4000} value={brief.narrative} onChange={event=>dispatch({type:"edit_brief",value:event.target.value})}/><p className="small muted">Editing keeps this an illustrative draft. No scientific or citation verification has run.</p></section>
+      <section><h3>03 / Supporting evidence placeholders</h3><ol className="brief-evidence">{demoEvidence.filter(item=>brief.evidenceIds.includes(item.id)).map(item=><li key={item.id}><strong>{item.title}</strong><p>{item.summary}</p><button className="text-button" onClick={event=>setSource({id:item.sourceId,opener:event.currentTarget})}>Inspect example source ↗ <span className="sr-only">{item.sourceId}</span></button></li>)}</ol></section>
+      <section><h3>04 / Conflicting and limiting evidence</h3><p>No conflict analysis has been performed. Example coverage includes an abstract-only document when selected. Genetic association, functional evidence, and therapeutic interpretation must remain separate in a real brief.</p></section>
+      <section><h3>05 / Cohort overlap and counting limits</h3><p>Overlap, study identities, and independent participant counts: not assessed. Document counts must not be interpreted as independent replication.</p></section>
+      <section><h3>06 / Unresolved questions</h3><p>Which actual passages support the answer? What populations and phenotypes were studied? Which findings may reuse participants? These examples cannot answer those questions.</p></section>
+      <section><h3>07 / Example references</h3><ul className="reference-list">{demoSources.filter(source=>brief.evidenceIds.some(id=>demoEvidence.some(item=>item.id===id&&item.sourceId===source.id))).map(source=><li key={source.id}><button className="text-button" onClick={event=>setSource({id:source.id,opener:event.currentTarget})}>{source.title} ↗</button><span className="small muted">{source.id} · {source.version} · synthetic teaching text</span></li>)}</ul></section>
+      <section><h3>08 / Method and provenance</h3><p>Manually authored interface fixtures, assembled using local application state. No retrieval, model generation, citation verification, or human scientific review has occurred.</p></section>
+    </article><aside className="surface scope-card"><p className="eyebrow">Draft status</p><h2>Illustrative. Unverified.</h2><p>The example is ready to inspect, not to use as research evidence.</p><dl><dt>Content</dt><dd>Synthetic teaching examples</dd><dt>Verification</dt><dd>Not performed</dd><dt>Human review</dt><dd>Not recorded</dd></dl><button className="button secondary" disabled aria-describedby="export-limit">Export unavailable</button><p id="export-limit" className="small muted">Example content cannot be exported as research evidence. Use a real saved review above for research brief exports.</p><Link className="text-link" href="/evidence">← Return to evidence</Link></aside></div>}
+    <ScreenTools state={preview} onChange={setPreview}><p>Assembling these examples and editing text use ordinary application state. The real workflow above preserves saved source evidence and checks. “Verified” describes passed machine checks, not scientific truth; human review is a separate explicit action.</p></ScreenTools><SourceDrawer sourceId={source?.id??null} opener={source?.opener??null} onClose={()=>setSource(null)}/>
+  </>;
+}

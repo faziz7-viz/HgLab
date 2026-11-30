@@ -1,0 +1,3 @@
+import {result as search, candidate, id, hash} from "./hybrid-fixtures.ts";
+export {search, candidate, id};
+export const context = {id, search_id: search.id, snapshot_id: search.snapshot_id, query_hash: search.query_hash, configuration_hash: hash, created_at: search.created_at, cached: false, mode: "reranked", model: "bge-reranker-v2-m3", warnings: [], candidates: [{candidate, rerank_rank: 1, rerank_score: 0.8, included: true, exclusion_reason: null}], context_chunk_ids: [candidate.chunk_id], context_tokens: 7, usage: {rerank_calls: 1, rerank_units: 1, estimated_rerank_usd: 0.002, reserved_rerank_usd: 0.002, uncertain: false, cost_status: "partial"}, trace_id: id, trace_delivery_status: "disabled"};

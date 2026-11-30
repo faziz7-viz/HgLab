@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- SYNTHETIC TEST CONTENT. No research evidence. -->
+<article article-type="research-article" xmlns:xlink="http://www.w3.org/1999/xlink">
+  <front><article-meta>
+    <article-id pub-id-type="doi">10.1234/synthetic</article-id><article-id pub-id-type="pmid">123456</article-id><article-id pub-id-type="pmc">PMC123456</article-id>
+    <title-group><article-title>Synthetic <italic>gene</italic> paper</article-title></title-group>
+    <contrib-group><contrib><name><surname>Example</surname><given-names>Ada</given-names></name></contrib></contrib-group>
+    <pub-date pub-type="epub"><year>2025</year></pub-date>
+    <permissions><license xlink:href="https://creativecommons.org/licenses/by/4.0/"><license-p>Creative Commons Attribution 4.0</license-p></license></permissions>
+    <abstract><sec><title>Background</title><p id="Abs1">Synthetic abstract.</p></sec></abstract>
+  </article-meta></front>
+  <body><sec id="Sec11"><title>Results</title><p id="Par19">Alpha  <italic>beta</italic> result.</p><sec><title>Subgroup</title><p id="Par20">A second result.</p>
+    <fig id="Fig1"><caption><title>Synthetic figure</title><p>Caption text.</p></caption></fig>
+    <table-wrap id="Tab1"><label>Table 1</label><caption><p>Synthetic table.</p></caption><table><thead><tr><th>Group</th><th>Value (units)</th></tr></thead><tbody><tr><td>A</td><td>3</td></tr></tbody></table></table-wrap>
+    <table-wrap id="Tab2"><table><tr><td rowspan="2">Shared</td><td>4</td></tr><tr><td>5</td></tr></table></table-wrap>
+    <supplementary-material xlink:href="synthetic-supplement.pdf"><label>Supplement A</label></supplementary-material>
+  </sec></sec></body>
+</article>

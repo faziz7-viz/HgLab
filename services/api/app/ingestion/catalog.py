@@ -1,0 +1,8 @@
+"""A verified convenience source, not a fixed gene/disease boundary."""
+from .contracts import ImportInput
+
+
+def first_source():
+    return ImportInput(kind="url",source_url="https://www.ebi.ac.uk/europepmc/webservices/rest/PMC8382644/fullTextXML",public_confirmed=True,
+        metadata={"title":"Combined effects of PNPLA3, TM6SF2 and HSD17B13 variants on severity of biopsy-proven non-alcoholic fatty liver disease", "publication_year":2021,"doi":"10.1007/s12072-021-10200-y","pmid":"34076851","pmcid":"PMC8382644","canonical_url":"https://pmc.ncbi.nlm.nih.gov/articles/PMC8382644/","source_type":"primary_research","publication_status":"no_notice_in_checked_record","status_checked_at":"2026-10-31T12:21:03Z","status_check_note":"Bounded refresh: PubMed EFetch returned Journal Article/ppublish with no CommentsCorrections; Europe PMC core returned research-article/Journal Article/ppublish with no commentCorrectionList; current XML had no related-article elements; the publisher page showed no correction/retraction notice. No linked notice was found in these records. This is not an exhaustive retraction review or guarantee; see docs/m03-source-notes.md."},
+        rights={"license_label":"CC-BY-4.0","license_url":"https://creativecommons.org/licenses/by/4.0/","evidence_url":"https://link.springer.com/article/10.1007/s12072-021-10200-y#rightslink","statement":"Paternostro et al. (2021), The Author(s), CC BY 4.0. License confirmed in the selected Europe PMC XML and publisher article. Retain attribution and identify extraction/normalization changes; third-party material may have separate terms.","reuse_permitted":True})

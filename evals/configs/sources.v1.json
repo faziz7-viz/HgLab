@@ -1,0 +1,533 @@
+{
+  "schema_version": "m13-sources-v1",
+  "sources": [
+    {
+      "artifact_sha256": "b0681cc25ea9ba5af032801ad0cedd14b96a584624a849508f6095ced39b5b42",
+      "document_id": "2c6dc7b6-6730-45f1-aa73-c37d6bb931b3",
+      "metadata": {
+        "ancestries": null,
+        "coverage": "full_text",
+        "human_status": null,
+        "phenotype_ids": null,
+        "publication_year": 2021,
+        "source_type": "primary_research",
+        "target_ids": null
+      },
+      "metadata_revision_id": "19fbc50c-dea5-45a5-b27a-efe2420c7bd9",
+      "parsed_artifact_sha256": "edab8703962b0f286f1e4340e3040c9bf5f8fe12dac154d46a775362690df519",
+      "spans": [
+        {
+          "length": 8,
+          "locator": "Abstract / heading",
+          "sha256": "d21b4a64a2d8656a0fdf7ab2e89a49164ac504686cfa2a3d442e87c209286330",
+          "source_span_id": "6d4ca0e9-f416-438c-aa85-517c52a9045f"
+        },
+        {
+          "length": 9,
+          "locator": "Abstract / Objective / heading",
+          "sha256": "3b20adc3b2ce1c15ea6880c3151baabea06f5ba9132c18a9b969fc5299a7d655",
+          "source_span_id": "c7bb68f4-4769-4798-ab27-cae32dd02f49"
+        },
+        {
+          "length": 388,
+          "locator": "Abstract / Objective / Par1",
+          "sha256": "50418d67951f001ac4f62946e3f376b89b2863cb2201d24862ea0781e26fc75d",
+          "source_span_id": "a07ffec7-12ca-419c-8d5d-64270a0df964"
+        },
+        {
+          "length": 6,
+          "locator": "Abstract / Design / heading",
+          "sha256": "0072e6b934945d5ba08f9729e00847391922f2f6026a435e704634fb93bf4502",
+          "source_span_id": "fd56f2d6-bb4b-43b9-8144-8c07db10bd7c"
+        },
+        {
+          "length": 374,
+          "locator": "Abstract / Design / Par2",
+          "sha256": "499ae3543dd2f53b05b2b6b796c70bef82627a900215dee03bf121522b862cfd",
+          "source_span_id": "a7ee8325-5046-450c-bac6-0790aea97df2"
+        },
+        {
+          "length": 7,
+          "locator": "Abstract / Results / heading",
+          "sha256": "219c4a6c86a716e99d5dc9611b61e584deb11b57e972d87d4b773387ebc3cadd",
+          "source_span_id": "9b9e0ca2-5d60-4222-b8c7-6aa7da43456e"
+        },
+        {
+          "length": 926,
+          "locator": "Abstract / Results / Par3",
+          "sha256": "1a3f68e2c21885f14e86d9795a1c40a216306478fb74893d966391755982d224",
+          "source_span_id": "a330dc4a-f002-4877-b2e5-dd38b9aa02a7"
+        },
+        {
+          "length": 10,
+          "locator": "Abstract / Conclusion / heading",
+          "sha256": "89db2ad881f29c18b305a20c8ed7bdffdfde49d633c27a83bd204bf9cfedaba3",
+          "source_span_id": "b46c9ba2-833f-49f8-bbd7-879a664787e7"
+        },
+        {
+          "length": 289,
+          "locator": "Abstract / Conclusion / Par4",
+          "sha256": "cb7bccf63e854029c29ba1c756d863ef1e88ca2b9493f223b4392e889a5af05e",
+          "source_span_id": "43d95acb-a80e-4a49-a283-d938cc9acae2"
+        },
+        {
+          "length": 25,
+          "locator": "Abstract / Supplementary Information / heading",
+          "sha256": "936e58fc84e09bdc891abf5346402a2586d165556510eaeb90b70baad15ace7f",
+          "source_span_id": "b6885aaa-f1ff-44bb-9c35-fab83da5acbc"
+        },
+        {
+          "length": 91,
+          "locator": "Abstract / Supplementary Information / abstract",
+          "sha256": "bbd8f0dd2e326819f9261cda0d078bf683821135cf06258b6fbdf4017bfe8cdf",
+          "source_span_id": "0055a095-eb9d-468b-a7cc-493461f2e85a"
+        },
+        {
+          "length": 123,
+          "locator": "Abstract / kwd-group1 / abstract",
+          "sha256": "573d538ebfa81a530499f4fb75baa8821a08a2aa80954e66f831ff0d853ce73c",
+          "source_span_id": "a0885baa-fc5a-47c3-a643-2c0d310dfb02"
+        },
+        {
+          "length": 12,
+          "locator": "Introduction / heading",
+          "sha256": "b605350bc00209520b7cd8f546322663356ba630708f71bbf30aead6b3dd608e",
+          "source_span_id": "c2a9c564-8a56-40e0-a6ee-f1a39091741a"
+        },
+        {
+          "length": 1286,
+          "locator": "Introduction / Par5",
+          "sha256": "da517e2370e1e6d43f78b11190663996548ebdc2ba5c8c11fad61eb4f8037f49",
+          "source_span_id": "d76ebf84-50aa-4456-abb4-c184b0fe1090"
+        },
+        {
+          "length": 373,
+          "locator": "Introduction / Par6",
+          "sha256": "47d3204874867c8d3f1860391d165512df59b110fac3090025ee5a73242e5704",
+          "source_span_id": "88600125-d2b3-4e60-90ba-e2893405eab2"
+        },
+        {
+          "length": 7,
+          "locator": "Methods / heading",
+          "sha256": "8696622f344183c4f73993a175acb8daa6418a5cc29099e5d2d762cba2d6f7f2",
+          "source_span_id": "58ede8bf-91e8-47f7-93f6-a347bf9fd60b"
+        },
+        {
+          "length": 8,
+          "locator": "Methods / Patients / heading",
+          "sha256": "bdfd3f2381fce726a1745cab951a1fb49baf01b3e9ea901d4c058a5891d517e6",
+          "source_span_id": "234ccf2a-7b04-426b-8c71-d0e543097bbd"
+        },
+        {
+          "length": 1503,
+          "locator": "Par7",
+          "sha256": "561f3b791e3281cb1fc6e818fa69d7c16549b1a2dc7ab921dbd19c6e8fa298ac",
+          "source_span_id": "6d92c5d9-7e07-4314-815a-dc5f481246e6"
+        },
+        {
+          "length": 214,
+          "locator": "Par8",
+          "sha256": "4a34d550738137969211438aba5e532b35b5ee1a078d3d813a4ab46b1a84229a",
+          "source_span_id": "65fcc3d0-ec00-4ff6-b575-b9279f5836b7"
+        },
+        {
+          "length": 12,
+          "locator": "Methods / Liver biopsy / heading",
+          "sha256": "7f0de166253a5d458c6c92e113c6919c934de55850ff46cb6f40b495780071cd",
+          "source_span_id": "6bbd9d9e-557e-4d40-bb1e-08f3e3698232"
+        },
+        {
+          "length": 401,
+          "locator": "Methods / Liver biopsy / Par9",
+          "sha256": "13656ae787380b35210ddd3d95bbe5b48d1130ea01b8913740224388f54c722c",
+          "source_span_id": "8c1a13c3-2e1b-4e7a-b953-ec69e1ba14c9"
+        },
+        {
+          "length": 1188,
+          "locator": "Par10",
+          "sha256": "228821239207af9f0ca217ff7324368cfd388abbfad8201ac9088ca67eac82e7",
+          "source_span_id": "1fb7528c-4a8e-4cf8-b08a-b7f37e8e0392"
+        },
+        {
+          "length": 10,
+          "locator": "Methods / Genotyping / heading",
+          "sha256": "87c71a99fb9b4147aae3d9e51d1b80e2a8aa939dbe496a9e09e6958e37cc8028",
+          "source_span_id": "b86c336d-4361-4608-93cc-8073a900e7af"
+        },
+        {
+          "length": 197,
+          "locator": "Par11",
+          "sha256": "8d68ab24a08dbdbf323e78ce2748d16303de44cbae506341b0e71c1ede09de34",
+          "source_span_id": "fa2c09b9-ac20-42a3-a045-cb2120c05324"
+        },
+        {
+          "length": 20,
+          "locator": "Methods / Statistical analysis / heading",
+          "sha256": "3a449e732096c1ed7e37ac158525bd4d96f7e2288138b33be178edf8d90e41e7",
+          "source_span_id": "b244d743-3d68-4513-b68e-695ca7bdb22c"
+        },
+        {
+          "length": 111,
+          "locator": "Par12",
+          "sha256": "899f5768af152c2ead3b9d21450877ef3dcb244c35bae8d7544d1b680bd7c51e",
+          "source_span_id": "38bf53b8-5978-431d-8de7-f1e9ab164070"
+        },
+        {
+          "length": 6,
+          "locator": "Methods / Ethics / heading",
+          "sha256": "1be437b9d4a1765b86a4aa3e5db29f67471801013850e62feda9dbffab1b4a62",
+          "source_span_id": "00d3e01b-8619-4341-93ee-81cc3ef1aa26"
+        },
+        {
+          "length": 310,
+          "locator": "Methods / Ethics / Par13",
+          "sha256": "061064378a1de2101283043fefef6c3ebd4c37baae1647b204261aa0411b2b3f",
+          "source_span_id": "00a91d6d-eae5-4629-ae15-71f541a8fca9"
+        },
+        {
+          "length": 7,
+          "locator": "Results / heading",
+          "sha256": "219c4a6c86a716e99d5dc9611b61e584deb11b57e972d87d4b773387ebc3cadd",
+          "source_span_id": "0fcc41a4-d4f9-4c9a-9add-d3f8a054feb8"
+        },
+        {
+          "length": 337,
+          "locator": "Results / Par14",
+          "sha256": "1f3b5db7b434b4e8aecfaf6600ff8863742e50503a2e02e1fd68e3004570f052",
+          "source_span_id": "805e0667-07b1-4351-b152-b4fc61bc0416"
+        },
+        {
+          "length": 56,
+          "locator": "Results / PNPLA3 and severity of non-alcoholic fatty liver disease / heading",
+          "sha256": "e5f863834f10de141869ce2bb064cafb445fcaf7e2760ff8773cd32dd56ce074",
+          "source_span_id": "644df822-31af-407e-8cda-34bec42da50e"
+        },
+        {
+          "length": 942,
+          "locator": "Par15",
+          "sha256": "c012fc70fdffdd0b31680d94c360c0080bde58ece5abdd999eb1d7504b6af601",
+          "source_span_id": "38042013-f710-4841-ac06-47f8b8ecfdfb"
+        },
+        {
+          "length": 301,
+          "locator": "Par16",
+          "sha256": "10f968bb082c137d20658e0828713284fb1521b0ed8c1f1163f1eff5f3e360de",
+          "source_span_id": "0b6aeb5c-189a-4c59-87de-b83d4146c408"
+        },
+        {
+          "length": 687,
+          "locator": "Results / PNPLA3 and severity of non-alcoholic fatty liver disease / Tab1",
+          "sha256": "97cf5470777eda596303ebce2c3ab1b17704b70bc8dcd326a696471cfd67b4e5",
+          "source_span_id": "92b0a2c6-38d0-4778-926a-242de310d582"
+        },
+        {
+          "length": 1592,
+          "locator": "Results / PNPLA3 and severity of non-alcoholic fatty liver disease / Tab1",
+          "sha256": "45aadc1f11bc624748214f4ca6f3e30b7f389ba61bc827220e0da9c939f16a4e",
+          "source_span_id": "32b7071a-31fb-438a-9c0d-a54f7a147522"
+        },
+        {
+          "length": 685,
+          "locator": "Results / PNPLA3 and severity of non-alcoholic fatty liver disease / Tab2",
+          "sha256": "31ab637ede1a449b843b6a940d4f73fcfb15616d5be5a852d362104e9fb6e992",
+          "source_span_id": "d3d25d83-dcf0-404d-af23-3f0c3097d089"
+        },
+        {
+          "length": 1424,
+          "locator": "Results / PNPLA3 and severity of non-alcoholic fatty liver disease / Tab2",
+          "sha256": "b1482e80fb35d857ce02ed658fb753be7b427c7e099555eddef555e3938d15d7",
+          "source_span_id": "bcb2a653-b3af-4948-89b1-d475164392ec"
+        },
+        {
+          "length": 56,
+          "locator": "Results / TM6SF2 and severity of non-alcoholic fatty liver disease / heading",
+          "sha256": "c0de23f36be1c1e1197364e7edd8ae832b5e9549090cf2bb11305ef622c8f58b",
+          "source_span_id": "9d45fcf8-64ce-4d0d-8223-68d0c9b4638b"
+        },
+        {
+          "length": 558,
+          "locator": "Results / TM6SF2 and severity of non-alcoholic fatty liver disease / Par17",
+          "sha256": "85902c2e1b86258db411d6cb37749abde2d3ca8919f683ad75246edefcc8113d",
+          "source_span_id": "703b1fe0-b4ef-477f-87f0-c46f60f80203"
+        },
+        {
+          "length": 438,
+          "locator": "Par18",
+          "sha256": "979cf0ed0ed67b6d92918d8ab26174333ec79b4c3be572361f433a7f261c50d1",
+          "source_span_id": "3206e926-f29b-42f8-b228-8596371f088a"
+        },
+        {
+          "length": 58,
+          "locator": "Results / HSD17B13 and severity of non-alcoholic fatty liver disease / heading",
+          "sha256": "16f208c85b4bc8b2fe795adb89935cc5b93d9c38e5f2e09039f54952c22f2b69",
+          "source_span_id": "69d6279a-7ad3-4ccc-843b-8ade8495000d"
+        },
+        {
+          "length": 589,
+          "locator": "Par19",
+          "sha256": "09fe7102ee92fee372ddc596f70e24067c552c881ac74fe8bcc4de6abeb3e0d1",
+          "source_span_id": "62858479-6f7d-424b-ae36-15143e1b50c0"
+        },
+        {
+          "length": 363,
+          "locator": "Par20",
+          "sha256": "64474303e0cebbf51576c4b0dc59fff86bd87d7b23a28cff0301b0b33c76cfed",
+          "source_span_id": "c293853f-bed3-43a4-ab7f-9fc5a6a06722"
+        },
+        {
+          "length": 70,
+          "locator": "Results / Combination effects of PNPLA3, TM6SF2 and HSD17B13 on disease severity / heading",
+          "sha256": "4e14eb2f6cf974427d4baf432632d17d480a6bb520284df50595e1d62fc2eed4",
+          "source_span_id": "d3da9f53-508b-42b7-b5d8-06b081263280"
+        },
+        {
+          "length": 581,
+          "locator": "Par21",
+          "sha256": "f065777b4af04f768ca3241a0c867885930f8c1fa07f4dee0c70479e17f3249a",
+          "source_span_id": "da1c094c-ccdd-48c6-aeb4-71e8e9142d3e"
+        },
+        {
+          "length": 503,
+          "locator": "Par22",
+          "sha256": "9499081aa278181a7b059525f70b45d32057aff37dd4e43007ca44d6786fd685",
+          "source_span_id": "cad816cd-8814-4bdb-b0ab-4e38e12333a4"
+        },
+        {
+          "length": 220,
+          "locator": "Results / Combination effects of PNPLA3, TM6SF2 and HSD17B13 on disease severity / caption",
+          "sha256": "5a797ccd26658f133a5671bdcb29a2d7a6bb74b5ff1f91cda00a2bd01fa54ec6",
+          "source_span_id": "fbddcf59-9e33-42da-9918-4574f4d5c410"
+        },
+        {
+          "length": 465,
+          "locator": "Par23",
+          "sha256": "486fd75b4f7efb2afc5dc01d50405b8b880afa42aeebc13915a56132079a29a1",
+          "source_span_id": "7e9450c8-50a9-436a-a503-8bf82ea1f93a"
+        },
+        {
+          "length": 227,
+          "locator": "Results / Combination effects of PNPLA3, TM6SF2 and HSD17B13 on disease severity / caption",
+          "sha256": "5cc32d3e4de14f28a9f127fca441d6e9a1eee76ccb4311352a713d49ec776fd2",
+          "source_span_id": "8b9dbf04-4c0c-49da-b8af-6315481feb60"
+        },
+        {
+          "length": 201,
+          "locator": "Par24",
+          "sha256": "eda4cfc9112fb5bde9c16d61ac7ce1d2c0bfa73a37ab53e8580f59becb470d98",
+          "source_span_id": "1105346d-d15e-4e3d-a09a-4990790b7366"
+        },
+        {
+          "length": 731,
+          "locator": "Results / Combination effects of PNPLA3, TM6SF2 and HSD17B13 on disease severity / Par25",
+          "sha256": "84982fdd914b4f63d49eeaa6329d7b7d6b5d16dcffb1c9e79ee938c66e261711",
+          "source_span_id": "8f30b963-f69c-45a2-ad81-a22a2cd6d13f"
+        },
+        {
+          "length": 169,
+          "locator": "Results / Combination effects of PNPLA3, TM6SF2 and HSD17B13 on disease severity / Tab3",
+          "sha256": "0049559e7e1c1985d0873e1a4d54473baea072333af9cc9932071f5086ad8e80",
+          "source_span_id": "2dc2b35b-edf1-42c0-8b38-0cdb6dafe74c"
+        },
+        {
+          "length": 1372,
+          "locator": "Results / Combination effects of PNPLA3, TM6SF2 and HSD17B13 on disease severity / Tab3",
+          "sha256": "e09fde16972a3a65b421b26f8df43caf1e41a1e4d20ba222409c26315a7059b1",
+          "source_span_id": "b4372e39-26fa-4c86-9adf-5e5a681ea75d"
+        },
+        {
+          "length": 281,
+          "locator": "Results-footnote",
+          "sha256": "8a3b5156c8d5ddb3f31333616de038efd66be2ea845fe1813ed6afe6bb952dd9",
+          "source_span_id": "eceb0859-c59b-4bd9-806b-ca9b3d5b23b8"
+        },
+        {
+          "length": 171,
+          "locator": "Results / Combination effects of PNPLA3, TM6SF2 and HSD17B13 on disease severity / caption",
+          "sha256": "12a1542d642fa5742a9db3b8af2b0f80334dcf918f218fe735d08faf98f41f9f",
+          "source_span_id": "41fdc5ca-b291-4622-b246-8f186eba451d"
+        },
+        {
+          "length": 10,
+          "locator": "Discussion / heading",
+          "sha256": "5eb6cf647d2c5d14a044e2d103dcef4cf0cdc872434c374debc1043092bc4746",
+          "source_span_id": "be425d58-16db-43ac-ba4c-e0090b5d0c8f"
+        },
+        {
+          "length": 206,
+          "locator": "Discussion / Par26",
+          "sha256": "08cbfd141176c72d7ffc350d590bbd0ff4cbcd417b7922690ac0ca1db3b63151",
+          "source_span_id": "cf6b2081-34a0-4eb8-b8cd-dd5391fc5ecf"
+        },
+        {
+          "length": 443,
+          "locator": "Discussion / Par27",
+          "sha256": "70b8349e5af823adabfe6e5d2067c6e02ab8a18e965e98a46681e554a02f8150",
+          "source_span_id": "de4e05e1-900d-4897-8467-da67a4bd98f1"
+        },
+        {
+          "length": 285,
+          "locator": "Discussion / Par28",
+          "sha256": "c46e04bfef7ee0529180addbe0d788b9260ee417862a8f12154449455b05e5ed",
+          "source_span_id": "5e4b2366-e1d0-4942-b11b-6d56964c94ef"
+        },
+        {
+          "length": 702,
+          "locator": "Discussion / Par29",
+          "sha256": "e18ac48bdcbbd522b9ad63d0fe39519e90d8e80ba6ebe97a064389fec55cb174",
+          "source_span_id": "0566ec15-dec2-4241-9486-712e543bc1f1"
+        },
+        {
+          "length": 849,
+          "locator": "Discussion / Par30",
+          "sha256": "10c373a562651edd9e87ec0d1bbe3c46ceb940f9d350f294da89e401b3d8646f",
+          "source_span_id": "cc204588-7474-4084-b7ad-7fcf0cdca634"
+        },
+        {
+          "length": 912,
+          "locator": "Par31",
+          "sha256": "40254fa233e914de772ae48d4adf9cdb5329cfa850506365c14850665fd95ab0",
+          "source_span_id": "6e5d17c5-862f-4783-9d7f-8b2113c39487"
+        },
+        {
+          "length": 331,
+          "locator": "Discussion / Par32",
+          "sha256": "b5cfc5d8d6dc624de7cc2bf45625642ecbb8d372ac2e2b67d8c9bcbfab7255ab",
+          "source_span_id": "6384c8af-2f3a-4594-8764-c093f7331d22"
+        },
+        {
+          "length": 1235,
+          "locator": "Par33",
+          "sha256": "d0bea954c34d44e750d2ad13d7f7276f87d0bc90b7b93cad29c1c5d78c05b6b1",
+          "source_span_id": "9a122f91-abbb-4c4a-9a45-3312166a166d"
+        },
+        {
+          "length": 1218,
+          "locator": "Par34",
+          "sha256": "e5e7ebd87427fe477eb2f50dcff3a3bd7b8f599d2b43a837e7089e29cca97f0f",
+          "source_span_id": "a0e23ef5-3e8b-475e-8100-aca968aed3e5"
+        },
+        {
+          "length": 852,
+          "locator": "Discussion / Par35",
+          "sha256": "eb0eee7b9fe97a38bf371b5e9855d1443b54d49ce7e076a0fd8807cb59b1f98c",
+          "source_span_id": "468553f5-060b-40a7-a633-76329bc92d79"
+        },
+        {
+          "length": 1548,
+          "locator": "Par36",
+          "sha256": "118e70e2791a7d5c6197555869164e510e46dd7870e9e2785803b89d3a7c1b58",
+          "source_span_id": "8155f97d-e55f-47a7-8480-d93b6328708e"
+        },
+        {
+          "length": 420,
+          "locator": "Discussion / Par37",
+          "sha256": "1872396e83a4bfafe6636e1c40bebfdcaa59e23f517d01ab728a1785064923b7",
+          "source_span_id": "d81849f6-f61f-4d20-a15c-072c3df2f2e2"
+        },
+        {
+          "length": 25,
+          "locator": "Supplementary Information / heading",
+          "sha256": "936e58fc84e09bdc891abf5346402a2586d165556510eaeb90b70baad15ace7f",
+          "source_span_id": "ed764c72-dda2-4a91-a1b8-913167868d88"
+        },
+        {
+          "length": 59,
+          "locator": "Supplementary Information / Sec14 / paragraph",
+          "sha256": "a9253209ec730a7ed9e3695ab6ddd5966df5412beb919731c3e6f552c0b2a605",
+          "source_span_id": "9a382d8c-a543-435a-a8e0-1870b9130eac"
+        },
+        {
+          "length": 20,
+          "locator": "Author contributions / heading",
+          "sha256": "af274ee53e9c422e9a2fec96af2ccb8f3eeaea83c6ee0b1e48fd0f732c7838df",
+          "source_span_id": "af869664-eb47-477b-a754-7b7d221699b3"
+        },
+        {
+          "length": 334,
+          "locator": "Author contributions / paragraph",
+          "sha256": "7ccd27283edd21d1ac5bb626cd36e509516a171a23d23d2faf463dc0a3533c7b",
+          "source_span_id": "60d94477-59e1-4efa-aef0-580f867af260"
+        },
+        {
+          "length": 7,
+          "locator": "Funding / heading",
+          "sha256": "e93df741ad323efdfca3f9a08236d6aa90476b2f3ca01c9b67f062209d4fa660",
+          "source_span_id": "e07067c6-812e-4d37-8cec-7be38703756f"
+        },
+        {
+          "length": 61,
+          "locator": "Funding / paragraph",
+          "sha256": "5c19b488d88a5e931c7f5468e37d14959a068e562d49b8ae6616edf53c58970c",
+          "source_span_id": "58feb6ff-f1af-4d03-b9df-5a6907d609ac"
+        },
+        {
+          "length": 12,
+          "locator": "Declarations / heading",
+          "sha256": "4826cfad244c14610657d4aa58e63b76422fee57c18a0fccbe825fa47574ec87",
+          "source_span_id": "87fd7c65-9cb1-45b2-956a-b35348809f89"
+        },
+        {
+          "length": 20,
+          "locator": "Declarations / Conflict of interest / heading",
+          "sha256": "5af10c86e10b529c5bf404e221d60773778372a83beadca60479bf50c3ffc4a7",
+          "source_span_id": "0f0f54f8-071a-4832-901e-10fa366fc6dc"
+        },
+        {
+          "length": 1107,
+          "locator": "Declarations / Conflict of interest / Par38",
+          "sha256": "9f5d53cc8fc0b23a1599888298e3d801fb8fb1c10a860a75262be92cb3690d37",
+          "source_span_id": "ca65d1b2-ad96-4081-89af-7509005bb94a"
+        },
+        {
+          "length": 16,
+          "locator": "Declarations / Ethical approval / heading",
+          "sha256": "b77bfa1e7ffc761640d6d32bfc16ef21f7b312d75429c5e9ee92e35c00459e32",
+          "source_span_id": "a017f0d4-6ace-45b7-8cab-6201982bdb3f"
+        },
+        {
+          "length": 310,
+          "locator": "Declarations / Ethical approval / Par39",
+          "sha256": "061064378a1de2101283043fefef6c3ebd4c37baae1647b204261aa0411b2b3f",
+          "source_span_id": "29b44066-482b-4ced-9683-4aab5f9a8417"
+        },
+        {
+          "length": 9,
+          "locator": "Footnotes / heading",
+          "sha256": "ad6fb546c8b88ca54685d9d84088589f6541b808f25027c422c1bfac467c5616",
+          "source_span_id": "c8991f6b-e904-4451-b73c-1e93cbc4a5bd"
+        },
+        {
+          "length": 16,
+          "locator": "Footnotes / paragraph",
+          "sha256": "7caa296db4be62db7a8e60c09476b28c1b6b76226bb945d33e02ddf19acdeaca",
+          "source_span_id": "c7ff343e-a3cd-49c8-9864-21eb7efadff7"
+        },
+        {
+          "length": 118,
+          "locator": "Footnotes / paragraph",
+          "sha256": "e23de2474afa8657899fd15dffc7f7d06b7a72343c3a6c58c795a9da5cb9e548",
+          "source_span_id": "9c9b0687-54b2-49be-b834-00b9dc1cbd2a"
+        },
+        {
+          "length": 10,
+          "locator": "References / heading",
+          "sha256": "69824d3b0e70ca6aaa0da1613b65fd914c442bf1f7ad1bb22bcdfbdfe1a05e39",
+          "source_span_id": "fa0513e6-697b-4f10-84a1-28731d45df76"
+        },
+        {
+          "length": 15,
+          "locator": "Associated Data / heading",
+          "sha256": "a229890af5b30aaf4cc1440354d244dbfc8baba36184ff0411aad6f266ec3ebc",
+          "source_span_id": "f8c4db3e-7f16-4f84-bf4d-d0f67811d3b8"
+        },
+        {
+          "length": 23,
+          "locator": "Associated Data / Supplementary Materials / heading",
+          "sha256": "87aa0303349ccf8f415e7df6f7c1eb2e377eef6eab92db5b834619b199855970",
+          "source_span_id": "39f5ecc7-183e-44f5-a3c2-a1a931da0aa1"
+        }
+      ],
+      "version_id": "261b64b3-cf6d-4cac-bf0f-bb8ab717bf4b"
+    }
+  ]
+}

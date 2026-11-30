@@ -19,7 +19,7 @@ Preserve all previous working-tree fixes and the existing budget/call limits. Th
 - [x] Integration: inspect changes, full web tests/typecheck/build and backend checks with background workers stopped; independent review of the combined policy.
 - [x] Live generation and compatibility: restart services, run the bounded paper-only question after the extraction correction, inspect exact source binding and actual browser-validator acceptance, and confirm historical paper-only answer readback.
 - [x] Responsive presentation: inspect supported paragraphs and numbered citation controls with a real historical answer at desktop and 390 × 844, including exact drawer focus restoration.
-- [ ] Reopen the newly generated example in a visible browser when native window access returns. The real result passes API and frontend validation; Safari/Chrome automation became unavailable before this final visual read.
+- [x] Reopen the newly generated example after native Safari access returns: verify all three supported paragraphs, separate unverified notes and unresolved point, and the exact citation drawer at desktop and 390 × 844. Confirm reachable drawer controls and focus restoration, then recheck the historical Brief, Question and Library.
 - [x] Document results and prepare the checked public-source snapshot for HgLab.
 
 ## Session record
